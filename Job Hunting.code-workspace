@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "Job Hunting"
+    },
+    {
+      "path": "practice",
+      "name": "Practice"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:Practice}/venv/bin/python",
+    "[python]": {
+      "editor.inlineSuggest.enabled": false,
+      "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+      },
+      "cursor.completions.enabled": false
+    }
+  }
+}
