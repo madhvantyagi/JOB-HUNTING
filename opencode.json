@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "ethical-hacker": {
+      "model": "zhipu/glm-5.1",
+      "mode": "subagent",
+      "description": "Ethical hacking and penetration testing expert. Use for website attack simulations, vulnerability assessments, DDoS testing, OSINT, password cracking, network scanning, and web app exploitation.",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      }
+    }
+  }
+}

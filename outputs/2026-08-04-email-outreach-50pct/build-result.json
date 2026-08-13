@@ -1,0 +1,174 @@
+{
+  "outputPath": "/Users/choclate/Desktop/Job Hunting/outputs/2026-08-04-email-outreach-50pct/NycJobs_50pct_personalized_emails.xlsx",
+  "sourceCompanies": 261,
+  "sourceContacts": 575,
+  "selectedCompanies": 131,
+  "draftedContacts": 297,
+  "companyCoverage": 0.5019157088122606,
+  "contactCoverage": 0.5165217391304348,
+  "minQa": 92,
+  "averageQa": 96.73400673400674,
+  "needsRevision": 0,
+  "selectedPreview": [
+    {
+      "rank": 1,
+      "company": "Casap",
+      "job": "Machine Learning Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 96.4,
+      "contacts": 1
+    },
+    {
+      "rank": 2,
+      "company": "Databricks",
+      "job": "AI Engineer - FDE (Forward Deployed Engineer)",
+      "age": "Reposted 3 Hours Ago",
+      "score": 96.4,
+      "contacts": 4
+    },
+    {
+      "rank": 3,
+      "company": "Blossom Health",
+      "job": "Applied AI Software Engineer (All Levels)",
+      "age": "Yesterday",
+      "score": 96.4,
+      "contacts": 1
+    },
+    {
+      "rank": 4,
+      "company": "Candid Health",
+      "job": "Software Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 92.8,
+      "contacts": 2
+    },
+    {
+      "rank": 5,
+      "company": "Citadel Securities",
+      "job": "C++ Software Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 92.8,
+      "contacts": 2
+    },
+    {
+      "rank": 6,
+      "company": "Cohere AI",
+      "job": "Software Engineer, Data Infrastructure",
+      "age": "Reposted 23 Hours Ago",
+      "score": 92.8,
+      "contacts": 1
+    },
+    {
+      "rank": 7,
+      "company": "DeepL",
+      "job": "Software Engineer | API",
+      "age": "Reposted 7 Hours Ago",
+      "score": 92.8,
+      "contacts": 4
+    },
+    {
+      "rank": 8,
+      "company": "Elastic",
+      "job": "Fullstack Software Engineer II - Admin UX - Platform Applications",
+      "age": "7 Hours Ago",
+      "score": 92.8,
+      "contacts": 4
+    },
+    {
+      "rank": 9,
+      "company": "OnePay",
+      "job": "Platform Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 92.8,
+      "contacts": 2
+    },
+    {
+      "rank": 10,
+      "company": "Polymarket",
+      "job": "Backend Engineer, Markets",
+      "age": "An Hour Ago",
+      "score": 92.8,
+      "contacts": 1
+    },
+    {
+      "rank": 11,
+      "company": "Spiral",
+      "job": "Software Engineer - Systems",
+      "age": "Reposted 23 Hours Ago",
+      "score": 92.8,
+      "contacts": 1
+    },
+    {
+      "rank": 12,
+      "company": "Twilio",
+      "job": "Software Engineer (L2)",
+      "age": "An Hour Ago",
+      "score": 92.8,
+      "contacts": 3
+    },
+    {
+      "rank": 13,
+      "company": "Current",
+      "job": "Software Engineer",
+      "age": "Reposted Yesterday",
+      "score": 92.8,
+      "contacts": 2
+    },
+    {
+      "rank": 14,
+      "company": "Arlo",
+      "job": "Machine Learning Engineer",
+      "age": "2 Days Ago",
+      "score": 92.4,
+      "contacts": 4
+    },
+    {
+      "rank": 15,
+      "company": "Layer Health",
+      "job": "Machine Learning Engineer",
+      "age": "Reposted 2 Days Ago",
+      "score": 92.4,
+      "contacts": 1
+    },
+    {
+      "rank": 16,
+      "company": "Cast & Crew LLC",
+      "job": "Data Engineer, Data & Analytics",
+      "age": "Reposted 23 Hours Ago",
+      "score": 89.2,
+      "contacts": 2
+    },
+    {
+      "rank": 17,
+      "company": "CVS Health",
+      "job": "Data Engineer",
+      "age": "Reposted 3 Hours Ago",
+      "score": 89.2,
+      "contacts": 4
+    },
+    {
+      "rank": 18,
+      "company": "Duetti",
+      "job": "Analytics Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 89.2,
+      "contacts": 1
+    },
+    {
+      "rank": 19,
+      "company": "EDO",
+      "job": "Data Engineer",
+      "age": "Reposted 23 Hours Ago",
+      "score": 89.2,
+      "contacts": 2
+    },
+    {
+      "rank": 20,
+      "company": "Netflix",
+      "job": "Analytics Engineer 5 - New Content Experiences DSE",
+      "age": "20 Hours Ago",
+      "score": 89.2,
+      "contacts": 3
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a1a"/>
+    </marker>
+    <linearGradient id="gradEmbed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="gradBlock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="gradAttn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <linearGradient id="gradMLP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+    <linearGradient id="gradHead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Decoder-only Transformer (SLM)  full forward pass</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" fill="#475569">tokens � embeddings � L blocks � LayerNorm � LM head � logits</text>
+
+  <!-- Input tokens -->
+  <g>
+    <rect x="320" y="90" width="260" height="50" rx="8" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="450" y="115" text-anchor="middle" font-size="13" font-weight="600">Input ids: (B, T)</text>
+    <text x="450" y="132" text-anchor="middle" font-size="11" fill="#475569">B = batch size, T = context length</text>
+  </g>
+  <line x1="450" y1="140" x2="450" y2="170" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Embeddings -->
+  <g>
+    <rect x="180" y="170" width="540" height="100" rx="10" fill="url(#gradEmbed)" stroke="#92400e" stroke-width="1.5"/>
+    <text x="450" y="195" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12">Embeddings   h� = E_tok[ids] + E_pos[positions]</text>
+    <text x="450" y="218" text-anchor="middle" font-size="11" fill="#7c2d12">E_tok  ^(V�D)   (V vocab vectors)</text>
+    <text x="450" y="234" text-anchor="middle" font-size="11" fill="#7c2d12">E_pos  ^(T�D)   (T position vectors)</text>
+    <text x="450" y="254" text-anchor="middle" font-size="11" fill="#7c2d12">Output: residual stream  h�  ^(B�T�D)</text>
+  </g>
+  <line x1="450" y1="270" x2="450" y2="300" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Block stack indicator -->
+  <text x="780" y="320" font-size="13" font-weight="700" fill="#0f172a">�L</text>
+  <text x="780" y="338" font-size="10" fill="#475569">stack of</text>
+  <text x="780" y="350" font-size="10" fill="#475569">L blocks</text>
+
+  <!-- Transformer Block -->
+  <g>
+    <rect x="100" y="300" width="700" height="510" rx="12" fill="url(#gradBlock)" stroke="#0c4a6e" stroke-width="2"/>
+    <text x="450" y="325" text-anchor="middle" font-size="15" font-weight="700" fill="#0c4a6e">Transformer Block (one of L)  pre-norm residual</text>
+
+    <!-- Sub-layer 1: Attention -->
+    <g>
+      <rect x="135" y="350" width="630" height="200" rx="8" fill="white" stroke="#831843" stroke-width="1"/>
+      <text x="450" y="372" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Sub-layer 1   h � h + Attn( LayerNorm(h) )</text>
+
+      <!-- LN1 -->
+      <rect x="160" y="385" width="120" height="40" rx="6" fill="#f8fafc" stroke="#0f172a"/>
+      <text x="220" y="403" text-anchor="middle" font-size="11" font-weight="600">LayerNorm</text>
+      <text x="220" y="418" text-anchor="middle" font-size="9" fill="#475569">x = (x  �)/�</text>
+
+      <!-- Attn block -->
+      <rect x="300" y="385" width="250" height="150" rx="8" fill="url(#gradAttn)" stroke="#831843" stroke-width="1.5"/>
+      <text x="425" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Causal Multi-Head Attention</text>
+      <text x="425" y="423" text-anchor="middle" font-size="10" fill="#831843">Q,K,V = x � [W_Q, W_K, W_V]</text>
+      <text x="425" y="440" text-anchor="middle" font-size="10" fill="#831843">� = softmax((QK@)/d_k + Mask)</text>
+      <text x="425" y="457" text-anchor="middle" font-size="10" fill="#831843">y = � � V</text>
+      <text x="425" y="476" text-anchor="middle" font-size="10" fill="#831843">concat heads � W_O</text>
+      <text x="425" y="500" text-anchor="middle" font-size="9" font-style="italic" fill="#831843">H heads in parallel, each in ^(d_k = D/H)</text>
+
+      <!-- Residual add -->
+      <circle cx="640" cy="460" r="22" fill="white" stroke="#0c4a6e" stroke-width="2"/>
+      <text x="640" y="466" text-anchor="middle" font-size="20" font-weight="700" fill="#0c4a6e">+</text>
+      <text x="640" y="498" text-anchor="middle" font-size="9" fill="#0c4a6e">residual</text>
+
+      <!-- Wires sub-layer 1 -->
+      <line x1="135" y1="460" x2="160" y2="460" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="280" y1="405" x2="300" y2="460" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="550" y1="460" x2="618" y2="460" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <!-- skip connection -->
+      <path d="M 135 460 L 135 540 L 640 540 L 640 482" fill="none" stroke="#831843" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+      <text x="380" y="555" font-size="10" fill="#831843" font-style="italic">skip / identity path: gradient highway</text>
+      <line x1="662" y1="460" x2="765" y2="460" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+
+    <!-- Sub-layer 2: FFN -->
+    <g>
+      <rect x="135" y="600" width="630" height="200" rx="8" fill="white" stroke="#14532d" stroke-width="1"/>
+      <text x="450" y="622" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">Sub-layer 2   h � h + FFN( LayerNorm(h) )</text>
+
+      <!-- LN2 -->
+      <rect x="160" y="635" width="120" height="40" rx="6" fill="#f8fafc" stroke="#0f172a"/>
+      <text x="220" y="653" text-anchor="middle" font-size="11" font-weight="600">LayerNorm</text>
+      <text x="220" y="668" text-anchor="middle" font-size="9" fill="#475569">per-token, per-feature</text>
+
+      <!-- FFN block -->
+      <rect x="300" y="635" width="250" height="150" rx="8" fill="url(#gradMLP)" stroke="#14532d" stroke-width="1.5"/>
+      <text x="425" y="657" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">Position-wise Feed-Forward</text>
+      <text x="425" y="676" text-anchor="middle" font-size="10" fill="#14532d">z = GELU(W� x + b�)</text>
+      <text x="425" y="693" text-anchor="middle" font-size="10" fill="#14532d">y = W� z + b�</text>
+      <text x="425" y="713" text-anchor="middle" font-size="10" fill="#14532d">W�: D � 4D     W�: 4D � D</text>
+      <text x="425" y="735" text-anchor="middle" font-size="9" font-style="italic" fill="#14532d">applied independently at every position</text>
+      <text x="425" y="752" text-anchor="middle" font-size="9" font-style="italic" fill="#14532d">keyvalue memory: rows of W� are keys, cols of W� are values</text>
+
+      <!-- Residual add -->
+      <circle cx="640" cy="710" r="22" fill="white" stroke="#0c4a6e" stroke-width="2"/>
+      <text x="640" y="716" text-anchor="middle" font-size="20" font-weight="700" fill="#0c4a6e">+</text>
+
+      <!-- Wires sub-layer 2 -->
+      <line x1="135" y1="710" x2="160" y2="710" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="280" y1="655" x2="300" y2="710" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="550" y1="710" x2="618" y2="710" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <path d="M 135 710 L 135 790 L 640 790 L 640 732" fill="none" stroke="#14532d" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+      <line x1="662" y1="710" x2="765" y2="710" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Final LayerNorm + LM head -->
+  <line x1="450" y1="810" x2="450" y2="850" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="280" y="850" width="340" height="50" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="450" y="875" text-anchor="middle" font-size="13" font-weight="700">Final LayerNorm</text>
+    <text x="450" y="892" text-anchor="middle" font-size="10" fill="#475569">stabilises the residual stream before scoring</text>
+  </g>
+  <line x1="450" y1="900" x2="450" y2="930" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="220" y="930" width="460" height="80" rx="8" fill="url(#gradHead)" stroke="#4c1d95" stroke-width="1.5"/>
+    <text x="450" y="955" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">LM head  logits = h � E_tok@   (weight tying)</text>
+    <text x="450" y="975" text-anchor="middle" font-size="11" fill="#4c1d95">logit_i = �h, E_tok[i]�   alignment between hidden state and token direction</text>
+    <text x="450" y="993" text-anchor="middle" font-size="11" fill="#4c1d95">Output: ^(B�T�V) � softmax � next-token distribution</text>
+  </g>
+
+  <!-- Loss -->
+  <line x1="450" y1="1010" x2="450" y2="1040" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="290" y="1040" width="320" height="45" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+    <text x="450" y="1063" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">Cross-entropy loss   L = E[ log p_�(y_t | x_&lt;t) ]</text>
+    <text x="450" y="1078" text-anchor="middle" font-size="10" fill="#7f1d1d">avg bits-per-token to encode data given the model</text>
+  </g>
+</svg>

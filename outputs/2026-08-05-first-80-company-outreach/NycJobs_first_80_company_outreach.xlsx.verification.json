@@ -1,0 +1,26 @@
+{
+  "workbookPath": "/Users/choclate/Desktop/Job Hunting/outputs/2026-08-05-first-80-company-outreach/NycJobs_first_80_company_outreach.xlsx",
+  "sheets": [
+    "Summary",
+    "Selected Companies",
+    "Email Drafts"
+  ],
+  "companyRows": 80,
+  "uniqueCompanies": 80,
+  "draftRows": 162,
+  "uniqueRecipientEmails": 162,
+  "directOrClose": 43,
+  "adjacentRoleAsks": 119,
+  "minimumWords": 142,
+  "maximumWords": 196,
+  "problems": [],
+  "previews": [
+    "/private/tmp/first80_summary.png",
+    "/private/tmp/first80_companies_top.png",
+    "/private/tmp/first80_companies_mid.png",
+    "/private/tmp/first80_companies_bottom.png",
+    "/private/tmp/first80_drafts_top.png",
+    "/private/tmp/first80_drafts_mid.png",
+    "/private/tmp/first80_drafts_bottom.png"
+  ]
+}

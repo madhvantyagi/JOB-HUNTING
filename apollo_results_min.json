@@ -1,0 +1,4746 @@
+[
+  {
+    "row": 2,
+    "company": "Simantic",
+    "name": "Seungmin Hong",
+    "linkedin": "https://www.linkedin.com/in/shong0504/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 2,
+    "company": "Simantic",
+    "name": "Ahnaf Shahriar",
+    "linkedin": "https://www.linkedin.com/in/ahnaf-s/",
+    "email": "ahnaf@simantic.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 3,
+    "company": "Locke",
+    "name": "Parth Badhwar",
+    "linkedin": "https://www.linkedin.com/in/parth-badhwar-8a8037189/",
+    "email": "parth@justinianai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 4,
+    "company": "83 Sciences",
+    "name": "Ian Naccarella",
+    "linkedin": "https://www.linkedin.com/in/ian-naccarella",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 4,
+    "company": "83 Sciences",
+    "name": "Eric Riesel",
+    "linkedin": "https://www.linkedin.com/in/eric-riesel",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 4,
+    "company": "83 Sciences",
+    "name": "Yankang Yang",
+    "linkedin": "https://www.linkedin.com/in/yankangyang/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 5,
+    "company": "Operon",
+    "name": "Anderson Chen",
+    "linkedin": "https://www.linkedin.com/in/anderson-chen-2b6941216/",
+    "email": "anderson@operonsolutions.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 6,
+    "company": "Ooak Data",
+    "name": "Thomas Aubry",
+    "linkedin": "https://www.linkedin.com/in/thomaub",
+    "email": "thomas@ooakdata.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 7,
+    "company": "Bloomy",
+    "name": "Alex Southmayd",
+    "linkedin": "https://www.linkedin.com/in/alex-southmayd/",
+    "email": "alex@bloomylearning.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 8,
+    "company": "Traceforce",
+    "name": "Xia Hua",
+    "linkedin": "https://www.linkedin.com/in/xia-hua-ph-d-28856a30/",
+    "email": "xia@traceforce.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 8,
+    "company": "Traceforce",
+    "name": "Varun Wadhwa",
+    "linkedin": "https://www.linkedin.com/in/varunwadhwarcds",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 9,
+    "company": "screenpipe",
+    "name": "Louis Beaumont",
+    "linkedin": "https://www.linkedin.com/in/louis030195/",
+    "email": "louis@screenpi.pe",
+    "email_status": "verified"
+  },
+  {
+    "row": 10,
+    "company": "Rise Reforming",
+    "name": "George Rose",
+    "linkedin": "https://www.linkedin.com/in/george-rose25/",
+    "email": "george@rise-reforming.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 10,
+    "company": "Rise Reforming",
+    "name": "Lucas Zubillaga",
+    "linkedin": "https://www.linkedin.com/in/lucaszubillagamaharg/",
+    "email": "lucas@rise-reforming.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 10,
+    "company": "Rise Reforming",
+    "name": "Jona van Oord",
+    "linkedin": "https://www.linkedin.com/in/jonavanoord/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 11,
+    "company": "Parasma",
+    "name": "Sean Cole",
+    "linkedin": "https://www.linkedin.com/in/sean-cole-8985a4207/",
+    "email": "seanc@parasma.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 12,
+    "company": "Torus",
+    "name": "Marcus Lima",
+    "linkedin": "https://www.linkedin.com/in/marcus-lima-144974101/",
+    "email": "marcus@usetorus.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 12,
+    "company": "Torus",
+    "name": "Rahul Thayil",
+    "linkedin": "https://www.linkedin.com/in/rahul-thayil/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 13,
+    "company": "Huscarl",
+    "name": "Alex Musy",
+    "linkedin": "https://www.linkedin.com/in/alexandre-musy-653012148/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 14,
+    "company": "Intelligence Factory",
+    "name": "Yash Sinha",
+    "linkedin": "https://www.linkedin.com/in/yash-sinha-556b411b3/",
+    "email": "yash@intelligence-factory.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 14,
+    "company": "Intelligence Factory",
+    "name": "Jalaj Shukla",
+    "linkedin": "https://www.linkedin.com/in/jalaj-shukla-635005167/",
+    "email": "jalaj@intelligence-factory.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 15,
+    "company": "KugelAudio",
+    "name": "Viktor Presber",
+    "linkedin": "https://www.linkedin.com/in/viktor-presber",
+    "email": "viktor@kugelaudio.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 17,
+    "company": "Astraea",
+    "name": "Joshua Wang",
+    "linkedin": "https://www.linkedin.com/in/joshua-wang-229196319/",
+    "email": "josh@tryastraea.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 17,
+    "company": "Astraea",
+    "name": "Sanmay Sarada",
+    "linkedin": "https://www.linkedin.com/in/sanmay-sarada/",
+    "email": "sanmay@tryastraea.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 19,
+    "company": "Asendia AI",
+    "name": "Rihab Lajmi",
+    "linkedin": "https://www.linkedin.com/in/rihab-l-085182164/",
+    "email": "rihab_lji@asendia.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 19,
+    "company": "Asendia AI",
+    "name": "Badis Zormati",
+    "linkedin": "https://www.linkedin.com/in/badis-zormati/",
+    "email": "badis_zti@asendia.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 20,
+    "company": "AgentPhone",
+    "name": "Manav Modi",
+    "linkedin": "https://www.linkedin.com/in/manav2modi/",
+    "email": "manav@agentphone.to",
+    "email_status": "verified"
+  },
+  {
+    "row": 20,
+    "company": "AgentPhone",
+    "name": "Meet Modi",
+    "linkedin": "https://www.linkedin.com/in/meetmodi-/",
+    "email": "mmodi@dailybruin.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 21,
+    "company": "Runtime",
+    "name": "Gus Trigos",
+    "linkedin": "https://www.linkedin.com/in/gustavoatrigos",
+    "email": "gus@runtm.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 23,
+    "company": "Arzana",
+    "name": "William Alexander",
+    "linkedin": "https://www.linkedin.com/in/william--alexander/",
+    "email": "william@arzana.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 23,
+    "company": "Arzana",
+    "name": "Marshall Kools",
+    "linkedin": "https://www.linkedin.com/in/marshallkools/",
+    "email": "kools@arzana.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 24,
+    "company": "OpenWork",
+    "name": "Ben Shafii",
+    "linkedin": "https://www.linkedin.com/in/ben-shafii-450039107/",
+    "email": "ben@openworklabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 25,
+    "company": "Eden Robotics",
+    "name": "Stamatios Floratos",
+    "linkedin": "https://www.linkedin.com/in/stamatis-floratos-535b19244",
+    "email": "stamatis@edenrobotics.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 25,
+    "company": "Eden Robotics",
+    "name": "Joseph Humphreys",
+    "linkedin": "https://www.linkedin.com/in/joseph-humphreys-1163b8150",
+    "email": "joey@edenrobotics.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 26,
+    "company": "ANORIA",
+    "name": "Michael Belhassen",
+    "linkedin": "https://www.linkedin.com/in/michael-belhassen/",
+    "email": "michael@anoria.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 27,
+    "company": "BioStack Platforms",
+    "name": "Sanat Mishra",
+    "linkedin": "https://www.linkedin.com/in/sanat-m-4b5077a4/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 27,
+    "company": "BioStack Platforms",
+    "name": "Parth Patwa",
+    "linkedin": "https://www.linkedin.com/in/parth-patwa/",
+    "email": "parth@getbiostack.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 28,
+    "company": "Ardent",
+    "name": "Vikram Chennai",
+    "linkedin": "https://www.linkedin.com/in/vikram-chennai/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 29,
+    "company": "Kuli",
+    "name": "Jonathan Hassan",
+    "linkedin": "https://www.linkedin.com/in/jonathan-salvador-hassan/",
+    "email": "jonathan@kuli.one",
+    "email_status": "verified"
+  },
+  {
+    "row": 30,
+    "company": "Tasklet",
+    "name": "Jonny Dimond",
+    "linkedin": "https://www.linkedin.com/in/jonnydimond/",
+    "email": "jonny@shortwave.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 30,
+    "company": "Tasklet",
+    "name": "Andrew Lee",
+    "linkedin": "https://www.linkedin.com/in/startupandrew/",
+    "email": "andrew@shortwave.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 31,
+    "company": "Aseon Labs",
+    "name": "George Kalligeros",
+    "linkedin": "https://www.linkedin.com/in/kalligeros",
+    "email": "george@aseonlabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 31,
+    "company": "Aseon Labs",
+    "name": "Dan Keene",
+    "linkedin": "https://www.linkedin.com/in/dancbkeene/",
+    "email": "dan@aseonlabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 32,
+    "company": "Collar",
+    "name": "Kazel Koh En Yang",
+    "linkedin": "https://www.linkedin.com/in/kazel-koh-en-yang-811172186",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 32,
+    "company": "Collar",
+    "name": "Jamie Yau",
+    "linkedin": "https://www.linkedin.com/in/jamiey3u/",
+    "email": "jamie@usecollarai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 33,
+    "company": "Minicor",
+    "name": "Faizaan Chishtie",
+    "linkedin": "https://www.linkedin.com/in/fchishtie/",
+    "email": "faiz@minicor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 34,
+    "company": "River Markets",
+    "name": "Oscar Levy",
+    "linkedin": "https://www.linkedin.com/in/oscar-levy/",
+    "email": "oscar@rivermarkets.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 34,
+    "company": "River Markets",
+    "name": "Antonin Parrot",
+    "linkedin": "https://www.linkedin.com/in/antonin-parrot-a16625196",
+    "email": "antonin@rivermarkets.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 35,
+    "company": "Complir",
+    "name": "Gustav Bang",
+    "linkedin": "https://www.linkedin.com/in/gustavbangn/",
+    "email": "gustav@complir.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 35,
+    "company": "Complir",
+    "name": "Marc Kaa Brejner",
+    "linkedin": "https://www.linkedin.com/in/marc-kaa-brejner/",
+    "email": "marc@complir.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 35,
+    "company": "Complir",
+    "name": "Tine Kühnel",
+    "linkedin": "https://www.linkedin.com/in/tinekuhnel/",
+    "email": "tine@complir.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 36,
+    "company": "Prototyping.io",
+    "name": "Revanth Bodepudi",
+    "linkedin": "https://www.linkedin.com/in/revanth279/",
+    "email": "revanth@prototyping.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 36,
+    "company": "Prototyping.io",
+    "name": "Prerit Oberai",
+    "linkedin": "https://www.linkedin.com/in/preritoberai",
+    "email": "prerit@prototyping.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 37,
+    "company": "Lumius",
+    "name": "Tri Vu",
+    "linkedin": "https://www.linkedin.com/in/tri-vu-pa/",
+    "email": "tri@lumius-imaging.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 37,
+    "company": "Lumius",
+    "name": "Luca Menozzi",
+    "linkedin": "https://www.linkedin.com/in/luca-menozzi-7490a6154",
+    "email": "luca@lumius-imaging.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 38,
+    "company": "Adialante",
+    "name": "Efrain Torres",
+    "linkedin": "https://www.linkedin.com/in/dr-efra%C3%ADn-torres-85293512a/",
+    "email": "efrain@adialante.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 38,
+    "company": "Adialante",
+    "name": "Parker Jenkins",
+    "linkedin": "https://www.linkedin.com/in/parker-jenkins-486893130/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 39,
+    "company": "Gojiberry AI",
+    "name": "Pierre-Eliott Lallemant",
+    "linkedin": "https://www.linkedin.com/in/pelall/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 39,
+    "company": "Gojiberry AI",
+    "name": "Romàn Czerny",
+    "linkedin": "https://www.linkedin.com/in/roman-cherny-a32069419/?skipRedirect=true",
+    "email": "roman@gojiberry.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 39,
+    "company": "Gojiberry AI",
+    "name": "Dylan TEIXEIRA",
+    "linkedin": "https://www.linkedin.com/in/dylan-txa-b88b0a418/",
+    "email": "dylan@gojiberry.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 40,
+    "company": "Callab AI",
+    "name": "Haithem Kchaou",
+    "linkedin": "https://www.linkedin.com/in/haithemkchaou/",
+    "email": "haithem@callab.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 40,
+    "company": "Callab AI",
+    "name": "Chehir Dhaouadi",
+    "linkedin": "https://www.linkedin.com/in/chehirdhawedi/",
+    "email": "chehir@callab.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 41,
+    "company": "Andco",
+    "name": "Ryan Xue",
+    "linkedin": "https://www.linkedin.com/in/ryanxue/",
+    "email": "ryan@useandco.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 41,
+    "company": "Andco",
+    "name": "Michael Lemm",
+    "linkedin": "https://www.linkedin.com/in/michael-s-lemm/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 42,
+    "company": "Standout",
+    "name": "Alexis Aftalion",
+    "linkedin": "https://www.linkedin.com/in/alexisaftalion",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 42,
+    "company": "Standout",
+    "name": "Witold de La Chapelle",
+    "linkedin": "https://www.linkedin.com/in/witold-dlc/",
+    "email": "witold@standout.work",
+    "email_status": "verified"
+  },
+  {
+    "row": 43,
+    "company": "KelAI",
+    "name": "Jeremie Cohen",
+    "linkedin": "https://www.linkedin.com/in/jeremcoh/",
+    "email": "jeremie@kelaicapital.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 44,
+    "company": "Juno",
+    "name": "Marshall Gould",
+    "linkedin": "https://www.linkedin.com/in/marshall-gould/",
+    "email": "marshall@juno-chat.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 44,
+    "company": "Juno",
+    "name": "Isaac Tolley",
+    "linkedin": "https://www.linkedin.com/in/isaactolley/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 45,
+    "company": "Kinro",
+    "name": "Pierre-Alexandre Kamienny",
+    "linkedin": "https://www.linkedin.com/in/pakamienny/",
+    "email": "pierrealex@kinro.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 45,
+    "company": "Kinro",
+    "name": "Parth Ainampudi",
+    "linkedin": "https://www.linkedin.com/in/partha42/",
+    "email": "parth@kinro.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 45,
+    "company": "Kinro",
+    "name": "Corentin Hugot",
+    "linkedin": "https://www.linkedin.com/in/corentin-hugot/",
+    "email": "corentin@kinro.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 46,
+    "company": "Hub",
+    "name": "Tim Sprecher",
+    "linkedin": "https://www.linkedin.com/in/tim-sprecher-2a705220a/",
+    "email": "tim@hub.xyz",
+    "email_status": "verified"
+  },
+  {
+    "row": 46,
+    "company": "Hub",
+    "name": "Armin Kiani",
+    "linkedin": "https://www.linkedin.com/in/armin-k-3439033ab/",
+    "email": "armin@hub.xyz",
+    "email_status": "extrapolated"
+  },
+  {
+    "row": 49,
+    "company": "Nine Fives",
+    "name": "Noah Levy",
+    "linkedin": "https://www.linkedin.com/in/noahmslevy/",
+    "email": "noah@ninefives.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 49,
+    "company": "Nine Fives",
+    "name": "Andrew Kurtz",
+    "linkedin": "https://www.linkedin.com/in/andrew-e-kurtz/",
+    "email": "andrew@ninefives.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 50,
+    "company": "Lightsprint",
+    "name": "Ben Ong",
+    "linkedin": "https://www.linkedin.com/in/benj-ong/",
+    "email": "benong@lightsprint.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 50,
+    "company": "Lightsprint",
+    "name": "Heng Hong Lee",
+    "linkedin": "https://www.linkedin.com/in/henghonglee",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 51,
+    "company": "Rudus",
+    "name": "Rishi Pankhaniya",
+    "linkedin": "https://www.linkedin.com/in/rishi-pankhaniya-b69649183/",
+    "email": "rishi@rudus.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 51,
+    "company": "Rudus",
+    "name": "Sahil Goel",
+    "linkedin": "https://www.linkedin.com/in/sahilgoel05",
+    "email": "sahil@rudus.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 52,
+    "company": "Replicas",
+    "name": "Connor Loi",
+    "linkedin": "https://www.linkedin.com/in/connor-loi/",
+    "email": "connor@replicas.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 52,
+    "company": "Replicas",
+    "name": "Saai Arora",
+    "linkedin": "https://www.linkedin.com/in/saai-arora-2a94921b9/",
+    "email": "saai@replicas.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 53,
+    "company": "PerfectBit, Inc.",
+    "name": "Seiji Yamamoto",
+    "linkedin": "https://www.linkedin.com/in/seiji-yamamoto-a630897/",
+    "email": "seiji@perfectbit.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 53,
+    "company": "PerfectBit, Inc.",
+    "name": "Peter Vajda",
+    "linkedin": "https://www.linkedin.com/in/p%C3%A9ter-vajda-9a03aaa/",
+    "email": "vajdap@perfectbit.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 54,
+    "company": "primitive",
+    "name": "Ethan Byrd",
+    "linkedin": "https://www.linkedin.com/in/etbyrd/",
+    "email": "ethan@corp.primitive.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 55,
+    "company": "Hedge",
+    "name": "Luke Button",
+    "linkedin": "https://www.linkedin.com/in/lukebutton/",
+    "email": "luke@hedgespecialty.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 55,
+    "company": "Hedge",
+    "name": "Luke Rosa",
+    "linkedin": "https://www.linkedin.com/in/luke-rosa-4a2717160",
+    "email": "lr@hedgespecialty.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 57,
+    "company": "Wayco",
+    "name": "Iqbol Temirkhojaev",
+    "linkedin": "https://www.linkedin.com/in/iqbolkhoja/",
+    "email": "iqbol@wayco.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 58,
+    "company": "Dispatch",
+    "name": "Payton Case",
+    "linkedin": "https://www.linkedin.com/in/paytoncase/",
+    "email": "payton@dispatch.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 58,
+    "company": "Dispatch",
+    "name": "Andrew Mello",
+    "linkedin": "https://www.linkedin.com/in/andrew-mello/",
+    "email": "mello@astranis.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 59,
+    "company": "Aurorin CAD",
+    "name": "Michael Baron",
+    "linkedin": "https://www.linkedin.com/in/michael-andrew-baron/",
+    "email": "michael@aurorincad.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 60,
+    "company": "VOYGR",
+    "name": "Vlad Baskakov",
+    "linkedin": "https://www.linkedin.com/in/vladbaskakov",
+    "email": "vlad@voygr.tech",
+    "email_status": "verified"
+  },
+  {
+    "row": 60,
+    "company": "VOYGR",
+    "name": "Yarik Markov",
+    "linkedin": "https://www.linkedin.com/in/yarik-markov-b40b8341/",
+    "email": "yarik@voygr.tech",
+    "email_status": "verified"
+  },
+  {
+    "row": 62,
+    "company": "Vela",
+    "name": "Gobhanu Sasankar Korisepati",
+    "linkedin": "https://www.linkedin.com/in/gobhanu/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 62,
+    "company": "Vela",
+    "name": "Saatvik Suryajit Korisepati",
+    "linkedin": "https://www.linkedin.com/in/saatvik-suryajit-korisepati",
+    "email": "saatvik@bookwithvela.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 63,
+    "company": "Booko",
+    "name": "Will Hall",
+    "linkedin": "https://www.linkedin.com/in/will-hall-a1160432b/",
+    "email": "will@bookoapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 63,
+    "company": "Booko",
+    "name": "Arjun Saluja",
+    "linkedin": "https://www.linkedin.com/in/arjun-saluja-a073b927a/",
+    "email": "arjun@bookoapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 64,
+    "company": "General Legal",
+    "name": "Ryan Walker",
+    "linkedin": "https://www.linkedin.com/in/ryanwalkerdata",
+    "email": "ryan@general.legal",
+    "email_status": "verified"
+  },
+  {
+    "row": 64,
+    "company": "General Legal",
+    "name": "J.P. Mohler",
+    "linkedin": "https://www.linkedin.com/in/jp-mohler/",
+    "email": "jp@general.legal",
+    "email_status": "verified"
+  },
+  {
+    "row": 64,
+    "company": "General Legal",
+    "name": "Javed Qadruddin",
+    "linkedin": "https://www.linkedin.com/in/javed-qadrud-din/",
+    "email": "javed@general.legal",
+    "email_status": "verified"
+  },
+  {
+    "row": 65,
+    "company": "Fort",
+    "name": "Paul Schneider",
+    "linkedin": "https://www.linkedin.com/in/paulcschneider",
+    "email": "paul@fort.cx",
+    "email_status": "verified"
+  },
+  {
+    "row": 65,
+    "company": "Fort",
+    "name": "Zac Valles",
+    "linkedin": "https://www.linkedin.com/in/zacvalles/",
+    "email": "zac@fort.cx",
+    "email_status": "verified"
+  },
+  {
+    "row": 66,
+    "company": "Balance",
+    "name": "Mathias Løvring",
+    "linkedin": "https://www.linkedin.com/in/mathias-lovring/",
+    "email": "mathias@getbalance.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 66,
+    "company": "Balance",
+    "name": "Gus Levinson",
+    "linkedin": "https://www.linkedin.com/in/gus-levinson/",
+    "email": "gus@getbalance.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 66,
+    "company": "Balance",
+    "name": "Emil Munk",
+    "linkedin": "https://www.linkedin.com/in/emil-munk/",
+    "email": "emil@getbalance.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 67,
+    "company": "Chasi",
+    "name": "Sarman Aulakh",
+    "linkedin": "https://www.linkedin.com/in/sarmanaulakh/",
+    "email": "sarman@chasi.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 68,
+    "company": "Superset",
+    "name": "Satya Patel",
+    "linkedin": "https://www.linkedin.com/in/saddlepaddle/",
+    "email": "satya@superset.sh",
+    "email_status": "verified"
+  },
+  {
+    "row": 69,
+    "company": "Polymath",
+    "name": "Dylan Ma",
+    "linkedin": "https://www.linkedin.com/in/dylan-ma-45725b158/",
+    "email": "dylan@polymathlabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 69,
+    "company": "Polymath",
+    "name": "Naren Yenuganti",
+    "linkedin": "https://www.linkedin.com/in/narenyenuganti/",
+    "email": "naren@polymathlabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 70,
+    "company": "Pocket",
+    "name": "Akshay Narisetti",
+    "linkedin": "https://www.linkedin.com/in/akshaynarisetti",
+    "email": "akshay@heypocket.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 70,
+    "company": "Pocket",
+    "name": "Gabriel Dymowski",
+    "linkedin": "https://www.linkedin.com/in/gabrieldymowski/",
+    "email": "gabriel@heypocket.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 71,
+    "company": "Samora AI",
+    "name": "Vineeth Kumar",
+    "linkedin": "https://www.linkedin.com/in/vineeth-kumar/",
+    "email": "vineeth@samora.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 71,
+    "company": "Samora AI",
+    "name": "Shakul Raj Sonker",
+    "linkedin": "https://www.linkedin.com/in/shakul-sonker-672626121",
+    "email": "shakul@samora.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 72,
+    "company": "Human Archive",
+    "name": "Raj Patel",
+    "linkedin": "https://www.linkedin.com/in/raj-patel2004/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 72,
+    "company": "Human Archive",
+    "name": "Rushil Agarwal",
+    "linkedin": "https://www.linkedin.com/in/rushilagarwal261205/",
+    "email": "rushil@humanarchive.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 72,
+    "company": "Human Archive",
+    "name": "Samay Maini",
+    "linkedin": "https://www.linkedin.com/in/samaymaini/",
+    "email": "samay@humanarchive.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 72,
+    "company": "Human Archive",
+    "name": "Shloke Patel",
+    "linkedin": "https://www.linkedin.com/in/shloke-patel/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 73,
+    "company": "Sitefire",
+    "name": "Jochen Madler",
+    "linkedin": "https://www.linkedin.com/in/jochen-madler/",
+    "email": "jochen@sitefire.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 73,
+    "company": "Sitefire",
+    "name": "Vincent Jeltsch",
+    "linkedin": "https://www.linkedin.com/in/vincent-jeltsch/",
+    "email": "vincent@sitefire.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 74,
+    "company": "9 Mothers",
+    "name": "Roman Khomenko",
+    "linkedin": "https://www.linkedin.com/in/dowakin/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 74,
+    "company": "9 Mothers",
+    "name": "Bogdan Pyzh",
+    "linkedin": "https://www.linkedin.com/in/bogdan-pyzh-b5b77388",
+    "email": "bogdan@9mothers.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 75,
+    "company": "Revion",
+    "name": "Zaki GW",
+    "linkedin": "https://www.linkedin.com/in/zaki-gw-63838014b/",
+    "email": "zaki@revion.inc",
+    "email_status": "verified"
+  },
+  {
+    "row": 76,
+    "company": "Maywood",
+    "name": "Drake Goodman",
+    "linkedin": "https://www.linkedin.com/in/drake-goodman/",
+    "email": "drake.goodman@maywoodai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 76,
+    "company": "Maywood",
+    "name": "Kent Goodman",
+    "linkedin": "https://www.linkedin.com/in/kent-goodman",
+    "email": "kent.goodman@maywoodai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 76,
+    "company": "Maywood",
+    "name": "Esteban Vizcaino",
+    "linkedin": "https://www.linkedin.com/in/esteban-vizcaino-9920a5210/",
+    "email": "esteban.vizcaino@maywoodai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 77,
+    "company": "Fenrock AI",
+    "name": "Charu Sharma",
+    "linkedin": "https://www.linkedin.com/in/charusharma1/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 77,
+    "company": "Fenrock AI",
+    "name": "Michael M",
+    "linkedin": "https://www.linkedin.com/in/fiveseventyeleven/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 78,
+    "company": "Seeing Systems",
+    "name": "Matthew Le Maitre",
+    "linkedin": "https://www.linkedin.com/in/mattlemaitre/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 78,
+    "company": "Seeing Systems",
+    "name": "Alexander Le Maitre",
+    "linkedin": "https://www.linkedin.com/in/alexander-le-maitre-a9138a159/",
+    "email": "alex@seeing-systems.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 80,
+    "company": "Cardboard",
+    "name": "Ishan Sharma",
+    "linkedin": "https://www.linkedin.com/in/ishandeveloper",
+    "email": "ishan@cardboard.sh",
+    "email_status": "verified"
+  },
+  {
+    "row": 82,
+    "company": "Pax Historia",
+    "name": "Ryan Zhang",
+    "linkedin": "https://www.linkedin.com/in/ryanz22",
+    "email": "ryan@paxhistoria.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 83,
+    "company": "Hex Security",
+    "name": "Ahmad Khan",
+    "linkedin": "https://www.linkedin.com/in/ahmad-khan-b6584b225/",
+    "email": "ahmad@hex.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 83,
+    "company": "Hex Security",
+    "name": "Prama Yudhistira",
+    "linkedin": "https://www.linkedin.com/in/pramayudhistira/",
+    "email": "prama@hex.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 84,
+    "company": "Proximitty",
+    "name": "Wye Yew Ho",
+    "linkedin": "https://www.linkedin.com/in/wyeyew/",
+    "email": "wyeyew@proximitty.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 84,
+    "company": "Proximitty",
+    "name": "Zi Zhang",
+    "linkedin": "https://www.linkedin.com/in/zizixcm/",
+    "email": "zi@proximitty.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 85,
+    "company": "Stilta",
+    "name": "Oskar Block",
+    "linkedin": "https://www.linkedin.com/in/oskarblock",
+    "email": "oskar@stilta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 85,
+    "company": "Stilta",
+    "name": "Oscar Adamsson",
+    "linkedin": "https://www.linkedin.com/in/oscaradamsson/",
+    "email": "oscar@stilta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 85,
+    "company": "Stilta",
+    "name": "Tobias Estreen",
+    "linkedin": "https://www.linkedin.com/in/tobiasestreen",
+    "email": "tobias@stilta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 85,
+    "company": "Stilta",
+    "name": "Petrus Werner",
+    "linkedin": "https://www.linkedin.com/in/petruswerner/",
+    "email": "petrus@stilta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 86,
+    "company": "Terranox AI",
+    "name": "Jade Checlair",
+    "linkedin": "https://www.linkedin.com/in/jade-checlair/",
+    "email": "jade@terranox.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 86,
+    "company": "Terranox AI",
+    "name": "Leeav Lipton",
+    "linkedin": "https://www.linkedin.com/in/leeavlipton",
+    "email": "leeav@terranox.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 87,
+    "company": "Ventura",
+    "name": "Swen Koller",
+    "linkedin": "https://www.linkedin.com/in/swenkoller/",
+    "email": "swen@ventura.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 87,
+    "company": "Ventura",
+    "name": "Jack Collins",
+    "linkedin": "https://www.linkedin.com/in/jackmpcollins/",
+    "email": "jack@ventura.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 88,
+    "company": "Sparkles",
+    "name": "Ai Daniil Bekirov",
+    "linkedin": "https://www.linkedin.com/in/aidaniilbekirov/",
+    "email": "dan@sparkles.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 89,
+    "company": "Salus",
+    "name": "Vedant Singh",
+    "linkedin": "https://www.linkedin.com/in/thevedantsingh/",
+    "email": "vedant@usesalus.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 90,
+    "company": "Moritz",
+    "name": "Pamir Ehsas",
+    "linkedin": "https://www.linkedin.com/in/pamirehsas/",
+    "email": "pamir@moritzlegal.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 90,
+    "company": "Moritz",
+    "name": "Stefan Mandaric",
+    "linkedin": "https://www.linkedin.com/in/stefan-mandaric/",
+    "email": "stefan@moritzlegal.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 91,
+    "company": "RamAIn",
+    "name": "Shourya Vir Jain",
+    "linkedin": "https://www.linkedin.com/in/shouryavirjain/",
+    "email": "shourya@ramain.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 91,
+    "company": "RamAIn",
+    "name": "Vansh Ramani",
+    "linkedin": "https://www.linkedin.com/in/ramanivansh/",
+    "email": "vansh@ramain.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 92,
+    "company": "Aemon",
+    "name": "Richard Zhou",
+    "linkedin": "https://www.linkedin.com/in/-richard-zhou-/",
+    "email": "richard@aemon.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 92,
+    "company": "Aemon",
+    "name": "Ray Xu",
+    "linkedin": "https://www.linkedin.com/in/yifei-ray-xu/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 93,
+    "company": "AutoSitu",
+    "name": "George Zhai",
+    "linkedin": "https://www.linkedin.com/in/george-zhai-213373141/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 93,
+    "company": "AutoSitu",
+    "name": "Xuanshu (Asher) Lin",
+    "linkedin": "https://www.linkedin.com/in/linxis01/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 94,
+    "company": "Cumulus Labs",
+    "name": "Veer Shah",
+    "linkedin": "https://www.linkedin.com/in/veer-shah-62aa8526a/",
+    "email": "veer@cumuluslabs.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 95,
+    "company": "Piris Labs",
+    "name": "Ali Khalatpour",
+    "linkedin": "https://www.linkedin.com/in/alikhalatpour",
+    "email": "alik@pirislabs.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 95,
+    "company": "Piris Labs",
+    "name": "Keyvan Moghadam",
+    "linkedin": "https://www.linkedin.com/in/keyvanrm/",
+    "email": "keyvan@pirislabs.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 96,
+    "company": "CellType",
+    "name": "David van Dijk",
+    "linkedin": "https://www.linkedin.com/in/david-van-dijk-b440286/",
+    "email": "david@celltype.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 96,
+    "company": "CellType",
+    "name": "Ivan Vrkic",
+    "linkedin": "https://www.linkedin.com/in/ivanvrkic",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 97,
+    "company": "10x Science",
+    "name": "David Roberts",
+    "linkedin": "https://www.linkedin.com/in/davidstephenroberts/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 97,
+    "company": "10x Science",
+    "name": "Andrew Reiter",
+    "linkedin": "https://www.linkedin.com/in/andrew-r-593066136",
+    "email": "andrew@10xscience.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 97,
+    "company": "10x Science",
+    "name": "Vishnu Tejus",
+    "linkedin": "https://www.linkedin.com/in/vishnutejus",
+    "email": "vishnu@10xscience.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 98,
+    "company": "Asimov",
+    "name": "Lyem Ningthou",
+    "linkedin": "https://www.linkedin.com/in/lyem-ningthou-5a09a4239",
+    "email": "lyem@tryasimov.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 99,
+    "company": "Lance",
+    "name": "Caleb Chan",
+    "linkedin": "https://www.linkedin.com/in/caleb-chan-327b14239/",
+    "email": "caleb@lance.live",
+    "email_status": "verified"
+  },
+  {
+    "row": 99,
+    "company": "Lance",
+    "name": "Gavin Brennen",
+    "linkedin": "https://www.linkedin.com/in/gavinbrennen/",
+    "email": "gavin@lance.live",
+    "email_status": "verified"
+  },
+  {
+    "row": 99,
+    "company": "Lance",
+    "name": "Gatik Trivedi",
+    "linkedin": "https://www.linkedin.com/in/gatik-trivedi",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 100,
+    "company": "RunAnywhere",
+    "name": "Sanchit Monga",
+    "linkedin": "https://www.linkedin.com/in/sanchitmonga22/",
+    "email": "san@runanywhere.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 100,
+    "company": "RunAnywhere",
+    "name": "Shubham Malhotra",
+    "linkedin": "https://www.linkedin.com/in/shubham-malhotra-fg890a23a/",
+    "email": "shubham@runanywhere.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 101,
+    "company": "Ruma Care",
+    "name": "Meng Fei Shen",
+    "linkedin": "https://www.linkedin.com/in/mengfei-shen/",
+    "email": "ms@rumacare.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 101,
+    "company": "Ruma Care",
+    "name": "Christina Huang",
+    "linkedin": "https://www.linkedin.com/in/christina-huang-507901a6/",
+    "email": "christina@rumacare.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 102,
+    "company": "One Robot",
+    "name": "Hemanth Sarabu",
+    "linkedin": "https://www.linkedin.com/in/hemanth-sarabu/",
+    "email": "hemanth@onerobot.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 103,
+    "company": "Didit",
+    "name": "Alberto Rosas",
+    "linkedin": "https://www.linkedin.com/in/albertorosasg/",
+    "email": "alberto.rosas@didit.me",
+    "email_status": "verified"
+  },
+  {
+    "row": 103,
+    "company": "Didit",
+    "name": "Alejandro Rosas",
+    "linkedin": "https://www.linkedin.com/in/alejandrorosasgarcia/",
+    "email": "alejandro.rosas@didit.me",
+    "email_status": "verified"
+  },
+  {
+    "row": 104,
+    "company": "Imperfect",
+    "name": "Matin Tamizi",
+    "linkedin": "https://www.linkedin.com/in/mtamizi",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 105,
+    "company": "Payna",
+    "name": "Aaron Chen",
+    "linkedin": "https://www.linkedin.com/in/aaron-c2024/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 105,
+    "company": "Payna",
+    "name": "He Song",
+    "linkedin": "https://www.linkedin.com/in/he-song/",
+    "email": "hesong@paena.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 106,
+    "company": "Clara",
+    "name": "George Favvas",
+    "linkedin": "https://www.linkedin.com/in/georgefavvas",
+    "email": "george@clarahealth.us",
+    "email_status": "verified"
+  },
+  {
+    "row": 106,
+    "company": "Clara",
+    "name": "Zeeshan Ahmed",
+    "linkedin": "https://www.linkedin.com/in/zeeshan1293/",
+    "email": "zeeshan@clarahealth.us",
+    "email_status": "verified"
+  },
+  {
+    "row": 107,
+    "company": "Ploy",
+    "name": "Bryant Chou",
+    "linkedin": "https://www.linkedin.com/in/bryantchou",
+    "email": "bryant@runploy.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 108,
+    "company": "CatchBack Cards",
+    "name": "Joseph Zhang",
+    "linkedin": "https://www.linkedin.com/in/joseph-zhang-116152187/",
+    "email": "joseph@catchbackcards.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 108,
+    "company": "CatchBack Cards",
+    "name": "Sophia Kim",
+    "linkedin": "https://www.linkedin.com/in/sophia-sol-kim/",
+    "email": "sophia@catchbackcards.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 109,
+    "company": "Mantis",
+    "name": "Georgia Witchel",
+    "linkedin": "https://www.linkedin.com/in/georgia-witchel-852b78149/",
+    "email": "georgia@mantisbiotech.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 111,
+    "company": "Moss",
+    "name": "Sri Raghu Malireddi",
+    "linkedin": "https://www.linkedin.com/in/r4ghu",
+    "email": "sri@moss.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 111,
+    "company": "Moss",
+    "name": "Harsha Nalluru",
+    "linkedin": "https://www.linkedin.com/in/imharshanalluru/",
+    "email": "harsha@moss.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 112,
+    "company": "Clicks",
+    "name": "Dominik Helmreich",
+    "linkedin": "https://www.linkedin.com/in/dominik-helmreich-30574a1b0/",
+    "email": "dominik@goclicks.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 112,
+    "company": "Clicks",
+    "name": "Oliver Knapp",
+    "linkedin": "https://www.linkedin.com/in/oliverkn/",
+    "email": "oliver@goclicks.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 113,
+    "company": "Vector Legal",
+    "name": "Mitch Duncombe",
+    "linkedin": "https://www.linkedin.com/in/mitchellduncombe/",
+    "email": "mitch@vectorlegal.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 113,
+    "company": "Vector Legal",
+    "name": "Keenan Venuti",
+    "linkedin": "https://www.linkedin.com/in/keenan-venuti-in/",
+    "email": "keenan@vectorlegal.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 114,
+    "company": "Antigen",
+    "name": "Saad Jamal",
+    "linkedin": "https://www.linkedin.com/in/sadjamz/",
+    "email": "saad@claybird.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 114,
+    "company": "Antigen",
+    "name": "Abdullah Nauman",
+    "linkedin": "https://www.linkedin.com/in/abdullahnauman",
+    "email": "abdullah@antigen.sh",
+    "email_status": "verified"
+  },
+  {
+    "row": 115,
+    "company": "Velvet",
+    "name": "Lucas Mantovani",
+    "linkedin": "https://www.linkedin.com/in/lucas-mantovani-a446a61a9",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 115,
+    "company": "Velvet",
+    "name": "Lucas Tucker",
+    "linkedin": "https://www.linkedin.com/in/lucas-tucker-21b278175",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 116,
+    "company": "DiligenceSquared",
+    "name": "Frederik Hansen",
+    "linkedin": "https://www.linkedin.com/in/frederik-kofoed-hansen/",
+    "email": "frederik.hansen@diligencesquared.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 116,
+    "company": "DiligenceSquared",
+    "name": "Soren Biltoft-Knudsen",
+    "linkedin": "https://www.linkedin.com/in/søren-biltoft-knudsen-58010932/",
+    "email": "soren.biltoft@diligencesquared.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 117,
+    "company": "Lightberry",
+    "name": "Ali Attar",
+    "linkedin": "https://www.linkedin.com/in/attarali",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 117,
+    "company": "Lightberry",
+    "name": "Stephan Koenigstorfer",
+    "linkedin": "https://www.linkedin.com/in/stephankoe",
+    "email": "stephan@lightberry.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 117,
+    "company": "Lightberry",
+    "name": "Stephan Wolski",
+    "linkedin": "https://www.linkedin.com/in/stephan-wolski/",
+    "email": "wolski@lightberry.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 118,
+    "company": "The Hog",
+    "name": "Hudson Liao",
+    "linkedin": "https://www.linkedin.com/in/hudsonliao/",
+    "email": "hudson@thehog.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 119,
+    "company": "Telemetron",
+    "name": "Shivani Patel",
+    "linkedin": "https://www.linkedin.com/in/shivanijpatel/",
+    "email": "sam@airpinpoint.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 120,
+    "company": "Rovi Health",
+    "name": "Santosh Vallabhaneni",
+    "linkedin": "https://www.linkedin.com/in/santoshvallabhaneni/",
+    "email": "santosh@rovihealth.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 120,
+    "company": "Rovi Health",
+    "name": "Tarun Vallabhaneni",
+    "linkedin": "https://www.linkedin.com/in/tvallabh/",
+    "email": "tarun@rovihealth.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 121,
+    "company": "General Astronautics",
+    "name": "Bram Schork",
+    "linkedin": "https://www.linkedin.com/in/bramschork/",
+    "email": "bram@generalastro.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 122,
+    "company": "Jarmin",
+    "name": "Shirsendu Halder",
+    "linkedin": "https://www.linkedin.com/in/shirsenduhalder/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 122,
+    "company": "Jarmin",
+    "name": "Zack Leman",
+    "linkedin": "https://www.linkedin.com/in/zackleman/",
+    "email": "zack@jarmin.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 123,
+    "company": "Exonic",
+    "name": "Ben Brimacombe",
+    "linkedin": "https://www.linkedin.com/in/benjamin-brimacombe/",
+    "email": "ben@exonic.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 124,
+    "company": "Karumi",
+    "name": "Pablo Omenaca",
+    "linkedin": "https://www.linkedin.com/in/pablo-omenaca-muro/",
+    "email": "pablo@karumi.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 126,
+    "company": "Sava",
+    "name": "Nimit Maru",
+    "linkedin": "https://www.linkedin.com/in/nimit/",
+    "email": "nimit@savahq.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 126,
+    "company": "Sava",
+    "name": "Rush Sadiwala",
+    "linkedin": "https://www.linkedin.com/in/rushabh-sadiwala/",
+    "email": "rush@savahq.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 127,
+    "company": "Metorial",
+    "name": "Karim (Wen) Rahme",
+    "linkedin": "https://www.linkedin.com/in/karim-rahme",
+    "email": "karim@metorial.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 127,
+    "company": "Metorial",
+    "name": "Tobias Herber",
+    "linkedin": "https://www.linkedin.com/in/tobias-herber/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 128,
+    "company": "Kalpa Labs",
+    "name": "Gautam Jha",
+    "linkedin": "https://www.linkedin.com/in/gautam-jha37/",
+    "email": "gautam@kalpalabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 129,
+    "company": "Lua Global Inc",
+    "name": "Lorcan O Cathain",
+    "linkedin": "https://www.linkedin.com/in/lorcan-o-cathain/",
+    "email": "lorcan@heylua.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 129,
+    "company": "Lua Global Inc",
+    "name": "Stefan Kruger",
+    "linkedin": "https://www.linkedin.com/in/stefan-kruger-0957b168/",
+    "email": "stefan@heylua.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 131,
+    "company": "Zalos",
+    "name": "William Fairbairn",
+    "linkedin": "https://www.linkedin.com/in/willfairbairn/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 131,
+    "company": "Zalos",
+    "name": "Hung Hoang",
+    "linkedin": "https://www.linkedin.com/in/hxuanhung/",
+    "email": "hung@zalos.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 132,
+    "company": "Aside",
+    "name": "Sanghun Lee",
+    "linkedin": "https://www.linkedin.com/in/dsa28s/",
+    "email": "dora@at.studio",
+    "email_status": "verified"
+  },
+  {
+    "row": 133,
+    "company": "Scott AI",
+    "name": "David Maulick",
+    "linkedin": "https://www.linkedin.com/in/davidemaulick/",
+    "email": "david@tryscott.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 133,
+    "company": "Scott AI",
+    "name": "Devin Cintron",
+    "linkedin": "https://www.linkedin.com/in/devin-cintron",
+    "email": "devin@tryscott.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 134,
+    "company": "Imagine AI",
+    "name": "Sky Yang",
+    "linkedin": "https://www.linkedin.com/in/skyyang/",
+    "email": "sky@imagineai.me",
+    "email_status": "verified"
+  },
+  {
+    "row": 134,
+    "company": "Imagine AI",
+    "name": "Neo Lee",
+    "linkedin": "https://www.linkedin.com/in/neo-lky",
+    "email": "neo@imagineai.me",
+    "email_status": "verified"
+  },
+  {
+    "row": 136,
+    "company": "Thesis",
+    "name": "Sergio Charles",
+    "linkedin": "https://www.linkedin.com/in/sergio-charles-5a8052134/",
+    "email": "sergio@thesislabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 136,
+    "company": "Thesis",
+    "name": "Luigi Charles",
+    "linkedin": "https://www.linkedin.com/in/luigicharles",
+    "email": "luigi@thesislabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 137,
+    "company": "ComplyDo",
+    "name": "Leo Schuhmann",
+    "linkedin": "https://www.linkedin.com/in/leo-schuhmann-324927182/",
+    "email": "leo.schuhmann@complydo.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 137,
+    "company": "ComplyDo",
+    "name": "Moritz Moser",
+    "linkedin": "https://www.linkedin.com/in/moritz-moser-99b3a320a/",
+    "email": "moritz.moser@complydo.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 137,
+    "company": "ComplyDo",
+    "name": "Matthias Schneider",
+    "linkedin": "https://www.linkedin.com/in/matthias-schneider-134391223/",
+    "email": "matthias.schneider@complydo.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 138,
+    "company": "Bravi",
+    "name": "Anas Bouassami",
+    "linkedin": "https://www.linkedin.com/in/anas-bouassami",
+    "email": "anas@bravi.app",
+    "email_status": "verified"
+  },
+  {
+    "row": 138,
+    "company": "Bravi",
+    "name": "Pierre-Habte Nouvellon",
+    "linkedin": "https://www.linkedin.com/in/pierre-habte-nouvellon/",
+    "email": "pierrehabte@bravi.app",
+    "email_status": "verified"
+  },
+  {
+    "row": 139,
+    "company": "Sunflower",
+    "name": "Koby Conrad",
+    "linkedin": "https://www.linkedin.com/in/kobyconrad/",
+    "email": "koby@sunflowersober.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 140,
+    "company": "Multifactor",
+    "name": "Vivek Nair",
+    "linkedin": "https://www.linkedin.com/in/nair/",
+    "email": "vivek@multifactor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 141,
+    "company": "Allus AI",
+    "name": "Zhisen An",
+    "linkedin": "https://www.linkedin.com/in/zhisenan/",
+    "email": "jason.an@allus.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 141,
+    "company": "Allus AI",
+    "name": "Shijie Wang",
+    "linkedin": "https://www.linkedin.com/in/shijiew/",
+    "email": "shijie.wang@allus.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 142,
+    "company": "Unsiloed AI",
+    "name": "Aman Mishra",
+    "linkedin": "https://www.linkedin.com/in/aman005/",
+    "email": "aman@unsiloed.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 142,
+    "company": "Unsiloed AI",
+    "name": "Adnan Abbas",
+    "linkedin": "https://www.linkedin.com/in/adnan-abbas-903b711a2",
+    "email": "adnan@unsiloed.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 143,
+    "company": "SF Tensor",
+    "name": "Luk Koska",
+    "linkedin": "https://www.linkedin.com/in/lukkoska/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 143,
+    "company": "SF Tensor",
+    "name": "Tom Koska",
+    "linkedin": "https://www.linkedin.com/in/tomkoska/",
+    "email": "tom@sf-tensor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 144,
+    "company": "AnswerThis",
+    "name": "Ayush Garg",
+    "linkedin": "https://www.linkedin.com/in/ayush4921/",
+    "email": "ayush@answerthis.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 144,
+    "company": "AnswerThis",
+    "name": "Ryan McCarroll",
+    "linkedin": "https://www.linkedin.com/in/ryan-mccarroll-/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 145,
+    "company": "Semble AI",
+    "name": "Jonathan Tyshler",
+    "linkedin": "https://www.linkedin.com/in/jonathan-tyshler",
+    "email": "jonathan@sembleai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 145,
+    "company": "Semble AI",
+    "name": "Ethan Boyers",
+    "linkedin": "https://www.linkedin.com/in/ethan-boyers/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 146,
+    "company": "Flick",
+    "name": "Ray Wang",
+    "linkedin": "https://www.linkedin.com/in/ruiwang3/",
+    "email": "ray@flick.art",
+    "email_status": "verified"
+  },
+  {
+    "row": 146,
+    "company": "Flick",
+    "name": "Zoey Zhang",
+    "linkedin": "https://www.linkedin.com/in/z0ey",
+    "email": "zoey@flick.art",
+    "email_status": "verified"
+  },
+  {
+    "row": 147,
+    "company": "hillclimb",
+    "name": "Jun Park",
+    "linkedin": "https://www.linkedin.com/in/jpark72/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 148,
+    "company": "AtlasGrid",
+    "name": "Oleg Kostour",
+    "linkedin": "https://www.linkedin.com/in/olegkostour/",
+    "email": "oleg@atlasgrid.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 148,
+    "company": "AtlasGrid",
+    "name": "Aram Aghababyan",
+    "linkedin": "https://www.linkedin.com/in/aaghababyan/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 148,
+    "company": "AtlasGrid",
+    "name": "Anton Krutiansky",
+    "linkedin": "https://www.linkedin.com/in/antonkrutiansky",
+    "email": "anton@atlasgrid.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 149,
+    "company": "Wardstone",
+    "name": "Sebastian Fischer",
+    "linkedin": "https://www.linkedin.com/in/sebastian-fischer-71ba9658/",
+    "email": "sebastian@wardstone.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 149,
+    "company": "Wardstone",
+    "name": "Tobias Fischer",
+    "linkedin": "https://www.linkedin.com/in/tobifischer",
+    "email": "tobias@wardstone.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 150,
+    "company": "Nessie",
+    "name": "Anna Zhang",
+    "linkedin": "https://www.linkedin.com/in/anna-zhang-y/",
+    "email": "anna@nessielabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 150,
+    "company": "Nessie",
+    "name": "Tiger Wang",
+    "linkedin": "https://www.linkedin.com/in/tiger-wang-6a9b06189/",
+    "email": "tiger@nessielabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 151,
+    "company": "Hypercubic",
+    "name": "Sai Gurrapu",
+    "linkedin": "https://www.linkedin.com/in/saig18",
+    "email": "sai@hypercubic.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 151,
+    "company": "Hypercubic",
+    "name": "Aayush Naik",
+    "linkedin": "https://www.linkedin.com/in/aayn/",
+    "email": "aayush@hypercubic.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 152,
+    "company": "Cranston AI",
+    "name": "Max Minsker",
+    "linkedin": "https://www.linkedin.com/in/max-minsker",
+    "email": "max@cranston.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 153,
+    "company": "Trelium",
+    "name": "Abhimanyu Yadav",
+    "linkedin": "https://www.linkedin.com/in/abhiy1",
+    "email": "abhimanyu@questom.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 154,
+    "company": "Soren",
+    "name": "Kevin Xie",
+    "linkedin": "https://www.linkedin.com/in/kevinxie06",
+    "email": "kevin@neo.com",
+    "email_status": "extrapolated"
+  },
+  {
+    "row": 155,
+    "company": "Deeptrace",
+    "name": "Andy Lee",
+    "linkedin": "https://www.linkedin.com/in/andy-lee-126073148/",
+    "email": "andy@deeptrace.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 155,
+    "company": "Deeptrace",
+    "name": "Sri Somasundaram",
+    "linkedin": "https://www.linkedin.com/in/srinath-somasundaram-768bb8210/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 156,
+    "company": "Aspect",
+    "name": "Gurish Sharma",
+    "linkedin": "https://www.linkedin.com/in/gurish-sharma-/",
+    "email": "gurish@aspect.inc",
+    "email_status": "verified"
+  },
+  {
+    "row": 156,
+    "company": "Aspect",
+    "name": "Edison Chiu",
+    "linkedin": "https://www.linkedin.com/in/edison-chiu",
+    "email": "edison@aspect.inc",
+    "email_status": "verified"
+  },
+  {
+    "row": 156,
+    "company": "Aspect",
+    "name": "Bright Xu",
+    "linkedin": "https://www.linkedin.com/in/brightxu/",
+    "email": "bright@aspect.inc",
+    "email_status": "verified"
+  },
+  {
+    "row": 157,
+    "company": "Hyperspell",
+    "name": "Conor Brennan-Burke",
+    "linkedin": "https://www.linkedin.com/in/conorbrennanburke/",
+    "email": "conor@hyperspell.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 158,
+    "company": "Bolna AI",
+    "name": "Maitreya Wagh",
+    "linkedin": "https://www.linkedin.com/in/maitreya-wagh/",
+    "email": "maitreya@bolna.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 159,
+    "company": "Parrot",
+    "name": "Amir Hanna",
+    "linkedin": "https://www.linkedin.com/in/amirhanna1",
+    "email": "amir@parrotapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 159,
+    "company": "Parrot",
+    "name": "Erik Dahl",
+    "linkedin": "https://www.linkedin.com/in/-erik-dahl-",
+    "email": "erik@parrotapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 159,
+    "company": "Parrot",
+    "name": "Julia Hudea",
+    "linkedin": "https://www.linkedin.com/in/julia-hudea-aa582414a/",
+    "email": "julia@parrotapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 160,
+    "company": "Brickwise",
+    "name": "Elias Kassell",
+    "linkedin": "https://www.linkedin.com/in/eliaskassell/",
+    "email": "elias@brickwiseai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 161,
+    "company": "Structured AI",
+    "name": "Raymond Zhao",
+    "linkedin": "https://www.linkedin.com/in/raymondz1/",
+    "email": "raymond@getstructured.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 161,
+    "company": "Structured AI",
+    "name": "Issy Greenslade",
+    "linkedin": "https://www.linkedin.com/in/isabelgreenslade/",
+    "email": "issy@getstructured.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 161,
+    "company": "Structured AI",
+    "name": "Brandon Abreu Smith",
+    "linkedin": "https://www.linkedin.com/in/brandon-abreu-smith/",
+    "email": "brandon@getstructured.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 162,
+    "company": "Uplane",
+    "name": "Julius Körfgen",
+    "linkedin": "https://www.linkedin.com/in/julius-koerfgen/",
+    "email": "julius@uplane.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 162,
+    "company": "Uplane",
+    "name": "Marvin Abdel-Massih",
+    "linkedin": "https://www.linkedin.com/in/marvinabdel-massih/",
+    "email": "marvin@uplane.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 162,
+    "company": "Uplane",
+    "name": "Lukas Vollmer",
+    "linkedin": "https://www.linkedin.com/in/lukasvollmer/",
+    "email": "lukas@uplane.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 163,
+    "company": "AirCaps",
+    "name": "Madhav Lavakare",
+    "linkedin": "https://www.linkedin.com/in/madhav-lavakare/",
+    "email": "madhav@aircaps.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 163,
+    "company": "AirCaps",
+    "name": "Nirbhay Narang",
+    "linkedin": "https://www.linkedin.com/in/nirbhay-singh-narang-6188a11ab/",
+    "email": "nirbhay@aircaps.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 164,
+    "company": "Brickanta",
+    "name": "Lucas Otterling",
+    "linkedin": "https://www.linkedin.com/in/lucas-otterling/",
+    "email": "lucas@brickanta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 164,
+    "company": "Brickanta",
+    "name": "Linus Bein Fahlander",
+    "linkedin": "https://www.linkedin.com/in/linus-bf/",
+    "email": "linus@brickanta.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 165,
+    "company": "F2",
+    "name": "Don Muir",
+    "linkedin": "https://www.linkedin.com/in/don-muir",
+    "email": "don@f2.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 166,
+    "company": "Nox Metals",
+    "name": "Zane Hengsperger",
+    "linkedin": "https://www.linkedin.com/in/zanehh/",
+    "email": "zane@noxmetals.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 167,
+    "company": "Digipals",
+    "name": "Peggy Wang",
+    "linkedin": "https://www.linkedin.com/in/peggy-wang-ego/",
+    "email": "peggy@digipals.app",
+    "email_status": "verified"
+  },
+  {
+    "row": 167,
+    "company": "Digipals",
+    "name": "Mathew Matakovic",
+    "linkedin": "https://www.linkedin.com/in/justatree/",
+    "email": "mathew@digipals.app",
+    "email_status": "verified"
+  },
+  {
+    "row": 168,
+    "company": "Uplift AI",
+    "name": "Hammad Malik",
+    "linkedin": "https://www.linkedin.com/in/hammad2",
+    "email": "hammad@upliftinitiative.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 169,
+    "company": "Luminal",
+    "name": "Matthew Gunton",
+    "linkedin": "https://www.linkedin.com/in/matthewjgunton/",
+    "email": "matthew@luminal.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 170,
+    "company": "Freya",
+    "name": "Tunga Bayrak",
+    "linkedin": "https://www.linkedin.com/in/tunga-bayrak/",
+    "email": "tunga@freyavoice.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 170,
+    "company": "Freya",
+    "name": "Tomas Nepala",
+    "linkedin": "https://www.linkedin.com/in/tomas-nepala",
+    "email": "tomas.nepala@renomia.cz",
+    "email_status": "verified"
+  },
+  {
+    "row": 171,
+    "company": "burnt",
+    "name": "Joseph Jacob",
+    "linkedin": "https://www.linkedin.com/in/josephjacob93",
+    "email": "jj@getburnt.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 171,
+    "company": "burnt",
+    "name": "Rhea Karimpanal",
+    "linkedin": "https://www.linkedin.com/in/rheakarimpanal/",
+    "email": "rhea@getburnt.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 172,
+    "company": "Avent",
+    "name": "Abhay Kalra",
+    "linkedin": "https://www.linkedin.com/in/abhay-kalra-683688214",
+    "email": "abhay@aventindustrial.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 173,
+    "company": "Veritus",
+    "name": "Joshua March",
+    "linkedin": "https://www.linkedin.com/in/joshuamarch/",
+    "email": "josh@veritus.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 173,
+    "company": "Veritus",
+    "name": "David Schlesinger",
+    "linkedin": "https://www.linkedin.com/in/davidschles/",
+    "email": "david@veritusagent.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 173,
+    "company": "Veritus",
+    "name": "Joseph Stein",
+    "linkedin": "https://www.linkedin.com/in/josephstein1",
+    "email": "joey@veritusagent.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 174,
+    "company": "NOSO LABS",
+    "name": "Winston Chi",
+    "linkedin": "https://www.linkedin.com/in/lwchi/",
+    "email": "winston@noso.so",
+    "email_status": "verified"
+  },
+  {
+    "row": 175,
+    "company": "Vulcan Technologies",
+    "name": "Tanner Jones",
+    "linkedin": "https://www.linkedin.com/in/tanner-jones-817192167/",
+    "email": "tanner@vulcan.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 175,
+    "company": "Vulcan Technologies",
+    "name": "Chris Minge",
+    "linkedin": "https://www.linkedin.com/in/chrisminge",
+    "email": "chris@vulcan-tech.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 177,
+    "company": "Perspectives Health",
+    "name": "Eshan Dosani",
+    "linkedin": "https://www.linkedin.com/in/eshan-dosani/",
+    "email": "eshan@perspectiveshealth.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 177,
+    "company": "Perspectives Health",
+    "name": "Kyle Jung",
+    "linkedin": "https://www.linkedin.com/in/kyle-hyun-woo-jung-a06814180/",
+    "email": "kyle@perspectiveshealth.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 179,
+    "company": "Fleetline",
+    "name": "Veer Juneja",
+    "linkedin": "https://www.linkedin.com/in/veer-juneja-67255417a/",
+    "email": "veer@fleetline.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 180,
+    "company": "stagewise",
+    "name": "Glenn Töws",
+    "linkedin": "https://www.linkedin.com/in/glenntws/",
+    "email": "glenn@stagewise.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 180,
+    "company": "stagewise",
+    "name": "Julian Goetze",
+    "linkedin": "https://www.linkedin.com/in/juliangoetze/",
+    "email": "julian@stagewise.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 181,
+    "company": "Juxta",
+    "name": "John Ferrara",
+    "linkedin": "https://www.linkedin.com/in/ferrara-john/",
+    "email": "john@usejuxta.org",
+    "email_status": "verified"
+  },
+  {
+    "row": 183,
+    "company": "Hera",
+    "name": "Peter Tribelhorn",
+    "linkedin": "https://www.linkedin.com/in/peter-tribelhorn-36a967142/",
+    "email": "peter@hera.video",
+    "email_status": "verified"
+  },
+  {
+    "row": 183,
+    "company": "Hera",
+    "name": "Chia-Lun Wu",
+    "linkedin": "https://www.linkedin.com/in/chialunwu/",
+    "email": "chia@hera.video",
+    "email_status": "verified"
+  },
+  {
+    "row": 184,
+    "company": "Locata",
+    "name": "Alejandro Salinas",
+    "linkedin": "https://www.linkedin.com/in/asalinas21/",
+    "email": "alejandro@locata.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 184,
+    "company": "Locata",
+    "name": "Joshua Chang",
+    "linkedin": "https://www.linkedin.com/in/joshua-r-chang/",
+    "email": "josh@locata.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 185,
+    "company": "Convexia",
+    "name": "Ayaan Parikh",
+    "linkedin": "https://www.linkedin.com/in/ayaan-parikh",
+    "email": "ayaan@convexia.bio",
+    "email_status": "verified"
+  },
+  {
+    "row": 185,
+    "company": "Convexia",
+    "name": "Rahul Vijayan",
+    "linkedin": "https://www.linkedin.com/in/rahulvijayan28/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 186,
+    "company": "Nautilus",
+    "name": "Ali Sareini",
+    "linkedin": "https://www.linkedin.com/in/alisareini/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 187,
+    "company": "Idler",
+    "name": "Ivan Chub",
+    "linkedin": "https://www.linkedin.com/in/ivanchub/",
+    "email": "ivan@idler.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 187,
+    "company": "Idler",
+    "name": "Tony Goss",
+    "linkedin": "https://www.linkedin.com/in/tony-goss-a53732132",
+    "email": "tony@idler.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 188,
+    "company": "Floot",
+    "name": "Yujian Yao",
+    "linkedin": "https://www.linkedin.com/in/yjyao/",
+    "email": "yuj@floot.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 188,
+    "company": "Floot",
+    "name": "Edward Look",
+    "linkedin": "https://www.linkedin.com/in/edwlk/",
+    "email": "ed@floot.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 189,
+    "company": "OS3",
+    "name": "Rishabh Chanana",
+    "linkedin": "https://www.linkedin.com/in/risos8200/",
+    "email": "rishabh@os3robotics.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 190,
+    "company": "Socratix AI",
+    "name": "Riya Jagetia",
+    "linkedin": "https://www.linkedin.com/in/riya-jagetia/",
+    "email": "riya@getsocratix.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 190,
+    "company": "Socratix AI",
+    "name": "Satya Vasanth Tumati",
+    "linkedin": "https://www.linkedin.com/in/satya-vasanth/",
+    "email": "satyavasanth@g.ucla.edu",
+    "email_status": "verified"
+  },
+  {
+    "row": 191,
+    "company": "Miso Labs",
+    "name": "Aoden Teo",
+    "linkedin": "https://www.linkedin.com/in/aodenteo/",
+    "email": "aoden@misolabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 191,
+    "company": "Miso Labs",
+    "name": "Cassidy Dalva",
+    "linkedin": "https://www.linkedin.com/in/cassidydalva/",
+    "email": "cassidy@misolabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 192,
+    "company": "ProcIndex",
+    "name": "Akash Thakur",
+    "linkedin": "https://www.linkedin.com/in/akashthakur1203",
+    "email": "akash.thakur@tryapril.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 193,
+    "company": "Finto",
+    "name": "Jonas Morgner",
+    "linkedin": "https://www.linkedin.com/in/jonasmorgner/",
+    "email": "jonas@finto.io",
+    "email_status": "extrapolated"
+  },
+  {
+    "row": 193,
+    "company": "Finto",
+    "name": "Linus Boehm",
+    "linkedin": "https://www.linkedin.com/in/linus-boehm/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 193,
+    "company": "Finto",
+    "name": "Lorenz Neuner",
+    "linkedin": "https://www.linkedin.com/in/lorenz-neuner/",
+    "email": "lorenz.neuner@finto.de",
+    "email_status": "verified"
+  },
+  {
+    "row": 194,
+    "company": "Relling",
+    "name": "Jai Relan",
+    "linkedin": "https://www.linkedin.com/in/jairelan/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 194,
+    "company": "Relling",
+    "name": "Anya Singh",
+    "linkedin": "https://www.linkedin.com/in/anya-singh/",
+    "email": "anya@rellingsystems.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 195,
+    "company": "Manufact",
+    "name": "Luigi Pederzani",
+    "linkedin": "https://www.linkedin.com/in/luigipederzani",
+    "email": "luigi@manufact.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 196,
+    "company": "Novaflow",
+    "name": "Aman Agarwal",
+    "linkedin": "https://www.linkedin.com/in/aman-agarwal-ca",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 197,
+    "company": "Perseus Defense",
+    "name": "Jason Cornelius",
+    "linkedin": "https://www.linkedin.com/in/jason-k-cornelius/",
+    "email": "jason@perseusdefense.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 197,
+    "company": "Perseus Defense",
+    "name": "Steve Messinger",
+    "linkedin": "https://www.linkedin.com/in/steve-messinger-a32680155/",
+    "email": "steve@perseusdefense.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 198,
+    "company": "Solva",
+    "name": "Herman Båverud Olsson",
+    "linkedin": "https://www.linkedin.com/in/hermanbaverudolsson/",
+    "email": "herman@solvatechnology.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 198,
+    "company": "Solva",
+    "name": "Sorena Amini",
+    "linkedin": "https://www.linkedin.com/in/sorenaamini",
+    "email": "sorena@solvatechnology.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 198,
+    "company": "Solva",
+    "name": "Linus Malmén",
+    "linkedin": "https://www.linkedin.com/in/linus-malmén-2588406a/",
+    "email": "linus@solvatechnology.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 199,
+    "company": "Nozomio",
+    "name": "Arlan Rakhmetzhanov",
+    "linkedin": "https://www.linkedin.com/in/arlan-rakhmetzhanov/",
+    "email": "arlan@nozomio.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 200,
+    "company": "Comena",
+    "name": "Jiehua Wu",
+    "linkedin": "https://www.linkedin.com/in/jiehua-wu/",
+    "email": "jiehua.wu@comena.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 200,
+    "company": "Comena",
+    "name": "Almo Sutedjo",
+    "linkedin": "https://www.linkedin.com/in/almo-sutedjo/",
+    "email": "almo.sutedjo@comena.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 201,
+    "company": "Flai",
+    "name": "Ari Polakof",
+    "linkedin": "https://www.linkedin.com/in/ari-polakof-78b976150/",
+    "email": "ari@useflai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 201,
+    "company": "Flai",
+    "name": "Juan Alzugaray",
+    "linkedin": "https://www.linkedin.com/in/jfalzugaray/",
+    "email": "juan@useflai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 201,
+    "company": "Flai",
+    "name": "Alen Polakof",
+    "linkedin": "https://www.linkedin.com/in/alenpolakof",
+    "email": "alen@useflai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 202,
+    "company": "b12 Labs",
+    "name": "Zlatko Jončev",
+    "linkedin": "https://www.linkedin.com/in/zlatkojoncev/",
+    "email": "zlatko@b12-labs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 202,
+    "company": "b12 Labs",
+    "name": "Andres Bran",
+    "linkedin": "https://www.linkedin.com/in/andrescmb",
+    "email": "andres@b12-labs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 203,
+    "company": "Interface",
+    "name": "Max Raven",
+    "linkedin": "https://www.linkedin.com/in/ravenmax/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 203,
+    "company": "Interface",
+    "name": "Peyton Shields",
+    "linkedin": "https://www.linkedin.com/in/peyton-shields",
+    "email": "peyton@theinterface.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 204,
+    "company": "IronLedger.ai",
+    "name": "Nick Amore",
+    "linkedin": "https://www.linkedin.com/in/nick-amore-6391a7129/",
+    "email": "nick@ironledger.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 204,
+    "company": "IronLedger.ai",
+    "name": "Samuel Li",
+    "linkedin": "https://www.linkedin.com/in/samuelli97/",
+    "email": "sam@ironledger.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 205,
+    "company": "Parachute",
+    "name": "Aria Vikram",
+    "linkedin": "https://www.linkedin.com/in/aria-vikram/",
+    "email": "aria@parachute-ai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 205,
+    "company": "Parachute",
+    "name": "Tony Yamin",
+    "linkedin": "https://www.linkedin.com/in/tyamin",
+    "email": "tony@parachute-ai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 206,
+    "company": "Kalinda",
+    "name": "Sayan Bhatia",
+    "linkedin": "https://www.linkedin.com/in/sayanbhatia/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 206,
+    "company": "Kalinda",
+    "name": "Sohil Bhatia",
+    "linkedin": "https://www.linkedin.com/in/sohilbhatia/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 207,
+    "company": "BootLoop",
+    "name": "Noah Pacik-Nelson",
+    "linkedin": "https://www.linkedin.com/in/noah-pacik-nelson/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 207,
+    "company": "BootLoop",
+    "name": "Chris Markus",
+    "linkedin": "https://www.linkedin.com/in/chris-markus/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 208,
+    "company": "Slashy",
+    "name": "Harsha Gaddipati",
+    "linkedin": "https://www.linkedin.com/in/harsha-gaddipati-032bb820a/",
+    "email": "harsha@getslashyapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 208,
+    "company": "Slashy",
+    "name": "Dhruv Roongta",
+    "linkedin": "https://www.linkedin.com/in/dhruv-roongta-421a7b214/",
+    "email": "dhruv@slashy.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 209,
+    "company": "CareSwift",
+    "name": "Brian Weigand",
+    "linkedin": "https://www.linkedin.com/in/brian-weigand/",
+    "email": "brian@careswift.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 209,
+    "company": "CareSwift",
+    "name": "Jonathan Zero",
+    "linkedin": "https://www.linkedin.com/in/jonathanzero/",
+    "email": "jonathan@careswift.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 210,
+    "company": "Pangolin",
+    "name": "Milo Schwartz",
+    "linkedin": "https://www.linkedin.com/in/miloaschwartz/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 210,
+    "company": "Pangolin",
+    "name": "Owen Schwartz",
+    "linkedin": "https://www.linkedin.com/in/owenschwartz",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 211,
+    "company": "Tesora",
+    "name": "Vivek Rao",
+    "linkedin": "https://www.linkedin.com/in/vivek-r-928871173/",
+    "email": "vivek@tesora.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 211,
+    "company": "Tesora",
+    "name": "Federico Reyes Gomez",
+    "linkedin": "https://www.linkedin.com/in/federico-reyes-gomez",
+    "email": "federico@tesora.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 212,
+    "company": "DeepAware AI (Robotics Center of Silicon Valley)",
+    "name": "Jerry Huang",
+    "linkedin": "https://www.linkedin.com/in/jerryh01/",
+    "email": "jerry@roboticscenter.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 212,
+    "company": "DeepAware AI (Robotics Center of Silicon Valley)",
+    "name": "Stela Tong",
+    "linkedin": "https://www.linkedin.com/in/stela-tong-a2583110b/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 215,
+    "company": "OnDeck AI",
+    "name": "Alexander Dungate",
+    "linkedin": "https://www.linkedin.com/in/alexander-dungate/",
+    "email": "alexander@ondeck-ai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 216,
+    "company": "Imprezia",
+    "name": "Bishesh Khadka",
+    "linkedin": "https://www.linkedin.com/in/bisheshkhadka",
+    "email": "bishesh@imprezia.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 218,
+    "company": "Panels",
+    "name": "Aaron Wenk",
+    "linkedin": "https://www.linkedin.com/in/aaron-wenk",
+    "email": "aaron@usepanels.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 219,
+    "company": "Orange Slice",
+    "name": "Vihaar Nandigala",
+    "linkedin": "https://www.linkedin.com/in/vihaar-nandigala/",
+    "email": "vihaar@orangeslice.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 221,
+    "company": "EffiGov",
+    "name": "Aubteen Pour-Biazar",
+    "linkedin": "https://www.linkedin.com/in/aubteen-pour-biazar/",
+    "email": "aubteen@effigov.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 221,
+    "company": "EffiGov",
+    "name": "Aden Clemente",
+    "linkedin": "https://www.linkedin.com/in/aden-clemente",
+    "email": "aden@effi-gov.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 222,
+    "company": "Galactic Resource Utilization Space, Inc. (GRU Space)",
+    "name": "Skyler Chan",
+    "linkedin": "https://www.linkedin.com/in/skylerchan03/",
+    "email": "skyler@gru.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 224,
+    "company": "Liva AI",
+    "name": "Ashley Mo",
+    "linkedin": "https://www.linkedin.com/in/ashley-mo/",
+    "email": "ashleymo@theliva.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 225,
+    "company": "Lanesurf",
+    "name": "Pratham Bansal",
+    "linkedin": "https://www.linkedin.com/in/bansalpratham/",
+    "email": "pratham@lanesurf.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 225,
+    "company": "Lanesurf",
+    "name": "Sarthak Singh Chauhan",
+    "linkedin": "https://www.linkedin.com/in/sarthak-singh-chauhan-a1942b209",
+    "email": "sarthak@lanesurf.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 226,
+    "company": "Blank Bio",
+    "name": "Jonny Hsu",
+    "linkedin": "https://www.linkedin.com/in/jonathanhsuuw/",
+    "email": "jonathan@blank.bio",
+    "email_status": "verified"
+  },
+  {
+    "row": 226,
+    "company": "Blank Bio",
+    "name": "Philip Fradkin",
+    "linkedin": "https://www.linkedin.com/in/philip-fradkin-330a417b/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 226,
+    "company": "Blank Bio",
+    "name": "Ian Shi",
+    "linkedin": "https://www.linkedin.com/in/ruian-shi-4b5215b9/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 228,
+    "company": "AgentMail",
+    "name": "Haakam Aujla",
+    "linkedin": "https://www.linkedin.com/in/haaaujla/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 228,
+    "company": "AgentMail",
+    "name": "Michael Kim",
+    "linkedin": "https://www.linkedin.com/in/hyun-michael-kim-281242220/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 229,
+    "company": "TraceRoot.AI",
+    "name": "Xinwei He",
+    "linkedin": "https://www.linkedin.com/in/xinwei-he-586512134/",
+    "email": "xinwei@traceroot.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 230,
+    "company": "Halluminate",
+    "name": "Jerry Wu",
+    "linkedin": "https://www.linkedin.com/in/jerry-wu-7814b0100/details/experience/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 231,
+    "company": "MangoDesk",
+    "name": "Ananth Subramanya",
+    "linkedin": "https://www.linkedin.com/in/ams29",
+    "email": "ananth@mangodesk.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 232,
+    "company": "The Prompting Company",
+    "name": "Kevin Chandra",
+    "linkedin": "https://www.linkedin.com/in/kevinnicholaschandra",
+    "email": "kevin@promptingco.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 232,
+    "company": "The Prompting Company",
+    "name": "Michelle Marcelline",
+    "linkedin": "https://www.linkedin.com/in/michelle-marcelline/",
+    "email": "michelle@promptingco.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 232,
+    "company": "The Prompting Company",
+    "name": "Albert Purnama",
+    "linkedin": "https://www.linkedin.com/in/albertputrapurnama/",
+    "email": "albert@promptingco.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 233,
+    "company": "Dedalus Labs",
+    "name": "Cathy Di",
+    "linkedin": "https://www.linkedin.com/in/cathydi",
+    "email": "cathy@dedaluslabs.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 234,
+    "company": "Parametric",
+    "name": "John Newsom",
+    "linkedin": "https://www.linkedin.com/in/newsom/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 235,
+    "company": "GETASAP",
+    "name": "Raghav Arora",
+    "linkedin": "https://www.linkedin.com/in/raghav-arora-516b1826b/",
+    "email": "raghav@getasap.asia",
+    "email_status": "verified"
+  },
+  {
+    "row": 235,
+    "company": "GETASAP",
+    "name": "Pranavkrishna Suresh",
+    "linkedin": "https://www.linkedin.com/in/pranavkrishnasuresh/",
+    "email": "sureshp@amazon.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 236,
+    "company": "Adaptional",
+    "name": "Kevin Cox",
+    "linkedin": "https://www.linkedin.com/in/kevin-cox-90337b47/",
+    "email": "kevin@adaptional.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 236,
+    "company": "Adaptional",
+    "name": "Suril Kantaria",
+    "linkedin": "https://www.linkedin.com/in/suril-kantaria-59522922/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 237,
+    "company": "Prox",
+    "name": "Dima Yanovsky",
+    "linkedin": "https://www.linkedin.com/in/yanovsk/",
+    "email": "dima@useprox.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 237,
+    "company": "Prox",
+    "name": "Gregory Makodzeba",
+    "linkedin": "https://www.linkedin.com/in/gregory-makodzeba/",
+    "email": "greg@useprox.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 238,
+    "company": "Autonomous Technologies Group",
+    "name": "Dillon Erb",
+    "linkedin": "https://www.linkedin.com/in/dillonerb",
+    "email": "dillon@atg.science",
+    "email_status": "verified"
+  },
+  {
+    "row": 238,
+    "company": "Autonomous Technologies Group",
+    "name": "Daniel Kobran",
+    "linkedin": "https://www.linkedin.com/in/daniel-kobran/",
+    "email": "daniel@atg.science",
+    "email_status": "verified"
+  },
+  {
+    "row": 239,
+    "company": "Pingo",
+    "name": "Michael Xing",
+    "linkedin": "https://www.linkedin.com/in/michael-xing-04216821a/",
+    "email": "michael@pingo.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 239,
+    "company": "Pingo",
+    "name": "Morrie Schonfeld",
+    "linkedin": "https://www.linkedin.com/in/morrie-schonfeld-1628002b1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+    "email": "morrie@pingo.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 240,
+    "company": "Fifth Door",
+    "name": "Amir Ghazvinian",
+    "linkedin": "https://www.linkedin.com/in/amirghazvinian/",
+    "email": "amir@fifthdoor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 240,
+    "company": "Fifth Door",
+    "name": "Daniel Kan",
+    "linkedin": "https://www.linkedin.com/in/danielkan",
+    "email": "daniel@fifthdoor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 241,
+    "company": "Godela",
+    "name": "Cinnamon Sipper",
+    "linkedin": "https://www.linkedin.com/in/cinnamonsipper",
+    "email": "cinnamon@godela.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 241,
+    "company": "Godela",
+    "name": "Abhijit Pranav Pamarty",
+    "linkedin": "https://www.linkedin.com/in/abhijit-pranav-pamarty-6b2453152/",
+    "email": "abhijit@godela.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 242,
+    "company": "Cascade Space",
+    "name": "Jacob Portukalian",
+    "linkedin": "https://www.linkedin.com/in/jacob-portukalian",
+    "email": "jacob@cascade.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 242,
+    "company": "Cascade Space",
+    "name": "Arlen Abraham",
+    "linkedin": "https://www.linkedin.com/in/arlenabraham/",
+    "email": "arlen@cascade.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 244,
+    "company": "Airweave",
+    "name": "Lennert Jansen",
+    "linkedin": "https://www.linkedin.com/in/lennertjansen",
+    "email": "lennert@airweave.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 244,
+    "company": "Airweave",
+    "name": "Rauf Akdemir",
+    "linkedin": "https://www.linkedin.com/in/orhan-rauf-akdemir/",
+    "email": "rauf@airweave.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 245,
+    "company": "Theorem",
+    "name": "Jason Gross",
+    "linkedin": "https://www.linkedin.com/in/jason-gross-86b72125/",
+    "email": "jason@theoremlabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 245,
+    "company": "Theorem",
+    "name": "Rajashree Agrawal",
+    "linkedin": "https://www.linkedin.com/in/rajashreeagrawal/",
+    "email": "rajashree@theoremlabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 246,
+    "company": "Text.ai",
+    "name": "Rushi Shah",
+    "linkedin": "https://www.linkedin.com/in/rushishah01/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 246,
+    "company": "Text.ai",
+    "name": "Paras Maniar",
+    "linkedin": "https://www.linkedin.com/in/parasmaniar/",
+    "email": "paras@text.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 246,
+    "company": "Text.ai",
+    "name": "Prahar Patel",
+    "linkedin": "https://www.linkedin.com/in/prahar-patel",
+    "email": "prahar@text.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 247,
+    "company": "Code Four",
+    "name": "George Cheng",
+    "linkedin": "https://www.linkedin.com/in/cheng-george/",
+    "email": "george@codefour.us",
+    "email_status": "verified"
+  },
+  {
+    "row": 247,
+    "company": "Code Four",
+    "name": "Dylan Nguyen",
+    "linkedin": "https://www.linkedin.com/in/dylan-nguyenn",
+    "email": "dylan@codefour.us",
+    "email_status": "verified"
+  },
+  {
+    "row": 248,
+    "company": "Lumari",
+    "name": "Eshani Mehta",
+    "linkedin": "https://www.linkedin.com/in/eshanimehta/",
+    "email": "eshani@lumari.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 248,
+    "company": "Lumari",
+    "name": "Sam Lamba",
+    "linkedin": "https://www.linkedin.com/in/samarthlamba",
+    "email": "sam@lumari.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 249,
+    "company": "Pelica",
+    "name": "Catherine Zhao",
+    "linkedin": "https://www.linkedin.com/in/cat-catherine-zhao",
+    "email": "czhao@wbl.org",
+    "email_status": "extrapolated"
+  },
+  {
+    "row": 250,
+    "company": "MindFort",
+    "name": "Brandon Veiseh",
+    "linkedin": "https://www.linkedin.com/in/brandon-veiseh-77762113a/",
+    "email": "brandon@mindfort.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 250,
+    "company": "MindFort",
+    "name": "Akul Gupta",
+    "linkedin": "https://www.linkedin.com/in/akulguptax/",
+    "email": "akul@mindfort.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 253,
+    "company": "Hemut",
+    "name": "Loki Cheema",
+    "linkedin": "https://www.linkedin.com/in/loki-cheema/",
+    "email": "cheema@hemut.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 254,
+    "company": "Scalar Field",
+    "name": "Amandeep Singh",
+    "linkedin": "https://www.linkedin.com/in/amandeep-singh0/",
+    "email": "aman@scalarfield.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 254,
+    "company": "Scalar Field",
+    "name": "Ramakant Yadav",
+    "linkedin": "https://www.linkedin.com/in/ramakant-yadav1/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 255,
+    "company": "Eloquent AI",
+    "name": "Tugce Bulut",
+    "linkedin": "https://www.linkedin.com/in/tugcebulut/",
+    "email": "tugce@eloquentai.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 255,
+    "company": "Eloquent AI",
+    "name": "Aldo Lipani",
+    "linkedin": "https://www.linkedin.com/in/aldo-lipani",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 256,
+    "company": "MorphoAI",
+    "name": "Ayna Arora",
+    "linkedin": "https://www.linkedin.com/in/aynaarora/",
+    "email": "ayna@morpho.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 256,
+    "company": "MorphoAI",
+    "name": "Andrew Spielberg",
+    "linkedin": "https://www.linkedin.com/in/andrew-spielberg-82073926a/",
+    "email": "andrewes@andrew.cmu.edu",
+    "email_status": "verified"
+  },
+  {
+    "row": 257,
+    "company": "Sygaldry Technologies",
+    "name": "Chad Rigetti",
+    "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 257,
+    "company": "Sygaldry Technologies",
+    "name": "Idalia Friedson",
+    "linkedin": "https://www.linkedin.com/in/idaliafriedson/",
+    "email": "idalia@sygaldry.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 258,
+    "company": "Klavis AI",
+    "name": "Xiangkai Zeng",
+    "linkedin": "https://www.linkedin.com/in/xiangkai-zeng/",
+    "email": "xiangkaiz@klavis.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 258,
+    "company": "Klavis AI",
+    "name": "Zihao Lin",
+    "linkedin": "https://www.linkedin.com/in/zihao-lin-14137716b/",
+    "email": "zihaolin@klavis.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 259,
+    "company": "Third Chair",
+    "name": "Yoav Zimmerman",
+    "linkedin": "https://www.linkedin.com/in/yoav-zimmerman-05653252/",
+    "email": "yoavz@usethirdchair.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 259,
+    "company": "Third Chair",
+    "name": "Shourya Lala",
+    "linkedin": "https://www.linkedin.com/in/shouryalala/",
+    "email": "shourya@usethirdchair.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 260,
+    "company": "Besimple AI",
+    "name": "Yi Zhong",
+    "linkedin": "https://www.linkedin.com/in/yzhong94/",
+    "email": "yi@besimple.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 260,
+    "company": "Besimple AI",
+    "name": "Bill Wang",
+    "linkedin": "https://www.linkedin.com/in/8illwang/",
+    "email": "bill@besimple.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 261,
+    "company": "Alkali",
+    "name": "Emmett Goodman",
+    "linkedin": "https://www.linkedin.com/in/emmett-goodman/",
+    "email": "emmett@alkali-eng.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 261,
+    "company": "Alkali",
+    "name": "Victor Miller",
+    "linkedin": "https://www.linkedin.com/in/victor-v-a514248b",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 262,
+    "company": "QualGent",
+    "name": "Shivam Agrawal",
+    "linkedin": "https://www.linkedin.com/in/shivam-agrawal",
+    "email": "shivam@qualgent.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 262,
+    "company": "QualGent",
+    "name": "Aaron Yu",
+    "linkedin": "https://www.linkedin.com/in/aaron-y-a12518ab/",
+    "email": "aaron@qualgent.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 263,
+    "company": "Nixo",
+    "name": "Priya Khandelwal",
+    "linkedin": "https://www.linkedin.com/in/priya-khandelwal-86b84018b/",
+    "email": "priya@withnixo.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 264,
+    "company": "Novoflow",
+    "name": "Mathieu Rihet",
+    "linkedin": "https://www.linkedin.com/in/mathieurihet/",
+    "email": "mathieu@novoflow.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 264,
+    "company": "Novoflow",
+    "name": "Georges Casassovici",
+    "linkedin": "https://www.linkedin.com/in/thegeorgesc/",
+    "email": "georges@novoflow.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 265,
+    "company": "throxy",
+    "name": "Bergen Merey",
+    "linkedin": "https://www.linkedin.com/in/bmerey/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 267,
+    "company": "Casco",
+    "name": "Ian Saultz",
+    "linkedin": "https://www.linkedin.com/in/iansaultz/",
+    "email": "ian@casco.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 268,
+    "company": "Opusense AI",
+    "name": "Roya Cody",
+    "linkedin": "https://www.linkedin.com/in/royacody/",
+    "email": "roya@opusense.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 268,
+    "company": "Opusense AI",
+    "name": "Michael Bacani",
+    "linkedin": "https://www.linkedin.com/in/michael-bacani/",
+    "email": "mbacani@opusense.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 269,
+    "company": "Labric",
+    "name": "Caitlin Hogan",
+    "linkedin": "https://www.linkedin.com/in/caitlin-hogan-429551177",
+    "email": "caitlin.hogan@swiftsolar.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 269,
+    "company": "Labric",
+    "name": "Connor Hogan",
+    "linkedin": "https://www.linkedin.com/in/connor-hogan-282709195/",
+    "email": "connor@labric.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 272,
+    "company": "Combinely",
+    "name": "Tom Invernizzi",
+    "linkedin": "https://www.linkedin.com/in/tominvernizzi/",
+    "email": "tom@combinely.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 272,
+    "company": "Combinely",
+    "name": "Arthur Granacher",
+    "linkedin": "https://www.linkedin.com/in/arthur-granacher",
+    "email": "arthur.granacher@combinely.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 273,
+    "company": "VoiceOS",
+    "name": "Jonah Daian",
+    "linkedin": "https://www.linkedin.com/in/jonah-daian",
+    "email": "jonah@voiceos.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 274,
+    "company": "Jeevy Fabrication",
+    "name": "Jeevesh Konuru",
+    "linkedin": "https://www.linkedin.com/in/jeevesh-k-4aa73a139/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 274,
+    "company": "Jeevy Fabrication",
+    "name": "Vinay Konuru",
+    "linkedin": "https://www.linkedin.com/in/vinay-k-b09034186/",
+    "email": "vinay.konuru@jeevyfabrication.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 275,
+    "company": "Parsewise",
+    "name": "Max Hofer",
+    "linkedin": "https://www.linkedin.com/in/mwhofer/",
+    "email": "max@parsewise.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 275,
+    "company": "Parsewise",
+    "name": "Greg Csegzi",
+    "linkedin": "https://www.linkedin.com/in/gergely-csegzi-553b1aa5",
+    "email": "greg@parsewise.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 276,
+    "company": "Bluejay",
+    "name": "Rohan Vasishth",
+    "linkedin": "https://www.linkedin.com/in/rohanvas/",
+    "email": "rohan@getbluejay.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 277,
+    "company": "Attune",
+    "name": "Xin Ding",
+    "linkedin": "https://www.linkedin.com/in/xinding3/",
+    "email": "xin@attunehq.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 279,
+    "company": "Mbodi AI",
+    "name": "Xavier (Tianhao) Chi",
+    "linkedin": "https://www.linkedin.com/in/xavierchi/",
+    "email": "chi@mbodi.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 279,
+    "company": "Mbodi AI",
+    "name": "Sebastian Peralta",
+    "linkedin": "https://www.linkedin.com/in/sebjperalta",
+    "email": "sebastian@mbodi.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 280,
+    "company": "Sim",
+    "name": "Emir Karabeg",
+    "linkedin": "https://www.linkedin.com/in/emir-karabeg-53ab52196/",
+    "email": "emir@sim.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 280,
+    "company": "Sim",
+    "name": "Waleed Latif",
+    "linkedin": "https://www.linkedin.com/in/waleedlatif",
+    "email": "waleed@sim.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 281,
+    "company": "Almond",
+    "name": "Saba Khalilnaji",
+    "linkedin": "https://www.linkedin.com/in/saba-khalilnaji-853631241/",
+    "email": "saba@almondbot.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 282,
+    "company": "Claim Health",
+    "name": "Kevin Calcado",
+    "linkedin": "https://www.linkedin.com/in/kevincalcado",
+    "email": "kevin@claimhealth.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 282,
+    "company": "Claim Health",
+    "name": "Jayen Ram",
+    "linkedin": "https://www.linkedin.com/in/jayenram/",
+    "email": "jj@claimhealth.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 283,
+    "company": "Ralo",
+    "name": "Arjun Lalwani",
+    "linkedin": "https://www.linkedin.com/in/arjun-lalwani",
+    "email": "arjun@ralo.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 283,
+    "company": "Ralo",
+    "name": "Helly Shah",
+    "linkedin": "https://www.linkedin.com/in/hellyshah",
+    "email": "helly@ralo.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 284,
+    "company": "Auctor",
+    "name": "William Sun",
+    "linkedin": "https://www.linkedin.com/in/weihongsun/",
+    "email": "will@getauctor.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 284,
+    "company": "Auctor",
+    "name": "Anthony Sky Ng-Thow-Hing",
+    "linkedin": "https://www.linkedin.com/in/anthony-sky-ng-thow-hing-9b1352193/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 285,
+    "company": "Synthio Labs",
+    "name": "Supreet Deshpande",
+    "linkedin": "https://www.linkedin.com/in/supreetdeshpande/",
+    "email": "supreetd@synthiolabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 285,
+    "company": "Synthio Labs",
+    "name": "Sahitya Sridhar",
+    "linkedin": "https://www.linkedin.com/in/sahitya-sridhar/",
+    "email": "sahityas@synthiolabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 285,
+    "company": "Synthio Labs",
+    "name": "Rajashekar Vasantha",
+    "linkedin": "https://www.linkedin.com/in/rajashekar-v",
+    "email": "raj@synthiolabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 287,
+    "company": "Minerva",
+    "name": "Peter Zhu",
+    "linkedin": "https://www.linkedin.com/in/zhudanmeng/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 287,
+    "company": "Minerva",
+    "name": "Om Agarwal",
+    "linkedin": "https://www.linkedin.com/in/om-agarwal/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 288,
+    "company": "Avallon AI",
+    "name": "Cornelius Schramm",
+    "linkedin": "https://www.linkedin.com/in/cornelius-schramm-450759150/",
+    "email": "cornelius@avallon.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 288,
+    "company": "Avallon AI",
+    "name": "Bryan Guin",
+    "linkedin": "https://www.linkedin.com/in/bryan-guin/",
+    "email": "bryan@avallon.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 291,
+    "company": "nao Labs",
+    "name": "Claire Gouze",
+    "linkedin": "https://www.linkedin.com/in/claire-gouze/",
+    "email": "claire@getnao.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 291,
+    "company": "nao Labs",
+    "name": "Christophe Blefari",
+    "linkedin": "https://www.linkedin.com/in/christopheblefari/",
+    "email": "christophe@getnao.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 292,
+    "company": "Aravolta",
+    "name": "Margarita Groisman",
+    "linkedin": "https://www.linkedin.com/in/margarita-groisman/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 292,
+    "company": "Aravolta",
+    "name": "Jack Sutton",
+    "linkedin": "https://www.linkedin.com/in/sutton-jack",
+    "email": "jack@centralaxis.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 293,
+    "company": "Plexe",
+    "name": "Marcello De Bernardi",
+    "linkedin": "https://www.linkedin.com/in/marcello-de-bernardi/",
+    "email": "mdebernardi@plexe.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 295,
+    "company": "QFEX",
+    "name": "Annanay Kapila",
+    "linkedin": "https://www.linkedin.com/in/annanay-kapila/",
+    "email": "annanay@qfex.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 295,
+    "company": "QFEX",
+    "name": "Joshua Wharton",
+    "linkedin": "https://www.linkedin.com/in/joshua-wharton/",
+    "email": "joshua@qfex.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Paul Sinaï",
+    "linkedin": "https://www.linkedin.com/in/paul-sinai",
+    "email": "psinai@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Thomas Crochet",
+    "linkedin": "https://www.linkedin.com/in/crochetthomas",
+    "email": "tcrochet@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Charles Drappier",
+    "linkedin": "https://www.linkedin.com/in/charles-drappier-48017962/",
+    "email": "cdrappier@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Mathis Joffre",
+    "linkedin": "https://www.linkedin.com/in/mathis-joffre-30992712a/",
+    "email": "mjoffre@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Nicolas Lecomte",
+    "linkedin": "https://www.linkedin.com/in/nicolas-lecomte-080317153/?locale=en_US",
+    "email": "nick@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 296,
+    "company": "Blaxel",
+    "name": "Christophe Ploujoux",
+    "linkedin": "https://www.linkedin.com/in/christophe-ploujoux/",
+    "email": "cploujoux@blaxel.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 297,
+    "company": "Mentra",
+    "name": "Cayden Pierce",
+    "linkedin": "https://www.linkedin.com/in/cayden-pierce/",
+    "email": "cayden@mentraglass.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 298,
+    "company": "Wayline",
+    "name": "Jason Okra",
+    "linkedin": "https://www.linkedin.com/in/okra/",
+    "email": "jason@wayline.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 298,
+    "company": "Wayline",
+    "name": "Eric Rowell",
+    "linkedin": "https://www.linkedin.com/in/errowell/",
+    "email": "eric@wayline.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 299,
+    "company": "Ambral",
+    "name": "Sam Brickman",
+    "linkedin": "https://www.linkedin.com/in/sam-brickman-086341136/",
+    "email": "sam@ambral.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 299,
+    "company": "Ambral",
+    "name": "Jack Stettner",
+    "linkedin": "https://www.linkedin.com/in/jackstettner/",
+    "email": "jack@ambral.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 300,
+    "company": "Artifact",
+    "name": "Antony Samuel",
+    "linkedin": "https://www.linkedin.com/in/antony-samuel/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 300,
+    "company": "Artifact",
+    "name": "Corbin Klett",
+    "linkedin": "https://www.linkedin.com/in/corbinklett",
+    "email": "corbin@artifact.engineer",
+    "email_status": "verified"
+  },
+  {
+    "row": 302,
+    "company": "SAMMY Labs",
+    "name": "Joe Savidge",
+    "linkedin": "https://www.linkedin.com/in/josephsavidge",
+    "email": "joe@sammylabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 302,
+    "company": "SAMMY Labs",
+    "name": "Shav Vimalendiran",
+    "linkedin": "https://www.linkedin.com/in/shavvimalendiran/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 303,
+    "company": "Mercura",
+    "name": "Lukas Bock",
+    "linkedin": "https://www.linkedin.com/in/lukas-bock-7636a0131",
+    "email": "lukas.bock@mercura.pro",
+    "email_status": "verified"
+  },
+  {
+    "row": 303,
+    "company": "Mercura",
+    "name": "Stefan Zheng",
+    "linkedin": "https://www.linkedin.com/in/stefan-zheng/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 304,
+    "company": "Browser Use",
+    "name": "Magnus Müller",
+    "linkedin": "https://www.linkedin.com/in/magnus-mueller",
+    "email": "magnus@browser-use.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 305,
+    "company": "Ergo",
+    "name": "Yash Dulla",
+    "linkedin": "https://www.linkedin.com/in/yash-dulla/",
+    "email": "yash@joinergo.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 305,
+    "company": "Ergo",
+    "name": "Ishan Sheth",
+    "linkedin": "https://www.linkedin.com/in/isheth/",
+    "email": "ishan@joinergo.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 306,
+    "company": "Atlog",
+    "name": "Vraj Parikh",
+    "linkedin": "https://www.linkedin.com/in/vrajdirajlal/",
+    "email": "vraj@atlog.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 306,
+    "company": "Atlog",
+    "name": "John Bettinger",
+    "linkedin": "https://www.linkedin.com/in/john-bettinger",
+    "email": "john@atlog.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 307,
+    "company": "Dalus",
+    "name": "Sebastian Völkl",
+    "linkedin": "https://www.linkedin.com/in/sebastian-voelkl/",
+    "email": "sebastian@dalus.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 307,
+    "company": "Dalus",
+    "name": "Eliot Khachi",
+    "linkedin": "https://www.linkedin.com/in/eliot-khachi-426424159/",
+    "email": "eliot@dalus.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 308,
+    "company": "Rebolt",
+    "name": "Celia Manzano",
+    "linkedin": "https://www.linkedin.com/in/celiamanz",
+    "email": "celia@tiekiapp.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 309,
+    "company": "Spott",
+    "name": "Manu Vanderveeren",
+    "linkedin": "https://www.linkedin.com/in/manuvanderveeren/",
+    "email": "manu@spott.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 309,
+    "company": "Spott",
+    "name": "Lander Degreve",
+    "linkedin": "https://www.linkedin.com/in/lander-degr%C3%A8ve/",
+    "email": "lander@spott.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 309,
+    "company": "Spott",
+    "name": "Samuel Smeys",
+    "linkedin": "https://www.linkedin.com/in/samuelsmeys/",
+    "email": "samuel@spott.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 310,
+    "company": "Woz",
+    "name": "Ben Collins",
+    "linkedin": "https://www.linkedin.com/in/bentcollins/",
+    "email": "ben@withwoz.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 310,
+    "company": "Woz",
+    "name": "Brad Eckert",
+    "linkedin": "https://www.linkedin.com/in/bradleymeckert/",
+    "email": "brad@withwoz.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 311,
+    "company": "Proception Inc",
+    "name": "Jay Li",
+    "linkedin": "https://www.linkedin.com/in/jaylicareer/",
+    "email": "jay@proception.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 311,
+    "company": "Proception Inc",
+    "name": "Jianxiang Xu",
+    "linkedin": "https://www.linkedin.com/in/jack-xu-jxinbox/",
+    "email": "jack@proception.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 312,
+    "company": "Wildcard",
+    "name": "Kaushik Mahorker",
+    "linkedin": "https://www.linkedin.com/in/kaushikmahorker",
+    "email": "kaushik@wild-card.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 313,
+    "company": "Reditus Space",
+    "name": "Stef Crum",
+    "linkedin": "https://www.linkedin.com/in/spcrum/",
+    "email": "stef.crum@reditus.space",
+    "email_status": "verified"
+  },
+  {
+    "row": 313,
+    "company": "Reditus Space",
+    "name": "Will Sherman",
+    "linkedin": "https://www.linkedin.com/in/willamasherman/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 314,
+    "company": "Optifye.ai",
+    "name": "Vivaan Baid",
+    "linkedin": "https://www.linkedin.com/in/vivaan-baid-119415177/",
+    "email": "vivaan@optifye.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 314,
+    "company": "Optifye.ai",
+    "name": "Kushal Mohta",
+    "linkedin": "https://www.linkedin.com/in/kushal-mohta-6926931b4/",
+    "email": "kushal@optifye.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 315,
+    "company": "Archon",
+    "name": "George Parks",
+    "linkedin": "https://www.linkedin.com/in/george-parks/",
+    "email": "george@archon.inc",
+    "email_status": "verified"
+  },
+  {
+    "row": 316,
+    "company": "AfterQuery",
+    "name": "Carlos Georgescu",
+    "linkedin": "https://www.linkedin.com/in/carlossgg/",
+    "email": "carlosg@afterquery.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 316,
+    "company": "AfterQuery",
+    "name": "Spencer Mateega",
+    "linkedin": "https://www.linkedin.com/in/spencermateega",
+    "email": "spencerm@afterquery.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 317,
+    "company": "Misprint",
+    "name": "Eva Herget",
+    "linkedin": "https://www.linkedin.com/in/eva-herget/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 319,
+    "company": "Artificial Societies",
+    "name": "James He",
+    "linkedin": "https://www.linkedin.com/in/james-k-he/",
+    "email": "james@societies.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 319,
+    "company": "Artificial Societies",
+    "name": "Patrick Sharpe",
+    "linkedin": "https://www.linkedin.com/in/patrick-sharpe-684250110/",
+    "email": "patrick@societies.io",
+    "email_status": "verified"
+  },
+  {
+    "row": 320,
+    "company": "Peppr AI",
+    "name": "Sachitt Arora",
+    "linkedin": "https://www.linkedin.com/in/sachittarora/",
+    "email": "sachitt@usepeppr.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 321,
+    "company": "Infinite",
+    "name": "Raj Lad",
+    "linkedin": "https://www.linkedin.com/in/rajlad/",
+    "email": "raj@infinite.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 322,
+    "company": "Orbital Operations",
+    "name": "Ben Schleuniger",
+    "linkedin": "https://www.linkedin.com/in/bschleuniger/",
+    "email": "ben@orbitalops.tech",
+    "email_status": "verified"
+  },
+  {
+    "row": 322,
+    "company": "Orbital Operations",
+    "name": "Ross Doherty",
+    "linkedin": "https://www.linkedin.com/in/ross-doherty-992a2790",
+    "email": "ross@orbitalops.tech",
+    "email_status": "verified"
+  },
+  {
+    "row": 323,
+    "company": "Mesh",
+    "name": "Erin Kim",
+    "linkedin": "https://www.linkedin.com/in/erinkim720/",
+    "email": "erin.kim@usemesh.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 323,
+    "company": "Mesh",
+    "name": "Nandini Ramakrishnan",
+    "linkedin": "https://www.linkedin.com/in/nandiniramakrishnan/",
+    "email": "nandini.ramakrishnan@usemesh.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 324,
+    "company": "Harper",
+    "name": "Dakotah Rice",
+    "linkedin": "https://www.linkedin.com/in/dakotahrice/",
+    "email": "dr@harperinsure.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 325,
+    "company": "Calltree",
+    "name": "Kun Qian",
+    "linkedin": "https://www.linkedin.com/in/qian-kun/",
+    "email": "kun@calltree.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 325,
+    "company": "Calltree",
+    "name": "Robertson Taylor",
+    "linkedin": "https://www.linkedin.com/in/robertsonotaylor/",
+    "email": "rob@calltree.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 326,
+    "company": "Nitrode",
+    "name": "Ben Kim",
+    "linkedin": "https://www.linkedin.com/in/ben-yoonsung-kim/",
+    "email": "ben@nitrode.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 327,
+    "company": "Karsa",
+    "name": "Shahryar Hasnani",
+    "linkedin": "https://www.linkedin.com/in/shahryar-hasnani/",
+    "email": "shahryar@gokarsa.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 327,
+    "company": "Karsa",
+    "name": "Dale Wilson",
+    "linkedin": "https://www.linkedin.com/in/dalewilson21/",
+    "email": "dale@gokarsa.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 328,
+    "company": "Confident AI",
+    "name": "Kritin Vongthongsri",
+    "linkedin": "https://www.linkedin.com/in/kritin-vongthongsri",
+    "email": "kritin@confident-ai.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 329,
+    "company": "Waypoint Transit",
+    "name": "Varun Tandon",
+    "linkedin": "https://www.linkedin.com/in/vrntandon/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 329,
+    "company": "Waypoint Transit",
+    "name": "Ryan Johnston",
+    "linkedin": "https://www.linkedin.com/in/ryan-johnston-b919a7180/",
+    "email": "ryan@waypointtransit.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 330,
+    "company": "Solidroad",
+    "name": "Mark Hughes",
+    "linkedin": "https://www.linkedin.com/in/mark-hughes-a36915a7/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 330,
+    "company": "Solidroad",
+    "name": "Patrick Finlay",
+    "linkedin": "https://www.linkedin.com/in/patjfin/",
+    "email": "patrick@solidroad.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 332,
+    "company": "Candor",
+    "name": "Adarsh Ambati",
+    "linkedin": "https://www.linkedin.com/in/adarshambati/",
+    "email": "adarsh@candor.security",
+    "email_status": "verified"
+  },
+  {
+    "row": 332,
+    "company": "Candor",
+    "name": "Ansh Gupta",
+    "linkedin": "https://www.linkedin.com/in/gupta-ansh",
+    "email": "ansh@haleum.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 332,
+    "company": "Candor",
+    "name": "Aditya Iyengar",
+    "linkedin": "https://www.linkedin.com/in/aditya-v-iyengar/",
+    "email": "aditya@candor.security",
+    "email_status": "verified"
+  },
+  {
+    "row": 333,
+    "company": "Pluto",
+    "name": "Ronit Jain",
+    "linkedin": "https://www.linkedin.com/in/ronitjain5",
+    "email": "ronit@pluto.trade",
+    "email_status": "verified"
+  },
+  {
+    "row": 333,
+    "company": "Pluto",
+    "name": "Aarav Patel",
+    "linkedin": "https://www.linkedin.com/in/aaravpatel04",
+    "email": "aarav@pluto.trade",
+    "email_status": "verified"
+  },
+  {
+    "row": 334,
+    "company": "AthenaHQ",
+    "name": "Andrew Yan",
+    "linkedin": "https://www.linkedin.com/in/andrew-yan-200",
+    "email": "andrew@athenahq.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 335,
+    "company": "Lucid",
+    "name": "Rami Seid",
+    "linkedin": "https://www.linkedin.com/in/rami-mohammed-seid/",
+    "email": "rami@lucid.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 336,
+    "company": "Macadamia",
+    "name": "Abel Van Steenweghen",
+    "linkedin": "https://www.linkedin.com/in/abelvs/",
+    "email": "abel@macadamialabs.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 336,
+    "company": "Macadamia",
+    "name": "Brecht Pierreux",
+    "linkedin": "https://www.linkedin.com/in/brecht-pierreux-54b327181/",
+    "email": "brecht@macadamiahq.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 337,
+    "company": "Asteroid",
+    "name": "David Mlcoch",
+    "linkedin": "https://www.linkedin.com/in/davidmlcoch/",
+    "email": "david@asteroid.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 337,
+    "company": "Asteroid",
+    "name": "Joe Hewett",
+    "linkedin": "https://www.linkedin.com/in/joehewett/",
+    "email": "joe@asteroid.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 339,
+    "company": "PAX Markets",
+    "name": "Benjamin Kilimnik",
+    "linkedin": "https://www.linkedin.com/in/benkilimnik",
+    "email": "bk@pax.markets",
+    "email_status": "verified"
+  },
+  {
+    "row": 341,
+    "company": "hud",
+    "name": "Jay Ram",
+    "linkedin": "https://www.linkedin.com/in/jay-ram-29003b198/",
+    "email": "jay@hud.so",
+    "email_status": "verified"
+  },
+  {
+    "row": 342,
+    "company": "10x",
+    "name": "Max Bohun",
+    "linkedin": "https://www.linkedin.com/in/maxbohun/",
+    "email": "max@gradewiz.tech",
+    "email_status": "verified"
+  },
+  {
+    "row": 342,
+    "company": "10x",
+    "name": "Aman Garg",
+    "linkedin": "https://www.linkedin.com/in/amanmadhavgarg/",
+    "email": "aman@10xdental.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 345,
+    "company": "Mosaic",
+    "name": "Adish Jain",
+    "linkedin": "https://www.linkedin.com/in/adish-jain/",
+    "email": "adish@usemosaic.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 345,
+    "company": "Mosaic",
+    "name": "Kyle Wade",
+    "linkedin": "https://www.linkedin.com/in/kylewade1373/",
+    "email": "kyle@usemosaic.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 346,
+    "company": "Cifrato",
+    "name": "Juan Pisco",
+    "linkedin": "https://www.linkedin.com/in/juan-pisco/",
+    "email": "juan@cifrato.co",
+    "email_status": "verified"
+  },
+  {
+    "row": 347,
+    "company": "ZeroEntropy",
+    "name": "Nicholas Pipitone",
+    "linkedin": "https://www.linkedin.com/in/nicholas-pipitone-5736a2107/",
+    "email": "pipitone@zeroentropy.dev",
+    "email_status": "verified"
+  },
+  {
+    "row": 348,
+    "company": "Adam",
+    "name": "Aaron Li",
+    "linkedin": "https://www.linkedin.com/in/aaronlico/",
+    "email": "aaron@adam.new",
+    "email_status": "verified"
+  },
+  {
+    "row": 350,
+    "company": "SalesPatriot",
+    "name": "Nelson Ray",
+    "linkedin": "https://www.linkedin.com/in/nelson-ray/",
+    "email": null,
+    "email_status": "unavailable"
+  },
+  {
+    "row": 350,
+    "company": "SalesPatriot",
+    "name": "Ben Rhodes-Kropf",
+    "linkedin": "https://www.linkedin.com/in/ben-rhodes-kropf-26b617217/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 350,
+    "company": "SalesPatriot",
+    "name": "Maciej Szymczyk",
+    "linkedin": "https://www.linkedin.com/in/maciej-szymczyk-74392b1b8",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 351,
+    "company": "Weave",
+    "name": "Adam Cohen",
+    "linkedin": "https://www.linkedin.com/in/adam-b-cohen/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 351,
+    "company": "Weave",
+    "name": "Andrew Churchill",
+    "linkedin": "https://www.linkedin.com/in/andrew-d-churchill/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 352,
+    "company": "Maritime Fusion",
+    "name": "Justin Cohen",
+    "linkedin": "https://www.linkedin.com/in/justin-cohen707",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 352,
+    "company": "Maritime Fusion",
+    "name": "Jason Kaufmann",
+    "linkedin": "https://www.linkedin.com/in/jasonskaufmann/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 354,
+    "company": "Toothy AI",
+    "name": "Johnny Chen",
+    "linkedin": "https://www.linkedin.com/in/johnnychen54/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 354,
+    "company": "Toothy AI",
+    "name": "Matt Kerrigan",
+    "linkedin": "https://www.linkedin.com/in/mkerrig/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 354,
+    "company": "Toothy AI",
+    "name": "Tejas Konduru",
+    "linkedin": "https://www.linkedin.com/in/tejas-konduru",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 355,
+    "company": "Contrario",
+    "name": "Arya Marwaha",
+    "linkedin": "https://www.linkedin.com/in/arya-marwaha/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 355,
+    "company": "Contrario",
+    "name": "Aditya Sood",
+    "linkedin": "https://www.linkedin.com/in/adibsood/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 356,
+    "company": "Closure",
+    "name": "Aaron Zelinger",
+    "linkedin": "https://www.linkedin.com/in/aaron-zelinger/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 356,
+    "company": "Closure",
+    "name": "Gilad Levy",
+    "linkedin": "https://www.linkedin.com/in/gilad-levy/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 357,
+    "company": "Promptless",
+    "name": "Prithvi Ramakrishnan",
+    "linkedin": "https://www.linkedin.com/in/prithvi-r",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 358,
+    "company": "Scout",
+    "name": "Noah Fichter",
+    "linkedin": "https://www.linkedin.com/in/noah-p-fichter/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 358,
+    "company": "Scout",
+    "name": "Max Bertfield",
+    "linkedin": "https://www.linkedin.com/in/maxbertfield/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 359,
+    "company": "Splash Inc.",
+    "name": "Ivan Avanesov",
+    "linkedin": "https://www.linkedin.com/in/ivan-avanesov-2b511515a/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 359,
+    "company": "Splash Inc.",
+    "name": "Marcell Veszpremi",
+    "linkedin": "https://www.linkedin.com/in/veszpremimarcell/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 360,
+    "company": "Axiom",
+    "name": "Henry Zhang",
+    "linkedin": "https://www.linkedin.com/in/henryzhang03/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 360,
+    "company": "Axiom",
+    "name": "Preston Ellis",
+    "linkedin": "https://www.linkedin.com/in/preellis/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 361,
+    "company": "Partcl",
+    "name": "William Salcedo",
+    "linkedin": "https://www.linkedin.com/in/william-salcedo/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 361,
+    "company": "Partcl",
+    "name": "Vamshi Balanaga",
+    "linkedin": "https://www.linkedin.com/in/vamshibalanaga",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 362,
+    "company": "Steinmetz",
+    "name": "Owen Brake",
+    "linkedin": "https://www.linkedin.com/in/owen-brake-39363a169/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 363,
+    "company": "SubImage",
+    "name": "Alex Chantavy",
+    "linkedin": "https://www.linkedin.com/in/alexchantavy/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 363,
+    "company": "SubImage",
+    "name": "Kunaal Sikka",
+    "linkedin": "https://www.linkedin.com/in/kunaals/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 366,
+    "company": "Leaping AI",
+    "name": "Kevin Wu",
+    "linkedin": "https://www.linkedin.com/in/kevin-wu-452a6393/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 366,
+    "company": "Leaping AI",
+    "name": "Arkadiy Telegin",
+    "linkedin": "https://www.linkedin.com/in/a-telegin",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 367,
+    "company": "Bild AI",
+    "name": "Roop Pal",
+    "linkedin": "https://www.linkedin.com/in/rooppal/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 367,
+    "company": "Bild AI",
+    "name": "Puneet Sukhija",
+    "linkedin": "https://www.linkedin.com/in/puneet-sukhija-bb58ba1a0/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 368,
+    "company": "Revise Robotics",
+    "name": "Rupesh Jeyaram",
+    "linkedin": "https://www.linkedin.com/in/rupesh-jeyaram/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 368,
+    "company": "Revise Robotics",
+    "name": "Antonio Monreal",
+    "linkedin": "https://www.linkedin.com/in/antonio-monreal-71b0751b5/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 369,
+    "company": "Enhanced Radar",
+    "name": "Eric Button",
+    "linkedin": "https://www.linkedin.com/in/ericjacobbutton/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 369,
+    "company": "Enhanced Radar",
+    "name": "Kristian Gaylord",
+    "linkedin": "https://www.linkedin.com/in/kaylord/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 370,
+    "company": "Edexia",
+    "name": "Daniel Gibbon",
+    "linkedin": "https://www.linkedin.com/in/daniel-gibbon-/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 370,
+    "company": "Edexia",
+    "name": "Nathan Wang",
+    "linkedin": "https://www.linkedin.com/in/nathan-wang-b73966235/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 371,
+    "company": "Autumn",
+    "name": "Ayush Rodrigues",
+    "linkedin": "https://www.linkedin.com/in/ayushro/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 371,
+    "company": "Autumn",
+    "name": "John Yeo",
+    "linkedin": "https://www.linkedin.com/in/johnyeocx",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 372,
+    "company": "Onlook",
+    "name": "Daniel Farrell",
+    "linkedin": "https://www.linkedin.com/in/danielrfarrell/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 373,
+    "company": "YouShift",
+    "name": "Lucía Vives Martorell",
+    "linkedin": "https://www.linkedin.com/in/luciavivesmartorell/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 375,
+    "company": "Leeroo",
+    "name": "Alireza Mohammadshahi",
+    "linkedin": "https://www.linkedin.com/in/alireza-mohammadshahi/",
+    "email": null,
+    "email_status": null
+  },
+  {
+    "row": 376,
+    "company": "Menza",
+    "name": "Mariam Ahmed",
+    "linkedin": "https://www.linkedin.com/in/mariamaahmed/",
+    "email": "mariam@menza.ai",
+    "email_status": "verified"
+  },
+  {
+    "row": 377,
+    "company": "MSPilot",
+    "name": "Paul Li",
+    "linkedin": "https://www.linkedin.com/in/hey-paul/",
+    "email": "paul@theopenbuilder.com",
+    "email_status": "verified"
+  },
+  {
+    "row": 377,
+    "company": "MSPilot",
+    "name": "James Jiang",
+    "linkedin": "https://www.linkedin.com/in/jamesdreamcrafters/",
+    "email": "james@theopenbuilder.com",
+    "email_status": "verified"
+  }
+]

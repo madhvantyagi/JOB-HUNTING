@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mathematics of a Small Language Model — explained like you're new to it</title>
+
+  <!-- KaTeX for fast, beautiful math rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.body, {
+            delimiters: [
+              { left: '$$', right: '$$', display: true },
+              { left: '\\[', right: '\\]', display: true },
+              { left: '$',  right: '$',  display: false },
+              { left: '\\(', right: '\\)', display: false }
+            ],
+            throwOnError: false,
+            macros: {
+              '\\R': '\\mathbb{R}',
+              '\\softmax': '\\mathrm{softmax}'
+            }
+          });"></script>
+
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --ink: #1a1a1a;
+      --soft: #555;
+      --rule: #e5e5e0;
+      --accent: #7c2d12;
+      --accent2: #1e3a8a;
+      --accent3: #14532d;
+      --accent4: #4c1d95;
+      --code-bg: #f1ede5;
+      --example-bg: #fffbe6;
+      --example-border: #b45309;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Charter", "Georgia", serif;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 60px 28px 120px;
+    }
+    header.titleblock {
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 64px 0 14px;
+      line-height: 1.25;
+      border-top: 1px solid var(--rule);
+      padding-top: 32px;
+    }
+    h2:first-of-type { border-top: none; padding-top: 0; }
+    h3 {
+      font-size: 19px;
+      font-weight: 600;
+      margin: 32px 0 10px;
+      color: var(--ink);
+    }
+    h4 {
+      font-size: 14px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--soft);
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    .subtitle {
+      color: var(--soft);
+      font-style: italic;
+      font-size: 17px;
+      margin-top: 6px;
+    }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent2); text-decoration: none; border-bottom: 1px solid #c7d2fe; }
+    a:hover { border-bottom-color: var(--accent2); }
+    em { font-style: italic; }
+    strong { font-weight: 600; }
+    code, kbd, pre {
+      font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; }
+    pre {
+      background: var(--code-bg);
+      padding: 16px 18px;
+      overflow-x: auto;
+      border-radius: 6px;
+      line-height: 1.55;
+      margin: 18px 0;
+    }
+    blockquote {
+      margin: 22px 0;
+      padding: 4px 18px;
+      border-left: 3px solid var(--accent);
+      color: #3a3a3a;
+      font-style: italic;
+      background: #f6efe2;
+    }
+    .pad {
+      background: #fff;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 22px 0;
+    }
+    .pad.intuition { border-left: 3px solid var(--accent4); }
+    .pad.gradient  { border-left: 3px solid var(--accent3); }
+    .pad.geometry  { border-left: 3px solid var(--accent2); }
+    .pad.warning   { border-left: 3px solid var(--accent); }
+    .pad.example {
+      background: var(--example-bg);
+      border-left: 3px solid var(--example-border);
+    }
+    .pad.example h4 { color: var(--example-border); }
+
+    .toc {
+      background: #fff;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 28px 0 48px;
+    }
+    .toc ol { margin: 6px 0 0 18px; padding: 0; }
+    .toc li { margin: 4px 0; }
+
+    /* CONSTRAIN IMAGES — they were taking up the whole page before */
+    figure {
+      margin: 28px auto;
+      text-align: center;
+      max-width: 560px;
+    }
+    figure img {
+      width: 100%;
+      max-width: 560px;
+      height: auto;
+      max-height: 380px;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--rule);
+      background: #fff;
+    }
+    figcaption {
+      font-size: 14px;
+      color: var(--soft);
+      margin-top: 8px;
+      font-style: italic;
+      text-align: center;
+    }
+
+    .small { font-size: 14px; color: var(--soft); }
+    hr { border: none; border-top: 1px solid var(--rule); margin: 48px 0; }
+    .katex { font-size: 1.02em; }
+    .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
+
+    /* Two-column "what it looks like / what it means" tables */
+    table.translate {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+    table.translate td {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    table.translate td:first-child {
+      width: 38%;
+      font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+      font-size: 14px;
+      color: var(--accent4);
+      background: #fafafa;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+<header class="titleblock">
+  <h1>The Math of a Small Language Model</h1>
+  <div class="subtitle">A walkthrough you can read like a story. We start from "what is a vector?" and end at "this is why a Transformer learns." One running example, one piece at a time.</div>
+</header>
+
+<p>If you have ever stared at the equation</p>
+
+\[ \mathrm{Attention}(Q, K, V) \;=\; \softmax\!\left( \frac{Q K^\top}{\sqrt{d_k}} \right) V \]
+
+<p>and thought, "OK but <em>what does that actually mean?</em>" — this is the document for you. We will not skip steps. We will not assume you remember linear algebra. We will use one example sentence the whole way through, and we will translate every symbol into something you can picture.</p>
+
+<div class="pad example">
+  <h4>Our running example</h4>
+  <p>Throughout this whole document, we will use the same toy sentence:</p>
+  <p style="text-align:center; font-size: 18px; font-style: italic;">"the cat sat on the mat"</p>
+  <p>Six words. We will pretend our model has just read the first five and is trying to predict the sixth ("mat"). Every section will come back to this sentence and ask: <em>what is the model doing right now to make that prediction better?</em></p>
+</div>
+
+<div class="toc">
+  <strong>Roadmap</strong>
+  <ol>
+    <li><a href="#linalg">Linear algebra refresher (vectors, matrices, dot products)</a></li>
+    <li><a href="#problem">What is the model actually trying to do?</a></li>
+    <li><a href="#embeddings">Step 1: Turning words into vectors (embeddings)</a></li>
+    <li><a href="#position">Step 2: Telling the model where each word is</a></li>
+    <li><a href="#attention">Step 3: Attention — the meet-and-greet metaphor</a></li>
+    <li><a href="#softmax">Step 4: Softmax and the magic of \(\sqrt{d_k}\)</a></li>
+    <li><a href="#multihead">Step 5: Multiple heads = multiple pairs of glasses</a></li>
+    <li><a href="#mlp">Step 6: The MLP — the model's notebook</a></li>
+    <li><a href="#residual">Step 7: Residuals and LayerNorm — keeping the math sane</a></li>
+    <li><a href="#loss">Step 8: How does it learn? (loss + gradients)</a></li>
+    <li><a href="#sampling">Step 9: Turning numbers back into text</a></li>
+  </ol>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="linalg">1. Linear algebra refresher</h2>
+<p class="subtitle">Just enough to read every equation in this document.</p>
+
+<p>If you remember dot products and matrix multiplication, skim this. If you don't, read every word. Everything in a Transformer is built from three simple ideas: <strong>vectors</strong>, <strong>matrices</strong>, and <strong>dot products</strong>.</p>
+
+<h3>What is a vector?</h3>
+
+<p>A vector is just a list of numbers. We write a vector with \(D\) numbers as</p>
+
+\[ v = (v_1, v_2, v_3, \ldots, v_D). \]
+
+<p>The set of <em>all</em> possible such lists is called \(\R^D\) (read "R to the D"). When we say "a vector lives in \(\R^D\)", we mean: it is a list of \(D\) real numbers. That's it. Nothing scary.</p>
+
+<div class="pad example">
+  <h4>Concrete example</h4>
+  <p>If \(D = 3\), then \(\R^3\) is just regular 3D space — the kind you live in. The vector \( (2, -1, 4) \) is the point you reach by walking 2 steps east, 1 step south, and 4 steps up. In a Transformer we will use \(D = 192\), which is the same idea but in 192 directions at once. You cannot picture 192-dimensional space — nobody can — but every formula still works.</p>
+</div>
+
+<p>You should picture a vector as <strong>an arrow from the origin to a point</strong>. The arrow has a <em>direction</em> (where it points) and a <em>length</em> (how far). Both will matter.</p>
+
+<h3>What is a matrix?</h3>
+
+<p>A matrix is a grid of numbers. A matrix with \(m\) rows and \(n\) columns is written</p>
+
+\[ W \in \R^{m \times n}. \]
+
+<p>The crucial fact: <strong>a matrix is a recipe for transforming vectors</strong>. If you have a vector \(x\) of size \(n\), and a matrix \(W\) of size \(m \times n\), then \(W x\) is a new vector of size \(m\). The matrix multiplied a vector and gave you a different vector.</p>
+
+<div class="pad example">
+  <h4>Concrete example</h4>
+  <p>Take \(x = (3, 4)\) (a 2D vector) and the matrix</p>
+  \[ W = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{pmatrix}. \]
+  <p>Then \(Wx = (3, 4, 7)\) — a 3D vector. \(W\) took a 2D arrow and turned it into a 3D arrow. The first two coordinates were copied, and the third coordinate is the sum.</p>
+  <p>Different \(W\) matrices do different things: rotate, stretch, squish, project onto a line, mix coordinates. <strong>In a neural network, every "linear layer" is just a matrix \(W\), and every layer multiplies its input vector by \(W\)</strong>. We <em>learn</em> the numbers in \(W\) by gradient descent so that \(W\) does something useful.</p>
+</div>
+
+<h3>What is a dot product?</h3>
+
+<p>The dot product of two vectors is one number you get by multiplying them coordinate-by-coordinate and adding up:</p>
+
+\[ a \cdot b \;=\; a_1 b_1 + a_2 b_2 + \cdots + a_D b_D. \]
+
+<p>This single number tells you <strong>how much the two vectors point in the same direction</strong>. The full identity is</p>
+
+\[ a \cdot b \;=\; \|a\|\;\|b\|\;\cos\theta, \]
+
+<p>where \(\|a\|\) is the length of \(a\) and \(\theta\) is the angle between the two arrows.</p>
+
+<div class="pad geometry">
+  <h4>Read this slowly. It's the key to attention.</h4>
+  <ul>
+    <li>If \(a\) and \(b\) point the <em>same way</em>, \(\cos\theta = 1\), so \(a \cdot b\) is large and positive.</li>
+    <li>If they are <em>perpendicular</em>, \(\cos\theta = 0\), so \(a \cdot b = 0\).</li>
+    <li>If they point <em>opposite ways</em>, \(\cos\theta = -1\), so \(a \cdot b\) is large and negative.</li>
+  </ul>
+  <p>So the dot product is a <em>similarity score</em>. Two arrows that agree about which way they point have a big positive dot product. Two arrows that disagree have a big negative dot product. <strong>Every "score" inside a Transformer is some kind of dot product.</strong> Hold this thought.</p>
+</div>
+
+<h3>One last symbol: \(\softmax\)</h3>
+
+<p>Suppose you have several scores, like \( (2.0, 1.0, 0.1) \), and you want to turn them into <em>probabilities</em> that sum to 1. Softmax does that:</p>
+
+\[ \softmax(z)_i \;=\; \frac{e^{z_i}}{\sum_j e^{z_j}}. \]
+
+<p>It exponentiates every score (so they all become positive) and divides by the total (so they sum to 1). Bigger scores become bigger probabilities — but no score gets exactly probability 0 unless it was \(-\infty\). That last detail will matter later.</p>
+
+<!-- =============================================================== -->
+<h2 id="problem">2. What is the model actually trying to do?</h2>
+
+<p>Take our running sentence: <em>"the cat sat on the mat"</em>. Now imagine you only see <em>"the cat sat on the ___"</em> and you have to fill in the blank.</p>
+
+<p>You probably said "mat" or "floor" or "ground". You did not say "elephant". Why? Because you have read enough English to know what kinds of words come after "sat on the". You have, in your head, a probability distribution over possible next words — most of the mass is on a handful of cozy options.</p>
+
+<p>The model learns exactly this: a function that takes the words you have seen so far and outputs a probability distribution over what comes next. We write that as</p>
+
+\[ p_\theta(\text{next word} \,\mid\, \text{words so far}). \]
+
+<p>Here \(\theta\) (theta) just means "all the numbers inside the model" — the millions of parameters we are trying to learn. The vertical bar \(\mid\) means "given that". So the formula reads: "the probability of the next word, given the words so far, according to our model with parameters \(\theta\)."</p>
+
+<p>Now the chain rule of probability says you can break a long sentence into many short predictions:</p>
+
+\[ p_\theta(\text{whole sentence}) \;=\; \prod_t p_\theta(\text{word}_t \mid \text{words}_1, \ldots, \text{words}_{t-1}). \]
+
+<p>That \(\prod\) symbol just means "multiply them all together". So if you can predict the next word well at <em>every</em> position, you have a model of the whole language. <strong>The whole training of a giant model like GPT is just: get good at filling in the blank, repeatedly, on billions of examples.</strong></p>
+
+<div class="pad intuition">
+  <h4>Why the rest of this document exists</h4>
+  <p>Everything that follows — embeddings, attention, MLPs, LayerNorm — is a recipe for building one specific function \(f_\theta\) that takes "the cat sat on the" and returns a probability over the next character. Every design choice answers one of three questions:</p>
+  <ol>
+    <li>Can the function <em>represent</em> the right thing? (expressiveness)</li>
+    <li>Can we <em>train</em> it with gradient descent? (differentiability)</li>
+    <li>Will the gradients <em>actually flow</em> when we do? (numerical stability)</li>
+  </ol>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="embeddings">3. Step 1: Turning words into vectors</h2>
+
+<p>The model can't multiply a word. It can only multiply numbers. So the very first thing we do is replace every word (or character) with a list of numbers — a vector.</p>
+
+<p>Imagine we are using <em>character-level</em> tokens. The vocabulary has 65 characters (a–z, A–Z, space, punctuation, …). We give each character a unique ID from 0 to 64. Maybe:</p>
+
+<table class="translate">
+  <tr><td>'t' → 20</td><td>"the letter t is character number 20"</td></tr>
+  <tr><td>'h' → 8</td><td>"h is number 8"</td></tr>
+  <tr><td>'e' → 5</td><td>"e is number 5"</td></tr>
+  <tr><td>' ' → 0</td><td>"space is number 0"</td></tr>
+</table>
+
+<p>So the sentence "the cat sat on the mat" becomes the sequence of IDs \( (20, 8, 5, 0, 3, 1, 20, \ldots) \). Now we need to turn each ID into something the network can chew on: a vector.</p>
+
+<h3>The embedding matrix</h3>
+
+<p>We create a big table — a matrix — with one row per character:</p>
+
+\[ E_{\text{tok}} \in \R^{V \times D}. \]
+
+<p>Here \(V = 65\) is the vocabulary size and \(D = 192\) is the dimension of each row. So \(E_{\text{tok}}\) is a 65×192 grid of numbers. Row \(i\) of this table is the vector for character \(i\). When we see character ID 20 ('t'), we just <strong>look up row 20</strong>:</p>
+
+\[ e_{\text{'t'}} \;=\; E_{\text{tok}}[20, :]. \]
+
+<p>(The "\([20, :]\)" notation means "row 20, all columns".) The numbers in this row start out random, and during training they will be nudged into useful values.</p>
+
+<figure>
+  <img src="images/embedding_space.png" alt="Embedding space" />
+  <figcaption>After training, similar characters end up in similar places. Vowels cluster, consonants cluster, punctuation clusters. The model has discovered structure on its own.</figcaption>
+</figure>
+
+<div class="pad example">
+  <h4>Worked example</h4>
+  <p>For a tiny example, suppose \(D = 4\) (just to keep things readable). After training, our embedding matrix might look like:</p>
+  <pre>row  0 (' ')  =  [ 0.10, -0.42,  0.05,  0.88]
+row  1 ('!')  =  [-0.55,  0.91, -0.21,  0.03]
+...
+row  5 ('e')  =  [ 0.71, -0.08,  0.94, -0.12]
+row  8 ('h')  =  [ 0.62, -0.10,  0.87, -0.04]
+row 20 ('t')  =  [ 0.59, -0.15,  0.91,  0.02]</pre>
+  <p>Notice that the rows for 'e', 'h', and 't' look <em>similar</em> — they share a "lowercase letter" direction. The model figured out that those characters play similar grammatical roles, just from being asked to predict the next character.</p>
+</div>
+
+<h3>Two ways to think about the lookup</h3>
+
+<p><strong>Way 1: A lookup.</strong> Just go to row \(i\) and read it. No multiplication, no math. The computer does an array index.</p>
+
+<p><strong>Way 2: A matrix-times-one-hot.</strong> Imagine character ID 20 as a vector with a single 1 in position 20 and zeros everywhere else. We call that a "one-hot" vector and write it \(\delta_{20}\). Then</p>
+
+\[ e_{\text{'t'}} \;=\; E_{\text{tok}}^\top \,\delta_{20}. \]
+
+<p>This second view is mathematically equivalent and useful for thinking about gradients: the embedding lookup is "really" a matrix multiplication, just one where the input vector is mostly zeros, so most of the work is wasted.</p>
+
+<div class="pad gradient">
+  <h4>What this means for learning</h4>
+  <p>During training, the gradient on row 20 of \(E_{\text{tok}}\) is non-zero <em>only</em> when character 't' appears in the batch. If 't' is common, row 20 gets refined many times per second. If a character is rare (say '$'), its row barely moves and stays close to its random starting point. <strong>This is one of the deepest reasons huge corpora help: rare tokens need many examples before their embeddings mean anything.</strong></p>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="position">4. Step 2: Telling the model where each word is</h2>
+
+<p>Here is a problem: attention (which is coming next) treats its input as a <em>set</em>, not a sequence. If you shuffle "the cat sat" into "sat the cat", attention by itself can't tell the difference. But word order obviously matters — "dog bites man" and "man bites dog" are different stories.</p>
+
+<p>So we need to inject position information. We make a <em>second</em> embedding table, one row per position:</p>
+
+\[ E_{\text{pos}} \in \R^{T \times D}, \]
+
+<p>where \(T\) is the maximum context length (say 128 for our small model). Row \(t\) is the "position-\(t\) flavor" vector. We <strong>add</strong> it to the token vector:</p>
+
+\[ h_t \;=\; E_{\text{tok}}[\text{id}_t] \;+\; E_{\text{pos}}[t]. \]
+
+<p>So if 't' is the first character of "the cat...", we read row 20 of the token table <em>and</em> row 0 of the position table, and we add them. The result is "the letter t, in position 0".</p>
+
+<figure>
+  <img src="images/qkv_projections.png" alt="Q K V projections" />
+  <figcaption>Vectors live in the residual stream \(\R^D\). Linear maps (matrices) project them into smaller subspaces where useful operations like the dot product happen. We will see this picture a lot.</figcaption>
+</figure>
+
+<h3>Why <em>add</em> instead of glueing them together?</h3>
+
+<p>You might think: "wouldn't it be cleaner to concatenate the two vectors so we can tell them apart?" Adding looks like we're losing information.</p>
+
+<p>The trick is: the next thing the network does is multiply \(h_t\) by some matrix \(W\). And matrix multiplication <em>distributes over addition</em>:</p>
+
+\[ W \, h_t \;=\; W\, E_{\text{tok}}[\text{id}_t] \;+\; W\, E_{\text{pos}}[t]. \]
+
+<p>So the matrix can <em>read out</em> just the token part by being orthogonal to the position part, or just the position part, or any mixture. It chooses, automatically, by what it learns. Concatenation would have forced every following matrix to be twice as wide for no actual gain.</p>
+
+<!-- =============================================================== -->
+<h2 id="attention">5. Step 3: Attention — the meet-and-greet metaphor</h2>
+
+<p>We are now back at the running sentence. Our model has read "the cat sat on the" and is about to predict the sixth word. Each of the five words has been turned into a vector \(h_1, h_2, h_3, h_4, h_5 \in \R^D\). What does it mean for the model to "use" all of them to make its next-word prediction?</p>
+
+<p>That is what attention is for. The job of attention is: <strong>for each position, build a new vector that mixes information from earlier positions in a useful, learnable, content-dependent way</strong>.</p>
+
+<h3>The metaphor</h3>
+
+<div class="pad intuition">
+  <h4>Imagine a meet-and-greet</h4>
+  <p>Picture each word at the party. Every word has three things:</p>
+  <ul>
+    <li>A <strong>name tag</strong> describing what kind of word it is. ("I'm a noun, I'm singular, I'm an animal.") This is the <strong>key</strong>.</li>
+    <li>A <strong>question</strong> it wants answered. ("Is there a noun behind me I should agree with?") This is the <strong>query</strong>.</li>
+    <li>A <strong>thing it can hand you</strong> if you ask. ("Here's some information about the cat.") This is the <strong>value</strong>.</li>
+  </ul>
+  <p>Each word looks at its own question (query), compares it to everyone else's name tag (key), and copies the most-relevant person's information (value) into its memory. That's it. That is attention.</p>
+</div>
+
+<h3>How those three things are computed</h3>
+
+<p>From each word vector \(h_t \in \R^D\), we make three smaller vectors with three learned matrices:</p>
+
+\[ q_t = W_Q\, h_t, \qquad k_t = W_K\, h_t, \qquad v_t = W_V\, h_t. \]
+
+<p>Each of \(W_Q, W_K, W_V\) is a matrix in \(\R^{d_k \times D}\) where \(d_k = D / H\) (we'll get to the \(H\) — number of heads — soon). All three matrices start as random numbers and are trained.</p>
+
+<p>So we have three projection matrices, three new vectors per position. Notice that <strong>nothing magical is happening</strong>: these are just three different linear lenses on the same input \(h_t\). The names "query", "key", "value" are just our interpretation.</p>
+
+<h3>The score: how interested is word \(t\) in word \(s\)?</h3>
+
+<p>For the word at position \(t\) (the question-asker) and the word at position \(s\) (the name-tag-wearer), we compute the dot product:</p>
+
+\[ \text{score}_{t, s} \;=\; q_t \cdot k_s. \]
+
+<p>Remember from the refresher: a dot product is a similarity score. <strong>If word \(t\)'s question matches word \(s\)'s name tag, the dot product is big. If they have nothing to do with each other, it's near zero. If they're opposites, it's negative.</strong></p>
+
+<div class="pad example">
+  <h4>Back to our sentence</h4>
+  <p>Our model is at position 5 (the word "the" before "mat") and is about to predict position 6. Position 5 is the query-asker. It computes one score for each previous position:</p>
+  <pre>score(5, 0) = q_5 · k_0   (how interested is "the" in "the"?)
+score(5, 1) = q_5 · k_1   (how interested in "cat"?)
+score(5, 2) = q_5 · k_2   (how interested in "sat"?)
+score(5, 3) = q_5 · k_3   (how interested in "on"?)
+score(5, 4) = q_5 · k_4   (how interested in "the"?)
+score(5, 5) = q_5 · k_5   (interest in itself)</pre>
+  <p>If the model has learned anything, after training the scores for "cat" and "sat" will be the largest, because those are the words that constrain what comes next ("the something that a cat sat on"). The scores for the other "the"s will be small.</p>
+</div>
+
+<figure>
+  <img src="images/attention_visualization.png" alt="Attention visualization" />
+  <figcaption>An attention pattern. The thicker the arc / darker the cell, the higher the score. The lower-triangular shape (gray hatched cells in the upper triangle) is the <em>causal mask</em>: the model can't peek at the future.</figcaption>
+</figure>
+
+<h3>Why we can't look at the future</h3>
+
+<p>When training, we feed the model the whole sentence at once and ask it to predict each next word in parallel. But we have to stop position 5 from "cheating" by looking at position 6. So we set the score for any "future" position to \(-\infty\):</p>
+
+\[ \text{score}_{t, s} \;=\; \begin{cases} q_t \cdot k_s & \text{if } s \le t \\ -\infty & \text{if } s \gt t \end{cases} \]
+
+<p>Anything with a score of \(-\infty\) becomes zero after softmax. This is called the <strong>causal mask</strong>. It's just a triangular matrix of zeros and \(-\infty\) values that we add to the score matrix.</p>
+
+<!-- =============================================================== -->
+<h2 id="softmax">6. Step 4: Softmax and the magic of \(\sqrt{d_k}\)</h2>
+
+<p>We have a list of scores telling us how interesting each previous word is. Now we want to turn those scores into <em>weights</em> that sum to 1, so we can take a weighted average. Enter softmax:</p>
+
+\[ \alpha_{t, s} \;=\; \frac{\exp(\text{score}_{t,s})}{\sum_{s' \le t} \exp(\text{score}_{t, s'})}. \]
+
+<p>So \(\alpha_{t, 1}, \alpha_{t, 2}, \ldots\) are non-negative numbers that sum to 1 — a probability distribution. The new vector at position \(t\) is then a weighted sum of all the value vectors:</p>
+
+\[ \text{output}_t \;=\; \sum_{s \le t} \alpha_{t, s} \cdot v_s. \]
+
+<p>If \(\alpha_{t, 2} = 0.9\) (almost all the weight on word "cat"), the output is almost equal to the value vector \(v_2\) — the model has decided to "copy in" most of cat's information. If the weights are spread out, the output is a blended mix.</p>
+
+<div class="pad geometry">
+  <h4>Geometric reading: a weighted mixture lives in a convex hull</h4>
+  <p>Because the weights \(\alpha\) are non-negative and sum to 1, the output vector lies inside the <em>convex hull</em> of the value vectors \(v_1, \ldots, v_t\). Picture the values as dots in space — the output is somewhere in the bounded region they outline. The model can pick any point in that region with high precision, but it can't escape it. <strong>Attention rearranges and blends information; it can't invent it from scratch.</strong> Inventing is the MLP's job.</p>
+</div>
+
+<h3>Why we divide by \(\sqrt{d_k}\)</h3>
+
+<p>The full attention formula has one extra detail:</p>
+
+\[ \alpha_{t, s} \;=\; \softmax\!\left( \frac{q_t \cdot k_s}{\sqrt{d_k}} \right). \]
+
+<p>Why divide by \(\sqrt{d_k}\)? Here is the cleanest explanation:</p>
+
+<p>At the start of training, the entries of \(q\) and \(k\) are roughly random with variance 1. The dot product is a sum of \(d_k\) such products:</p>
+
+\[ q \cdot k \;=\; q_1 k_1 + q_2 k_2 + \cdots + q_{d_k} k_{d_k}. \]
+
+<p>If you sum \(d_k\) independent random things each with variance 1, the result has variance \(d_k\), which means standard deviation \(\sqrt{d_k}\). So the typical score size grows with the head dimension.</p>
+
+<p>If \(d_k = 64\), typical scores will be around \(\pm 8\). Plug that into softmax and one entry will dominate so hard the rest get probability essentially zero. That is bad: the gradient with respect to the losers becomes zero too, and the model can't learn from them. <strong>Dividing by \(\sqrt{d_k}\) puts scores back into a "soft" range where many keys can still contribute meaningful gradient.</strong> One scalar, huge effect.</p>
+
+<div class="pad gradient">
+  <h4>The softmax gradient, beautifully</h4>
+  <p>If you ever wondered why softmax + cross-entropy is everywhere in deep learning, here is the punchline. With \(p = \softmax(z)\), the gradient of the cross-entropy loss with target class \(y\) is</p>
+  \[ \frac{\partial \text{loss}}{\partial z_i} \;=\; p_i - \delta_{i, y}. \]
+  <p>That is: <em>"the gradient on each logit is the predicted probability minus the true probability."</em> If the model is already confident about the right answer (\(p_y \approx 1\)), the gradient on the right answer is tiny — no need to push harder. If the model is overconfident about the wrong answer, the gradient pushes that logit down. Self-correcting, perfectly scaled, with zero hand-tuning. This identity is the most elegant moment in the whole pipeline.</p>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="multihead">7. Step 5: Multiple heads = multiple pairs of glasses</h2>
+
+<p>One set of \((W_Q, W_K, W_V)\) gives the model <em>one</em> way to look at the sequence. But the relationships in language are many at once. In our sentence:</p>
+
+<ul>
+  <li>"mat" needs to know about "sat" (the verb that wants a place).</li>
+  <li>"mat" needs to know about "cat" (the subject — singular vs plural noun agreement).</li>
+  <li>"mat" needs to know about "the" (the determiner: am I expected to be a noun?).</li>
+</ul>
+
+<p>If we use one set of QKV projections, the model has to fold all these relationships into the same dot product. Hard. Instead, we run \(H\) attention computations <em>in parallel</em>, each in its own subspace. Each "head" has its own \(W_Q^{(h)}, W_K^{(h)}, W_V^{(h)}\), each smaller (mapping to \(\R^{d_k}\) where \(d_k = D / H\)). We end up with \(H\) outputs, each in \(\R^{d_k}\). We <strong>concatenate</strong> them back to \(\R^D\):</p>
+
+\[ Y \;=\; \text{concat}\big(Y^{(1)}, Y^{(2)}, \ldots, Y^{(H)}\big), \qquad Y \in \R^{T \times D}. \]
+
+<p>Then one final matrix \(W_O \in \R^{D \times D}\) lets the heads "talk to each other":</p>
+
+\[ \text{MultiHead}(X) \;=\; Y \cdot W_O. \]
+
+<div class="pad intuition">
+  <h4>Why this is more than \(H\) copies of the same thing</h4>
+  <p>At initialization the heads are random and basically interchangeable. But during training, gradient descent <em>rewards specialization</em>: if two heads do the same thing, the gradient on each is half-strength, so it pays for one of them to drift and find a new niche. Researchers studying trained Transformers have actually <em>identified</em> heads doing specific jobs — "induction heads" that copy patterns, "previous-token heads" that always look one step back, "name-mover heads" that route subject information. None of this was hand-coded; it emerged from the loss.</p>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="mlp">8. Step 6: The MLP — the model's notebook</h2>
+
+<p>Attention mixed information across positions. Now, at each position separately, we want to <em>think about</em> that information. That's the MLP's job. It looks like this:</p>
+
+\[ \text{MLP}(x) \;=\; W_2 \cdot \text{GELU}(W_1 x + b_1) + b_2. \]
+
+<p>Two matrices, one nonlinearity, applied at every position independently. Crucially: \(W_1\) goes from \(\R^D\) to \(\R^{4D}\) (it expands), and \(W_2\) goes from \(\R^{4D}\) back to \(\R^D\) (it contracts). The factor of 4 is empirical — it's the sweet spot.</p>
+
+<h3>The most useful intuition: the MLP is a big lookup library</h3>
+
+<p>Look at the formula again, ignoring biases:</p>
+
+\[ \text{MLP}(x) \;=\; \sum_{i=1}^{4D} \text{GELU}(\langle k_i,\; x\rangle) \cdot v_i. \]
+
+<p>Here \(k_i\) is the \(i\)-th <strong>row</strong> of \(W_1\), and \(v_i\) is the \(i\)-th <strong>column</strong> of \(W_2\). I am calling them keys and values for a reason: this formula is exactly a soft lookup library.</p>
+
+<div class="pad example">
+  <h4>How to read the lookup library</h4>
+  <p>For each of the \(4D\) "memory slots":</p>
+  <ol>
+    <li>Compute the dot product \(\langle k_i, x \rangle\). This asks: "how much does my input \(x\) match this template \(k_i\)?"</li>
+    <li>Pass it through GELU. Big positive matches stay, weak / negative matches get damped to near zero.</li>
+    <li>Multiply by \(v_i\) — the "answer" stored at this slot.</li>
+    <li>Add up all the answers.</li>
+  </ol>
+  <p>So when our input \(x\) is "I just saw an animal noun" (in vector form), some specific slots fire — the ones whose \(k_i\) was trained to detect animal nouns — and they each contribute their stored \(v_i\) to the output. The model has built itself a database, slot by slot.</p>
+  <p>Mechanistic-interpretability work has found this structure for real inside trained Transformers. Specific MLP rows have been shown to fire on specific concepts ("this text is in French", "this is a quote from Shakespeare").</p>
+</div>
+
+<h3>Why we must have a nonlinearity</h3>
+
+<p>Without GELU, the MLP would be \(W_2 W_1 x\), which is a single matrix multiplication. Two matrices in a row are equivalent to one bigger matrix. <strong>The whole network would collapse into one linear function</strong>, and linear functions are way too weak to model language.</p>
+
+<p>GELU has a smooth shape — like a softer ReLU that lets a little negative through. It is differentiable everywhere, gradients don't get stuck, and empirically it works better than ReLU for language.</p>
+
+<!-- =============================================================== -->
+<h2 id="residual">9. Step 7: Residuals and LayerNorm — keeping the math sane</h2>
+
+<p>You stack a Transformer block (attention + MLP) on top of itself, six times in our model, twelve in GPT-2 small, ninety-six in GPT-3. With that much compute piled up, two things go wrong if you're not careful:</p>
+
+<ol>
+  <li>Gradients <em>vanish</em> on the way back to the bottom of the stack — you can't train the early layers.</li>
+  <li>Activations <em>explode</em> in size — the softmaxes saturate and stop learning.</li>
+</ol>
+
+<p>The fixes are <strong>residual connections</strong> and <strong>LayerNorm</strong>.</p>
+
+<h3>The residual connection</h3>
+
+<p>Each Transformer block does this:</p>
+
+\[ h \leftarrow h + \text{Attention}(\text{LayerNorm}(h)) \]
+\[ h \leftarrow h + \text{MLP}(\text{LayerNorm}(h)) \]
+
+<p>The key is the plus signs. Each sub-layer doesn't <em>replace</em> \(h\) — it adds a small correction to it. So across the whole stack of \(L\) blocks, \(h\) is a sum:</p>
+
+\[ h_{\text{final}} \;=\; h_0 \;+\; \Delta_1 \;+\; \Delta_2 \;+\; \cdots \;+\; \Delta_L. \]
+
+<p>People call \(h\) the <strong>residual stream</strong> — a kind of communication bus that every layer can read from and write to.</p>
+
+<figure>
+  <img src="images/qkv_projections.png" alt="Subspaces and the residual stream" />
+  <figcaption>Different layers read from and write to different subspaces of the residual stream. Information flows mostly through the identity path; the sub-layers add small corrections.</figcaption>
+</figure>
+
+<div class="pad gradient">
+  <h4>Why this saves training (the gradient highway)</h4>
+  <p>When we backpropagate, we differentiate through the chain. With a residual connection, the derivative of \(h_{\ell+1} = h_\ell + f(h_\ell)\) with respect to \(h_\ell\) is</p>
+  \[ \frac{\partial h_{\ell+1}}{\partial h_\ell} \;=\; I + \frac{\partial f}{\partial h_\ell}. \]
+  <p>The identity \(I\) is the magic. It means: <strong>even if the sub-layer's derivative is small or zero, the gradient still flows back through the \(I\)</strong>. Without residuals, a 12-layer Transformer's gradient at the bottom would be a product of 12 small Jacobians — vanishing exponentially. With residuals, the gradient takes a near-direct path from top to bottom. This is the single most important architectural choice in the whole network.</p>
+</div>
+
+<h3>LayerNorm: keeping vector sizes under control</h3>
+
+<p>LayerNorm takes a vector \(x \in \R^D\) and normalizes it:</p>
+
+\[ \mu = \frac{1}{D}\sum_i x_i, \qquad \sigma^2 = \frac{1}{D}\sum_i (x_i - \mu)^2, \]
+\[ \hat x = \frac{x - \mu \mathbf{1}}{\sqrt{\sigma^2 + \varepsilon}}, \qquad y = \gamma \odot \hat x + \beta. \]
+
+<p>That looks like a lot. Let's translate piece by piece:</p>
+
+<table class="translate">
+  <tr><td>\(\mu\)</td><td>The average of all the entries of \(x\).</td></tr>
+  <tr><td>\(\sigma^2\)</td><td>How spread out the entries are. Variance.</td></tr>
+  <tr><td>\(x - \mu \mathbf{1}\)</td><td>Subtract the average from every entry. Now \(\hat x\)'s entries average to zero.</td></tr>
+  <tr><td>Divide by \(\sqrt{\sigma^2 + \varepsilon}\)</td><td>Now \(\hat x\) has standard deviation 1. (\(\varepsilon\) is just to avoid dividing by zero.)</td></tr>
+  <tr><td>\(\gamma \odot \hat x + \beta\)</td><td>Final learned scale and shift, per coordinate. \(\gamma\), \(\beta\) are vectors that the network learns.</td></tr>
+</table>
+
+<div class="pad geometry">
+  <h4>The geometric picture</h4>
+  <p>Subtracting the mean is the same as projecting \(x\) onto the hyperplane perpendicular to \(\mathbf{1} = (1, 1, \ldots, 1)\) — the diagonal direction. Then dividing by the standard deviation rescales to unit-ish length within that hyperplane. So \(\hat x\) lives on a sphere of fixed size, in a fixed plane.</p>
+  <p>The <em>information about the original size</em> of \(x\) is gone. But that's OK! Whatever size \(x\) had, the next matrix multiplication \(W \hat x\) now sees an input of predictable size, so its outputs are predictable, so gradients are well-behaved. Without LayerNorm, after a few blocks the activations might be size 100 or size 0.001, and either way the model breaks.</p>
+</div>
+
+<!-- =============================================================== -->
+<h2 id="loss">10. Step 8: How does it learn?</h2>
+
+<p>Time to go back to our sentence. The model has read "the cat sat on the" and produced a vector \(h_{\text{final}}\) at the last position. We multiply by the LM head — which is just the embedding matrix in reverse — to get a list of <em>logits</em>, one number per character:</p>
+
+\[ \text{logits} \;=\; h_{\text{final}} \cdot E_{\text{tok}}^\top \;\in\; \R^V. \]
+
+<p>The logit for character \(i\) is \(\langle h_{\text{final}},\, E_{\text{tok}}[i]\rangle\) — a dot product. Read this geometrically: <strong>the logit for character \(i\) is how aligned the final hidden state is with the embedding direction for character \(i\)</strong>. Same vector, used to embed on the way in and to score on the way out. (This trick is called weight tying.)</p>
+
+<p>Softmax those logits and you get a probability distribution over the next character. Now the loss:</p>
+
+\[ \text{loss} \;=\; -\log p_\theta(\text{true next char}) \;=\; -\log \softmax(\text{logits})[\text{true id}]. \]
+
+<p>That's it. The model is rewarded — pushed in the right direction by gradient descent — for putting probability mass on the actual next character.</p>
+
+<h3>Three ways to read this loss</h3>
+
+<table class="translate">
+  <tr>
+    <td>Information theory</td>
+    <td>The number of bits (well, nats — natural-log bits) needed to encode the next character using the model's predicted distribution. Lower = the model is less surprised. Random baseline on Tiny Shakespeare with 65 characters: \(\log 65 \approx 4.17\). A trained small model: about 1.5.</td>
+  </tr>
+  <tr>
+    <td>Maximum likelihood</td>
+    <td>We are picking \(\theta\) to make the actual training data as likely as possible under the model.</td>
+  </tr>
+  <tr>
+    <td>KL divergence</td>
+    <td>We are minimizing the KL divergence from the empirical distribution to the model — pulling the model's predictive distribution as close as we can to the data's distribution.</td>
+  </tr>
+</table>
+
+<p>All three are the same loss. Pick whichever interpretation helps you sleep at night.</p>
+
+<h3>The full backward pass, in one paragraph</h3>
+
+<p>From the loss, gradient flows back through \(\softmax\) (giving the elegant \(p - \delta_y\) signal), through the LM-head matrix multiplication (which is just the embedding matrix transpose), down through the final LayerNorm, and into the residual stream. From there it splits at every block: most of the gradient travels straight down through the identity path of the residual connection, and a smaller copy goes into each sub-layer to update its weights. By the time the gradient reaches the embedding tables, each row gets a sparse update — only rows whose tokens appeared in the batch. One step of AdamW later, the weights nudge a tiny bit. Repeat ten thousand times. The model gets less wrong.</p>
+
+<!-- =============================================================== -->
+<h2 id="sampling">11. Step 9: Turning numbers back into text</h2>
+
+<p>At inference time we have logits, and we want to pick a next character. Two knobs control how:</p>
+
+<h3>Temperature</h3>
+
+\[ p_i^{(T)} \;=\; \frac{\exp(z_i / T)}{\sum_j \exp(z_j / T)}. \]
+
+<p>\(T\) is a single positive number. Translate:</p>
+
+<table class="translate">
+  <tr><td>\(T \to 0\)</td><td>Logits get amplified to \(\pm \infty\). The biggest one wins. Greedy decoding. Boring, repetitive.</td></tr>
+  <tr><td>\(T = 1\)</td><td>The model's actual learned distribution. Honest but sometimes too random.</td></tr>
+  <tr><td>\(T \to \infty\)</td><td>Logits get squished to zero. Distribution becomes uniform. Pure noise.</td></tr>
+</table>
+
+<h3>Top-\(k\)</h3>
+
+<p>Keep only the \(k\) characters with the highest logits, set every other logit to \(-\infty\), then apply softmax. This kills the long tail of unlikely characters that nevertheless together hold a few percent of probability mass. With \(k = 40\), we are saying: "I will only ever pick from the top 40 candidates."</p>
+
+<p>The combination of \(T\) and top-\(k\) gives you a comfortable knob. Lower \(T\) and lower \(k\) for predictable, focused output. Higher for diversity. There is no right answer; it depends on what you want.</p>
+
+<hr />
+
+<h2>Where to go after this</h2>
+
+<p>You now know enough to read any modern Transformer paper. The differences between this Small Language Model and GPT-4 are essentially:</p>
+<ol>
+  <li><strong>Scale.</strong> More parameters, bigger \(D\), bigger context, more layers.</li>
+  <li><strong>Tokenization.</strong> Subword tokens (BPE / SentencePiece) instead of characters.</li>
+  <li><strong>Position encoding.</strong> Rotary or ALiBi instead of learned absolute.</li>
+  <li><strong>Attention variants.</strong> Multi-query / grouped-query attention, FlashAttention kernels.</li>
+  <li><strong>Training data and recipe.</strong> Trillions of tokens, careful curation, post-training (SFT, RLHF, DPO).</li>
+</ol>
+
+<p>None of these change the core math. The Q, K, V projections still mean the same thing. The dot product is still measuring alignment. Softmax still turns scores into probabilities. The residual stream is still the highway. You have the structure now. The rest is engineering.</p>
+
+<p class="small">— end of document. Read the code in <code>SLM/slm/</code> alongside this; every section here corresponds to one file.</p>
+
+</div>
+</body>
+</html>

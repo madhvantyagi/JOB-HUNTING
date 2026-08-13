@@ -4,6 +4,64 @@ from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 from reportlab.lib.enums import TA_JUSTIFY, TA_LEFT
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+
+_CAMBRIA_WORD = "/Applications/Microsoft Word.app/Contents/Resources/DFonts"
+_CAMBRIA_EXCEL = "/Applications/Microsoft Excel.app/Contents/Resources/DFonts"
+_ARIAL_REG = "/System/Library/Fonts/Supplemental/Arial.ttf"
+_ARIAL_BOLD = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+
+BODY_FONT = "Helvetica"
+BODY_FONT_BOLD = "Helvetica-Bold"
+
+
+def _register_cambria() -> bool:
+    global BODY_FONT, BODY_FONT_BOLD
+    for base in (_CAMBRIA_WORD, _CAMBRIA_EXCEL):
+        ttc = os.path.join(base, "Cambria.ttc")
+        bold = os.path.join(base, "Cambriab.ttf")
+        if not (os.path.isfile(ttc) and os.path.isfile(bold)):
+            continue
+        try:
+            pdfmetrics.registerFont(TTFont("CoverCambria", ttc, subfontIndex=0))
+            pdfmetrics.registerFont(TTFont("CoverCambria-Bold", bold))
+            pdfmetrics.registerFontFamily(
+                "CoverCambria",
+                normal="CoverCambria",
+                bold="CoverCambria-Bold",
+                italic="CoverCambria",
+                boldItalic="CoverCambria-Bold",
+            )
+            BODY_FONT = "CoverCambria"
+            BODY_FONT_BOLD = "CoverCambria-Bold"
+            return True
+        except OSError:
+            continue
+    return False
+
+
+def _register_arial_fallback() -> None:
+    global BODY_FONT, BODY_FONT_BOLD
+    if os.path.isfile(_ARIAL_REG) and os.path.isfile(_ARIAL_BOLD):
+        try:
+            pdfmetrics.registerFont(TTFont("CoverArial", _ARIAL_REG))
+            pdfmetrics.registerFont(TTFont("CoverArial-Bold", _ARIAL_BOLD))
+            pdfmetrics.registerFontFamily(
+                "CoverArial",
+                normal="CoverArial",
+                bold="CoverArial-Bold",
+                italic="CoverArial",
+                boldItalic="CoverArial-Bold",
+            )
+            BODY_FONT = "CoverArial"
+            BODY_FONT_BOLD = "CoverArial-Bold"
+        except OSError:
+            pass
+
+
+if not _register_cambria():
+    _register_arial_fallback()
 
 def markdown_to_pdf(input_file, output_file):
     if not os.path.exists(input_file):
@@ -20,9 +78,9 @@ def markdown_to_pdf(input_file, output_file):
     )
 
     styles = getSampleStyleSheet()
-    styles.add(ParagraphStyle(name='Justify', alignment=TA_JUSTIFY, leading=15, fontName='Times-Roman', fontSize=12))
-    styles.add(ParagraphStyle(name='Header', parent=styles['Normal'], fontName='Times-Bold', fontSize=12, spaceAfter=12))
-    styles.add(ParagraphStyle(name='CoverTitle', alignment=1, fontName='Times-Bold', fontSize=14, spaceAfter=24, spaceBefore=0)) # 1 is Center
+    styles.add(ParagraphStyle(name='Justify', alignment=TA_JUSTIFY, leading=15, fontName=BODY_FONT, fontSize=12))
+    styles.add(ParagraphStyle(name='Header', parent=styles['Normal'], fontName=BODY_FONT_BOLD, fontSize=12, spaceAfter=12))
+    styles.add(ParagraphStyle(name='CoverTitle', alignment=1, fontName=BODY_FONT_BOLD, fontSize=14, spaceAfter=24, spaceBefore=0)) # 1 is Center
 
     story = []
 
@@ -47,7 +105,7 @@ def markdown_to_pdf(input_file, output_file):
             # Contact Info
             # Create a custom style for contact info if not exists, or use a modified Normal
             if 'ContactInfo' not in styles:
-                styles.add(ParagraphStyle(name='ContactInfo', parent=styles['Normal'], alignment=1, fontSize=10, spaceAfter=24))
+                styles.add(ParagraphStyle(name='ContactInfo', parent=styles['Normal'], alignment=1, fontName=BODY_FONT, fontSize=10, spaceAfter=24))
             story.append(Paragraph(line, styles['ContactInfo']))
             story.append(Spacer(1, 12)) # Extra space after header
         else:

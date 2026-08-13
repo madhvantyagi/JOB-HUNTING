@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queens College Referral Network</title>
+  <style>
+    :root {
+      --paper: #fffef8;
+      --canvas: #f1eee4;
+      --ink: #24231f;
+      --muted: #716d61;
+      --green: #354f3f;
+      --green-soft: #667b69;
+      --rust: #8a5138;
+      --rule: #d8d1bf;
+      --wash: #f5f0e3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(255,255,255,.85), transparent 34rem),
+        var(--canvas);
+      font: 18px/1.78 "Iowan Old Style", "Palatino Linotype", Palatino,
+            "Book Antiqua", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+    .paper {
+      width: min(1040px, calc(100% - 32px));
+      min-height: 100vh;
+      margin: 28px auto;
+      padding: clamp(34px, 7vw, 88px);
+      background: var(--paper);
+      border: 1px solid rgba(122, 110, 82, .22);
+      box-shadow: 0 18px 60px rgba(59, 52, 37, .10);
+    }
+    .masthead {
+      margin-bottom: 54px;
+      padding-bottom: 26px;
+      border-bottom: 3px double var(--green);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--rust);
+      font: 700 11px/1.4 Arial, sans-serif;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, h4 {
+      color: var(--green);
+      font-family: "Avenir Next", Avenir, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    h1 { margin: 0; font-size: clamp(2.15rem, 6vw, 4.2rem); letter-spacing: -.035em; }
+    h2 {
+      margin: 4rem 0 1.2rem;
+      padding-bottom: .55rem;
+      border-bottom: 1px solid var(--rule);
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+    }
+    h3 { margin: 2.8rem 0 .8rem; font-size: 1.35rem; color: var(--green-soft); }
+    h4 { margin: 2rem 0 .6rem; font-size: 1.05rem; color: var(--rust); }
+    p { margin: 1rem 0; }
+    a { color: var(--green); text-decoration-color: #9dad9f; text-underline-offset: 3px; }
+    a:hover { color: var(--rust); }
+    strong { color: #293e32; }
+    ul, ol { padding-left: 1.5rem; }
+    li { margin: .48rem 0; }
+    blockquote {
+      margin: 1.8rem 0;
+      padding: .7rem 1.4rem;
+      color: #4e4a40;
+      background: var(--wash);
+      border-left: 4px solid var(--rust);
+    }
+    code {
+      padding: .12rem .35rem;
+      border-radius: 3px;
+      background: #eee8d8;
+      color: #713e2a;
+      font: .87em "SFMono-Regular", Consolas, monospace;
+    }
+    pre {
+      overflow-x: auto;
+      padding: 1.2rem;
+      color: #f7f2e7;
+      background: #29332d;
+      border-radius: 5px;
+    }
+    pre code { padding: 0; color: inherit; background: none; }
+    table {
+      display: block;
+      width: 100%;
+      margin: 1.8rem 0;
+      overflow-x: auto;
+      border-collapse: collapse;
+      font: .88rem/1.55 "Avenir Next", Arial, sans-serif;
+    }
+    th {
+      padding: .7rem .8rem;
+      color: #fffdf5;
+      background: var(--green);
+      text-align: left;
+      white-space: nowrap;
+    }
+    td { padding: .7rem .8rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    tr:nth-child(even) td { background: rgba(245, 240, 227, .62); }
+    hr { margin: 3.5rem 0; border: 0; border-top: 1px solid var(--rule); }
+    .footer {
+      margin-top: 6rem;
+      padding-top: 1.1rem;
+      color: var(--muted);
+      border-top: 3px double var(--rule);
+      font: 12px/1.5 Arial, sans-serif;
+      letter-spacing: .08em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    @media (max-width: 680px) {
+      body { font-size: 16.5px; }
+      .paper { width: 100%; margin: 0; border: 0; box-shadow: none; }
+    }
+    @media print {
+      body { background: #fff; }
+      .paper { width: 100%; margin: 0; border: 0; box-shadow: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <header class="masthead">
+      <p class="eyebrow">Startup Research Dossier</p>
+      <h1>Queens College Referral Network</h1>
+    </header>
+    <article><h1 id="queens-college-referral-network">Queens College Referral Network</h1>
+<p>Updated: <strong>June 23, 2026</strong></p>
+<p>Public LinkedIn data changes. Verify the employer and title before contacting anyone. Network figures are approximate public follower counts shown by Google-indexed LinkedIn results.</p>
+<h2 id="how-to-use-this-file">How to use this file</h2>
+<ul>
+<li><code>Referral</code>: apply first, send the job ID, then ask for a referral.</li>
+<li><code>Team intro</code>: ask which team or hiring manager fits your background; use this for managers and executives.</li>
+<li><code>Recruiter</code>: ask for application review or an initial interview, not a referral.</li>
+<li>Contact 5–8 people per week, personalize one sentence, and follow up once after 5–7 business days.</li>
+</ul>
+<h2 id="start-with-these-10">Start with these 10</h2>
+<ol>
+<li>Kevin Ramsunder — Meta Applied AI</li>
+<li>Joseph Shimonov — Bloomberg Data/AI</li>
+<li>Steven Baum — PwC AI</li>
+<li>Kimberly L. — GitHub</li>
+<li>Gino Wu — AWS engineering manager</li>
+<li>Michael Kestenbaum — JPMorgan lead engineer</li>
+<li>Hanfeng Chen — NVIDIA</li>
+<li>David Ramos — Google Staff Engineer</li>
+<li>Jasmine del Carmen Nuñez — Autodesk early-career recruiter</li>
+<li>Rose Skladanuk — DISCO product/engineering recruiter</li>
+</ol>
+<h2 id="priority-1-established-technical-alumni">Priority 1: established technical alumni</h2>
+<p>These are the strongest targets: senior ICs, engineering managers, AI leaders, or long-tenured employees at relevant companies.</p>
+<table>
+<thead>
+<tr>
+<th>Person</th>
+<th>Company and role</th>
+<th>Public signal</th>
+<th>Best route</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.linkedin.com/in/david-ramos-aa008139">David Ramos</a></td>
+<td>Google — Staff Software Engineer</td>
+<td>Staff-level QC alumnus</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/dejie-zhang-99083699">Dejie Zhang</a></td>
+<td>Google — Staff Software Engineer</td>
+<td>Staff-level QC alumnus</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/yigal-saperstein">Yigal Saperstein</a></td>
+<td>Google — Senior Software Engineer</td>
+<td>~2.6K followers; senior role since Apr. 2024</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/uglov">Nikolay Uglov</a></td>
+<td>Apple — Engineering Manager, Media Products</td>
+<td>Engineering manager; ~440 followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/ehudadler">Ehud Adler</a></td>
+<td>Apple — Senior Software Engineer, Ad Platforms</td>
+<td>Senior IC; ~440 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/ginowu7">Gino Wu</a></td>
+<td>AWS — Software Development Manager</td>
+<td>Manager; mobile, AI and growth; ~680 followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/daniel-namdar-19520a55">Daniel Namdar</a></td>
+<td>Amazon — Senior Software Engineer</td>
+<td>~1.3K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/peterxu">Peter Xu</a></td>
+<td>Amazon — Senior Software Engineer</td>
+<td>~920 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/en-lin-5600a6140">EN LIN</a></td>
+<td>AWS — Software Engineer III</td>
+<td>Senior IC; ~540 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/hanfeng-chen">Hanfeng Chen</a></td>
+<td>NVIDIA — Senior Software Engineer</td>
+<td>At NVIDIA since 2021</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/kimberlylalmansingh">Kimberly L.</a></td>
+<td>GitHub — Senior Software Engineer</td>
+<td>7+ years engineering experience; ~920 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/kareemf">Kareem Francis</a></td>
+<td>Spotify — Engineering Manager</td>
+<td>Manager; ~700 followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/tim-han">Tim Han</a></td>
+<td>Spotify — Senior Software Engineer</td>
+<td>~810 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/allison-brenner">Allison Brenner</a></td>
+<td>Yahoo — Engineering Manager</td>
+<td>Previously Principal and Staff Engineer</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/samueljoli">Samuel Joli</a></td>
+<td>Salesforce — Senior Software Engineer / SMTS</td>
+<td>~580 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/kevinramsunder">Kevin Ramsunder</a></td>
+<td>Meta — Applied AI Software Engineer</td>
+<td>Applied AI; at Meta since July 2024</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/samuel-bald-45a3363a">Samuel Bald</a></td>
+<td>Meta — Software Engineer, Ads Core ML</td>
+<td>Direct ML-team relevance</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/tamar-ehrenreich">Tamar Ehrenreich</a></td>
+<td>Meta — Software Engineer</td>
+<td>~1.6K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/sora-davis">Sora Davis</a></td>
+<td>Microsoft — Software Engineer</td>
+<td>~1.1K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/amzadc">Amzad Chowdhury</a></td>
+<td>Microsoft — Software Engineer II</td>
+<td>Backend/.NET engineering</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/jamesdudding">James Dudding</a></td>
+<td>Microsoft — Software Engineer</td>
+<td>~300 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/reudverly-duvert">Reudverly Duvert</a></td>
+<td>Capital One — Principal Software Engineer</td>
+<td>Principal-level; ~910 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/carolyn-aquino">Carolyn Aquino</a></td>
+<td>Capital One — Principal Associate Software Engineer</td>
+<td>9+ years engineering experience; ~580 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/paskualino-mjeda-">Paskualino Mjeda</a></td>
+<td>Capital One — Senior Software Engineer</td>
+<td>~860 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/michael-kestenbaum-swe">Michael Kestenbaum</a></td>
+<td>JPMorgan Chase — Lead Software Engineer</td>
+<td>Lead-level backend contact</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/shafique-ahmed-5bba81a">Shafique Ahmed</a></td>
+<td>JPMorgan Chase — Executive Director, Derivatives Technology</td>
+<td>~16 years at JPMorgan technology</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/paul-malta-0963ab10">Paul Malta</a></td>
+<td>Citi — SVP, Engineering and Operations</td>
+<td>25+ years in technology</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/ume-farwa-a-864a68112">Ume Farwa A.</a></td>
+<td>Citi — Assistant VP / Senior Software Engineer</td>
+<td>5+ years; payment platforms and APIs</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/jules-skrill-2b85b37a">Jules Skrill</a></td>
+<td>Tradeweb — Director of Technology</td>
+<td>Director-level fintech contact</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/josephshimonov">Joseph Shimonov</a></td>
+<td>Bloomberg — Senior Data Engineer, Data/AI Code Generation</td>
+<td>AI/data relevance; ~1.4K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/xiaoquan-huang-371466bb">Xiaoquan Huang</a></td>
+<td>Bloomberg — Senior Software Engineer</td>
+<td>Senior Bloomberg engineer</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/steven-baum-85ba2a128">Steven Baum</a></td>
+<td>PwC — Senior AI Engineer</td>
+<td>Direct applied-AI relevance</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/luke-manas">Luke Manas</a></td>
+<td>Con Edison — Head of Enterprise Data and AI Product</td>
+<td>AI leader; ~870 followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/matthew-papas-459954b">Matthew Papas</a></td>
+<td>Sixth Street — Chief Data Officer</td>
+<td>Data executive; ~1.6K followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/moazzam-khan-915194b">Moazzam Khan</a></td>
+<td>IBM — Senior Managing Consultant / Engineering Manager</td>
+<td>~610 followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/dsypien">David Sypien</a></td>
+<td>Veritone — Engineering Manager</td>
+<td>AI-company engineering manager</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/victor-manuel-sanchez">Victor Sanchez</a></td>
+<td>Thoughtly — Staff Software Engineer</td>
+<td>8+ years engineering experience; ~710 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/jonathanlkorman">Jonathan Korman</a></td>
+<td>Kraken — Senior Software Engineer</td>
+<td>Senior fintech/crypto IC; ~770 followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+</tbody>
+</table>
+<h2 id="priority-2-high-network-alumni-at-target-companies">Priority 2: high-network alumni at target companies</h2>
+<p>These profiles are useful because they have strong public networks or direct company relevance, even when their seniority is lower or unclear.</p>
+<table>
+<thead>
+<tr>
+<th>Person</th>
+<th>Company and role</th>
+<th>Public signal</th>
+<th>Best route</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.linkedin.com/in/justinespinal">Justin Espinal</a></td>
+<td>Bloomberg — Software Engineer; founder, Code for All</td>
+<td>~6.6K followers; active QC community builder</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/jorge-d-robles">Jorge Robles</a></td>
+<td>Google — Software Engineer</td>
+<td>~4.3K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/kennethgoodman">Kenneth Goodman</a></td>
+<td>Meta — technical role not public</td>
+<td>~4.1K followers; verify exact role</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/nazkarim-3b738a14a">Nazmul Karim</a></td>
+<td>JPMorgan Chase — Site Reliability Engineer</td>
+<td>~2.3K followers; founder/cofounder</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/victor-wu-">Victor Wu</a></td>
+<td>Google — Software Engineer</td>
+<td>~1.4K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/andrew-martin72">Andrew Martin</a></td>
+<td>Bloomberg — Software Engineer</td>
+<td>~1K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/muhammad-umair07">Muhammad Umair</a></td>
+<td>Mastercard — Software Engineer</td>
+<td>~1.1K followers</td>
+<td>Referral</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/nasif-sufian-7b7387105">Nasif Sufian</a></td>
+<td>Sellta — Machine Learning Engineer</td>
+<td>~4.3K followers</td>
+<td>Team intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/joshuamhorowitz">Josh Horowitz</a></td>
+<td>Stylo — Co-founder / CTO</td>
+<td>~1.4K followers</td>
+<td>Advice / intro</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/james-mangold">James Mangold</a></td>
+<td>Brightest Day Labs — CTO</td>
+<td>Decades in technology; ~1.3K followers</td>
+<td>Advice / intro</td>
+<td>☐</td>
+</tr>
+</tbody>
+</table>
+<h2 id="priority-3-recruiting-contacts">Priority 3: recruiting contacts</h2>
+<p>Use these only when their company has a matching opening. For agency recruiters, ask which active searches they own.</p>
+<table>
+<thead>
+<tr>
+<th>Person</th>
+<th>Company and role</th>
+<th>Public signal</th>
+<th>Best route</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.linkedin.com/in/danirizarry">Dan Irizarry</a></td>
+<td>LinkedIn — Senior Talent Acquisition Partner</td>
+<td>~6.1K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/nunez-jasmine">Jasmine del Carmen Nuñez</a></td>
+<td>Autodesk — Early Career Recruiter</td>
+<td>~6.2K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/ronpatterson170">Ronald Patterson</a></td>
+<td>Adobe — Recruiter / sourcing</td>
+<td>~5K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/rose-skladanuk-661526124">Rose Skladanuk</a></td>
+<td>DISCO — Senior Recruiter, Product and Engineering</td>
+<td>~5.3K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/jackcheungnyc">Jack Cheung</a></td>
+<td>Medidata — Director, Talent Acquisition</td>
+<td>~3.7K followers; health-tech relevance</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/vmizh">Vincent Mizhquiri</a></td>
+<td>iCapital — Talent Acquisition</td>
+<td>10 years recruiting; ~4.3K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/flor-dejesus">Flor De Jesus</a></td>
+<td>Sage — Senior Technical Recruiter</td>
+<td>8+ years recruiting; ~3.8K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/danieldobosz">Daniel Dobosz</a></td>
+<td>MrBeast — Talent Leader</td>
+<td>~9.4K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/leofernandez22">Leo Fernandez</a></td>
+<td>JK Partners — Senior Technical Recruiter</td>
+<td>Hedge-fund recruiting; ~7.8K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/in/pori-hertz">Pori Hertz</a></td>
+<td>BaseTalent — Technical Recruiting</td>
+<td>~1K followers</td>
+<td>Recruiter</td>
+<td>☐</td>
+</tr>
+</tbody>
+</table>
+<h2 id="connection-notes">Connection notes</h2>
+<h3 id="employee-or-senior-engineer">Employee or senior engineer</h3>
+<blockquote>
+<p>Hi [Name], fellow Queens College CS alum. I’m applying for [Role] at [Company]. I built production AI agents for 10k+ caregivers and SOUL.md (~300 GitHub stars). If my background looks relevant, could I ask for a referral or the right team contact?</p>
+</blockquote>
+<h3 id="engineering-manager-or-executive">Engineering manager or executive</h3>
+<blockquote>
+<p>Hi [Name], fellow Queens College alum. I’m targeting backend/applied-AI roles at [Company]. I built production agents for 10k+ caregivers and WORT, a multi-agent research system. Could I ask which team or hiring lead would be most relevant?</p>
+</blockquote>
+<h3 id="recruiter">Recruiter</h3>
+<blockquote>
+<p>Hi [Name], Queens College CS alum applying for [Role] at [Company]. I built production AI agents for 10k+ caregivers and SOUL.md (~300 stars). Could you review my application for an initial interview?</p>
+</blockquote>
+<h2 id="message-after-they-accept">Message after they accept</h2>
+<blockquote>
+<p>Hi [Name], I value your time so I’ll keep it short. I applied for <strong>[Role]</strong>, job ID <strong>[ID]</strong>.</p>
+<ol>
+<li>CareSphere: production AI agents over SMS for 10k+ caregivers; resolution dropped from 3–4 days to 10–30 minutes.</li>
+<li>SOUL.md: portable persona files for LLM agents; roughly 300 GitHub stars.</li>
+<li>For AI roles: WORT is a multi-agent research system with parallel researcher-reviewer loops and hybrid retrieval.</li>
+</ol>
+<p>If the role is relevant to your team, would you be comfortable referring me? If not, the correct recruiter or team contact would still help.</p>
+</blockquote>
+<h2 id="tracking">Tracking</h2>
+<p>Add dates directly in the status cell:</p>
+<p><code>☐ Verify | ☐ Sent YYYY-MM-DD | ☐ Replied | ☐ Referral | ☐ Follow-up</code></p></article>
+    <footer class="footer">Generated June 23, 2026 at 04:18 PM EDT · THINK Startup Research</footer>
+  </main>
+</body>
+</html>

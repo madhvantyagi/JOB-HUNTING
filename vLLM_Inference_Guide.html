@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>In-Depth Guide: Anatomy of vLLM Inference Engine</title>
+<style>
+  body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+    padding: 2% 10%;
+  }
+  h1, h2, h3, h4, h5 {
+    color: #cc0000;
+    border-bottom: 1px solid #cc0000;
+    padding-bottom: 5px;
+  }
+  .highlight {
+    color: #cc0000;
+    font-weight: bold;
+  }
+  .container {
+    border: 1px solid #000000;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .box {
+    border: 1px solid #000000;
+    padding: 10px;
+    min-width: 80px;
+    text-align: center;
+    font-weight: bold;
+  }
+  .box.p1 { border-color: #cc0000; color: #cc0000; }
+  .box.p2 { border-color: #000000; color: #000000; }
+  .box.free {
+    background-color: #ffffff;
+    color: #aaaaaa;
+    border-style: dashed;
+    border-color: #aaaaaa;
+  }
+  code, pre {
+    background-color: #f9f9f9;
+    color: #cc0000;
+    border: 1px solid #dddddd;
+  }
+  pre {
+    padding: 15px;
+    overflow-x: auto;
+    border-left: 4px solid #cc0000;
+  }
+  code {
+    padding: 2px 4px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+  }
+  th, td {
+    border: 1px solid #000000;
+    padding: 10px;
+    text-align: left;
+  }
+  th {
+    color: #cc0000;
+  }
+</style>
+</head>
+<body>
+
+<h1>Life of a Prompt: Inside the vLLM Inference Engine</h1>
+<p>When you chat with an LLM, the words you type are processed by an Inference Engine. Open-source inference engines like <span class="highlight">vLLM</span> have made massive innovations in reducing GPU memory waste and maximizing token throughput using concepts like <strong>PagedAttention</strong> and <strong>Continuous Batching</strong>.</p>
+<p>This guide serves as a visual and mathematical deep dive into exactly what happens to your prompt as it travels through the vLLM inference architecture.</p>
+
+<!-- STEP 0 & 1 -->
+<h2>Step 0 & 1: Arrival and Tokenization</h2>
+<p>Language models do not read English; they only understand numerical Token IDs. When a prompt arrives, it must be translated by a tokenizer (typically using Byte Pair Encoding).</p>
+<p>Let's follow three example prompts interacting with a 1-Billion parameter model (like TinyLlama):</p>
+<div class="container">
+  <ul>
+    <li><strong>P1:</strong> "Hi, my name is" <span class="highlight">(5 tokens: [154, 11112, 42, 756, 298])</span></li>
+    <li><strong>P2:</strong> "Today is a beautiful summer day" <span class="highlight">(7 tokens)</span></li>
+    <li><strong>P3:</strong> "Hello there" <span class="highlight">(2 tokens)</span></li>
+  </ul>
+</div>
+<p>Once converted into Token IDs, the prompts enter the <strong>Waiting Queue</strong>. The inference engine classifies requests into two primary phases: <span class="highlight">Prefilling</span> and <span class="highlight">Decoding</span>. Before they can be processed, we must understand the bottleneck of inference: The KV Cache.</p>
+
+<!-- KV CACHE EXPLANATION -->
+<h2>Foundational Concept: The KV Cache</h2>
+<p>Inside a Transformer model, token embeddings pass through multiple Attention Layers. In each layer, the engine calculates the <strong>Query (Q)</strong>, <strong>Key (K)</strong>, and <strong>Value (V)</strong> matrices.</p>
+<pre>
+Attention(Q, K, V) = softmax( (Q * K^T) / sqrt(d_k) ) * V
+</pre>
+<p>If we want to generate a new word, we theoretically need to calculate the Q, K, and V for <em>all preceding words</em> in the sequence. Doing this recalculation for every new token is computationally wasteful.</p>
+<p><strong>The KV Cache Solution:</strong> We compute the Keys and Values for a token once, and we <span class="highlight">store (cache)</span> them in GPU memory. When we want to predict the next token, we only calculate the Q, K, V for that single new token, and reuse the stored K and V matrices of all the past tokens.</p>
+
+<!-- PREFILL VS DECODE -->
+<h2>Step 2: Prefilling vs. Decoding</h2>
+<p>Because of the KV Cache, inference occurs in two distinct phases.</p>
+<table>
+  <tr>
+    <th>Phase</th>
+    <th>What happens?</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td><strong>Prefill Stage</strong> (Waiting Queue)</td>
+    <td>The first pass over the prompt. The engine takes all 5 tokens of P1, computes their Keys and Values across all transformer layers, and caches them. Only after this massive parallel computation is the very first new token predicted.</td>
+    <td>Low (Decoding takes precedence)</td>
+  </tr>
+  <tr>
+    <td><strong>Decoding Stage</strong> (Running Queue)</td>
+    <td>The token-by-token generation phase. The newly predicted token is appended to the prompt. The engine calculates the K and V for <em>just this one new token</em>, adds it to the KV cache, and predicts the next token.</td>
+    <td>High</td>
+  </tr>
+</table>
+
+<!-- MEMORY LAYOUT -->
+<h2>Step 3: GPU VRAM & Blocks</h2>
+<p>Storing the KV Cache requires massive physical space on the GPU's Video RAM (VRAM). Think of the GPU VRAM as a plot of land divided into sectors.</p>
+<div class="container">
+  <h3>GPU Memory Allocation (Example on TinyLlama)</h3>
+  <ul>
+    <li><strong>Model Weights:</strong> ~2.00 GB</li>
+    <li><strong>PyTorch Activation Peak Memory:</strong> ~3.00 GB</li>
+    <li><strong>Non-Torch Memory (Optimizer states):</strong> ~0.05 GB</li>
+    <li><span class="highlight"><strong>Reserved for KV Cache:</strong> ~10.86 GB (The vast majority!)</span></li>
+  </ul>
+</div>
+
+<h3>The Math Behind "Blocks"</h3>
+<p>To avoid massive memory fragmentation, vLLM divides the KV Cache land into <strong>Blocks</strong>. Each block is a standardized memory unit capable of holding the K and V matrices for exactly <span class="highlight">16 tokens</span>.</p>
+<p>How much VRAM does one block consume? Let's calculate for TinyLlama:</p>
+<pre>
+Block Memory = 2 (Key & Value) * Number of Tokens (16) * Heads * Head Dimension * Bytes per parameter
+
+TinyLlama Config:
+- Layers: 22
+- Grouped Query Attention Heads: 4
+- Head Dimension: 64
+- Bytes per parameter (Float16): 2 bytes
+
+Memory per token = 2 * 22 (layers) * 4 (heads) * 64 (dim) * 2 (bytes) = 22.5 KB per token
+Memory per block = 22.5 KB * 16 tokens = ~340 KB (approx 0.34 MB per layer). 
+Total across all layers: ~34 MB per block.
+</pre>
+<p>With 10.86 GB of available VRAM, dividing it by 34 MB yields <span class="highlight">~32,357 CUDA Blocks</span> available in the GPU pool. vLLM also reserves CPU swap space (usually 4GB), which creates an additional <span class="highlight">~11,915 CPU Blocks</span> for offloading data during heavy workloads.</p>
+
+<!-- PAGED ATTENTION -->
+<h2>Step 4: Continuous Batching & Paged Attention</h2>
+
+<h3>Continuous Batching</h3>
+<p>Our 3 prompts total 14 tokens (5 + 7 + 2). Since the default iteration token budget in vLLM is 2048, all 14 tokens can be processed at exactly the same time. The engine puts them into one <strong>Continuous Batch</strong>.</p>
+<p>We allocate one block per prompt. Prompts cannot share blocks because their attention scores must remain strictly isolated.</p>
+<div class="box-container">
+  <div class="box p1">P1 (5 tokens)<br/>Block 1<br/>11 free spaces</div>
+  <div class="box p2">P2 (7 tokens)<br/>Block 2<br/>9 free spaces</div>
+  <div class="box p1">P3 (2 tokens)<br/>Block 3<br/>14 free spaces</div>
+</div>
+
+<h3>Paged KV Cache (Paged Attention)</h3>
+<p>How does the engine know which blocks belong to which prompt across 22 transformer layers? It uses Operating System level virtual memory management:</p>
+<ul>
+  <li><strong>Free Block Queue:</strong> A list on the CPU keeping track of all currently empty blocks (e.g., Block 4, 5, 6...).</li>
+  <li><strong>Page Table:</strong> A pointer table linking a sequence's Virtual ID to its Physical Block in the GPU VRAM. (e.g. Sequence 1 -> Physical Block 1). The Page Table takes negligible memory as it is just pointers.</li>
+</ul>
+
+<div class="container">
+  <h4>Illustration of Transformer Layers Block Allocation:</h4>
+  <p>For Prompt 1, Block 1 is occupied across <em>all</em> transformer layers:</p>
+  <div class="box-container">
+    <div class="box p1">Layer 1: Blk 1</div>
+    <div class="box p1">Layer 2: Blk 1</div>
+    <div class="box p1">Layer 3: Blk 1</div>
+    <div class="box p1">Layer 4: Blk 1</div>
+  </div>
+</div>
+
+<!-- THE END CONDITION -->
+<h2>Step 5: Decoding, Stop Conditions, and 0% Idle Memory</h2>
+<p>In the decoding phase, newly predicted tokens (highlighted as red rows in visual models) are appended to the existing prefilled (green) blocks. Since each block holds 16 tokens, the prompts have plenty of room to generate new text without requesting a new block.</p>
+<p><em>(If a prompt generates its 17th token, it asks the Free Block Queue for a brand new block).</em></p>
+
+<h3>The Magic of Continuous Batching</h3>
+<p>Assume Sequence 3 ("Hello there") reaches its stop condition early (either it hits a 50-token max limit, or outputs an <code>&lt;EOS&gt;</code> End of Sequence token).</p>
+<p><strong>In Static Batching:</strong> The engine would keep that memory slot reserved and sitting idle until P1 and P2 also finished. This is massive memory wastage.</p>
+<p><strong>In Continuous Batching (vLLM):</strong> The instant P3 hits its stop condition, Block 3 is immediately wiped from the Page Table and injected back into the <span class="highlight">Free Block Queue</span>. If a new prompt is sitting in the waiting queue, the manager immediately assigns it to Block 3.</p>
+<p>This allows vLLM to run hundreds of requests in parallel, eliminating memory fragmentation, ensuring 0% idle memory, and making inference radically faster and cheaper.</p>
+
+<h2>Conclusion</h2>
+<p>The journey of a prompt token through vLLM is highly structured. From tokenization to the <strong>Waiting Queue</strong>, processing the massive parallel <strong>Prefill</strong> KV calculations, safely mapping physical memory to virtual addresses using <strong>PagedAttention</strong>, and continuously recycling 16-token memory blocks dynamically in the <strong>Decoding</strong> phase via <strong>Continuous Batching</strong>. This architecture ensures every byte of GPU VRAM is optimally squeezed for maximum throughput.</p>
+
+</body>
+</html>
